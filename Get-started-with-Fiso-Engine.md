@@ -88,3 +88,19 @@ int main()
     return 0;
 }
 ```
+The last thing to do before drawing our map is initializing it:
+int main()
+{
+    Map myMap;
+    myMap.addLayerFile("yourLayer.yourExtension");
+    myMap.setTileset("yourTileset.png/jpg/etc");
+    myMap.setTileSize(40, 40)//Set your real tile dimensions
+    myMap.setTileBaseHeight(20)//Set your real tile base height
+
+    //At this point our map is unavalaible for drawing, etc
+    myMap.init();
+    //At this point our map is available for all basics manipulations including drawing
+
+    return 0;
+}
+```
