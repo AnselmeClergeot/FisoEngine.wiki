@@ -1,6 +1,6 @@
 #### Vector2 class reference
 ___
-*Vector2 is a simple class that contains 2 members x and y. It can be used to stock coordinates for example.*
+*Vector2 is a simple class that contains 2 members x and y. It can be used to stock 2D coordinates for example.*
 ```C++
 #include <Vector2.h>
 ```
@@ -58,7 +58,7 @@ bool operator==(const Vector2 &v1, const Vector2 &v2)
 ___
 ##### Detailed description
 ___
-Vector2 is a class that contains 2 data x and y. You can use Vector2 to store coordinates.
+Vector2 is a class that contains 2 data x and y. You can use Vector2 to store 2D coordinates.
 Usage example:
 ```C++
 Vector2 vc1();
