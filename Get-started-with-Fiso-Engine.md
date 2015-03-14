@@ -105,3 +105,6 @@ int main()
     return 0;
 }
 ```
+Well done, our map is ready!
+
+##### 5) Map positioning
