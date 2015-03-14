@@ -200,3 +200,25 @@ Function to move the map relatively from its position.
 void draw(sf::RenderTarget& target, sf::RenderStates states) const
 ```
 This function is called to draw the entire map on the screen.
+```C++
+Vector3 getDimensions() const
+```
+Function that returns the map 3D dimensions.
+```C++
+Vector2 getPosition() const
+```
+Function that returns the map position.
+```C++
+Vector2 getTileSize() const
+```
+Function that returns the size of the tiles of the map.
+```C++
+unsigned int getTileBaseHeight() const
+```
+Function that returns the height of the base of the tiles of the map.
+```C++
+unsigned int getTileAt(const Vector3 coord)
+```
+Function that returns the tile number at a specific map 3D coordinates.
+##### Private attributes documentation
+___
