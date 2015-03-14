@@ -36,4 +36,15 @@ So open your favourite image-editing software and create your own tileset. The t
 If your tileset is composed as the same way, we can go on!
 
 ##### 4) Let's start to code!
-First, don't forget to put your layer file and your tileset image on the same folder as your project!
+First, don't forget to put your layer file and your tileset image on the same folder as your project! When it's done, we can go on.<br/>
+Begin by including the Map header to your project.
+```C++
+#include "Map.h"
+
+int main()
+{
+    Map myMap;
+
+    return 0;
+}
+```
