@@ -5,3 +5,7 @@ This tutorial is made for learning the basics.
 To use Fiso Engine, you have to put src, include and ExternClasses folders next to your project folder and add theses files in your project. Then you are ready to use Fiso Engine!
 
 ##### 2) Creating our first map!
+First, you have to include the Map header to can instanciate a Map.
+```C++
+#include "Map.h"
+```
