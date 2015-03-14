@@ -46,11 +46,11 @@ y data
 ```C++
 Vector2 operator+(const Vector2 &v1, const Vector2 &v2)
 ```
-+ operator
+ + operator
 ```C++
 Vector2 operator-(const Vector2 &v1, const Vector2 &v2)
 ```
-- operator
+ - operator
 ```C++
 bool operator==(const Vector2 &v1, const Vector2 &v2)
 ```
@@ -83,6 +83,7 @@ This constructor sets x and y to paramx and paramy.
 Vector2(const Vector2 &vec)
 ```
 This constructor sets x and y as the same of vec x and y.
+
 This constructor instanciates x a
 ##### Member functions documentation
 ___
