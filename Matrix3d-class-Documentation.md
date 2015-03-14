@@ -36,6 +36,50 @@ Function to resize vector
 void clear()
 ```
 Function to clear the entire vector.
+```C++
+int &at(const unsigned int x, const unsigned int y, const unsigned int z)
+```
+Function to get reference of the number at specific 3D coordinates.
+
+```C++
+int &at(const unsigned int index)
+```
+Function to get reference of the number at global iterator.
+
+```C++
+unsigned int getSize() const
+```
+Function to get total size in cells.
+
+```C++
+unsigned int getW() const
+```
+Function to get array width.
+
+```C++
+unsigned int getH() const
+```
+Function to get array height.
+```C++
+unsigned int getD() const
+```
+Function to get array depth.
+```C++
+unsigned int get3dIter(const unsigned int x, const unsigned int y, const unsigned int z)
+```
+Function to get 3D iterator from 3D coordinates.
+```C++
+unsigned int get2dIter(const unsigned int x, const unsigned int y)
+```
+Function to get 2D iterator from 2D coordintates. (No report with 3D but still usefull)
+```C++
+Vector2 get2dFromIter(const unsigned int iter)
+```
+Function to get 2D coordinates from global iterator. (No report with 3D but still usefull)
+```C++
+std::vector<int> getData() const
+```
+Function to get data of the matrix.
 ##### Private attributes
 ___
 ```C++
