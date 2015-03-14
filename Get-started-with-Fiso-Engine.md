@@ -108,3 +108,12 @@ int main()
 Well done, our map is ready!
 
 ##### 5) Map positioning
+Positioning our map is something essential. For setting a relative position to the map you can call:
+```C++
+myMap.setPosition(posX, posY);
+```
+Or you can move the map relatively from its position by calling:
+```C++
+myMap.move(rateX, rateY);
+```
+You can call the positioning methods before the map initialization.
