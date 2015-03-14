@@ -8,29 +8,29 @@ MDrawerLoader(MDrawer &drawer, MData &data)
 ```
 The only constructor.
 ```C++
-sf::Texture &getTexture()
+void load()
 ```
-Method to get a reference to the spritesheet texture (usefull for MDrawerLoader)
+Method to start calculating/loading MDrawer stuff
 ```C++
-std::vector<sf::Sprite> &getTileList()
+bool fileExists(const std::string path)
 ```
-Method to get a reference to the tile image lists (usefull for MDrawerLoader)
+Method to know if a file path is good.
 ```C++
-void updateAt(const unsigned int i)
+void setSpritesheetPath(const std::string path)
 ```
-Method to update appearence of certain tile.
+Method to set the path of the map spritesheet.
 ```C++
-void updatePosition()
+void loadTexture()
 ```
-Method to update the map position.
+Method to load the spritesheet from the path.
 ```C++
-void setTilePosition(const Vector3 coord)
+void setTilesTex()
 ```
-Method to set specific tile screen position.
+Method to set the spritesheet at all tiles.
 ```C++
-void frameTile(const Vector2 coord, const unsigned int i)
+void setTilesRect()
 ```
-Method to frame specific tile from tilesheet.
+Method to
 ```C++
 void draw(sf::RenderTarget& target, sf::RenderStates states) const
 ```
