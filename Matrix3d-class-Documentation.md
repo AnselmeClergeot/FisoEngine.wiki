@@ -28,6 +28,14 @@ void operator=(const Matrix3d &matrix)
 ```
 Assignment operator
 
+```C++
+void resize(const unsigned int w, const unsigned int h, const unsigned int d)
+```
+Function to resize vector
+```C++
+void clear()
+```
+Function to clear the entire vector.
 ##### Private attributes
 ___
 ```C++
