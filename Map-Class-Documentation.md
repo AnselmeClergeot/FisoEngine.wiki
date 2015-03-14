@@ -130,4 +130,5 @@ carte.move(100, 200);
 
 carte.setTileAt(9, 9, 0, 1, true, true);
 carte.save();
+// And you can use all the usefull getters
 ```
