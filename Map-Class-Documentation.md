@@ -171,4 +171,20 @@ Do not panic, you can use <a href="http://dambots.com/dame-editor/">DAME</a> to 
 ```C++
 void setTexture(const std::string path)
 ```
-Call this function to set the map tilesheet path. (Has to be called before init())
+Function to set the map tilesheet path. (Has to be called before init())
+```C++
+void setTileSize(const Vector2 size)
+```
+Function to set the global tile size from width and height.
+```C++
+void setTileBaseHeight(const unsigned int h)
+```
+Function to set the tile base height.
+```C++
+void setTileAt(const Vector3 coord, const unsigned int tile, bool modifConf, bool modifDraw)
+```
+Function to set the tile at a specific map 3D coordinates.
+
+Setting modifyConf true will modify the permanent map configuration matrix, the configuration that is saved when the user call save().
+
+Setting modifyDraw true will modify the map aspect.
