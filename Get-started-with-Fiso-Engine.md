@@ -9,3 +9,12 @@ First, you have to include the Map header to can instanciate a Map.
 ```C++
 #include "Map.h"
 ```
+Then, we have to instanciate a Map:
+```C++
+#include "Map.h"
+
+int main()
+{
+    Map myMap;
+}
+```
