@@ -222,3 +222,19 @@ unsigned int getTileAt(const Vector3 coord)
 Function that returns the tile number at a specific map 3D coordinates.
 ##### Private attributes documentation
 ___
+```C++
+MData m_data
+```
+The MData class of the map.
+```C++
+MDataLoader m_dataLoader
+```
+The MDataLoader class of the map
+```C++
+MDrawer m_drawer
+```
+The drawer of the map.
+```C++
+MDrawerLoader m_drawerLoader
+```
+This MDrawerLoader of the map.
