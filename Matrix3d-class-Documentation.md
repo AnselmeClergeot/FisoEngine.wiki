@@ -2,46 +2,41 @@
 ___
 *Matrix3d is a class which allows user to handle a 3D array simply, using different useful functions.*
 ```C++
-#include <Vector2.h>
+#include <Matrix3d.h>
 ```
 ##### Public member functions
 ___
 ```C++
-Vector2()
+Matrix3d()
 ```
 The default constructor.
 ```C++
-Vector2(const int paramx, const int paramy)
-```
-Second constructor.
-```C++
-Vector2(const Vector2 &vec);
+Matrix3d(const Matrix3d &matrix)
 ```
 Copy constructor.
 ```C++
-void operator=(const Vector2 &vec)
+void operator=(const Matrix3d &matrix)
 ```
 Assignment operator
-```C++
-void operator+=(const Vector2 &vec)
-```
-+= operator
-```C++
-void operator-=(const Vector2 &vec)
-```
--= operator
 
-##### Public attributes
+##### Private attributes
 ___
 ```C++
-int x
+std::vector<int> m_data
 ```
-x data
+The data vector
 ```C++
-int y
+unsigned int m_w
 ```
-y data
-
+Array width
+```C++
+unsigned int m_h
+```
+Array height
+```C++
+unsigned int m_d
+```
+Array depth
 ##### Outside of class functions
 ```C++
 Vector2 operator+(const Vector2 &v1, const Vector2 &v2)
