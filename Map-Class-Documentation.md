@@ -141,3 +141,8 @@ Map::Map()
 Just the default constructor.
 ##### Member functions documentation
 ___
+```C++
+void init()
+```
+init() orders to MDataLoader and MDrawerLoader to start loading/creating the map.
+Thus, before this function was called, 
