@@ -127,3 +127,8 @@ myWindow.draw(myMap);
 And you can admire your beautiful map on screen!
 
 ##### 7) Other map manipulations
+**Setting a specific tile at precise coordinates**: You have to call
+```C++
+void setTileAt(const Vector3 coord, const unsigned int tile, bool modifConf, bool modifDraw)
+```
+**Getting tile number at precise coordinates**: You have to call:
