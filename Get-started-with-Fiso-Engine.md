@@ -87,8 +87,9 @@ int main()
 
     return 0;
 }
-```c++
+```
 The last thing to do before drawing our map is initializing it:
+```c++
 int main()
 {
     Map myMap;
