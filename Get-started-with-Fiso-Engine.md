@@ -30,4 +30,9 @@ No, of course no, you can use the <a href="http://dambots.com/dame-editor/">DAME
 Before starting to code, there remains one thing to do: creating our tileset.<br/>
 A tileset is the image that contains all the tile images. Like <a href="http://www.google.fr/imgres?imgurl=http%3A%2F%2Fopengameart.org%2Fsites%2Fdefault%2Ffiles%2Fterrain_0.png&imgrefurl=http%3A%2F%2Fopengameart.org%2Fcontent%2Fmodified-isometric-64x64-outside-tileset&h=1024&w=640&tbnid=-ZTsYIGn-F5tDM%3A&zoom=1&docid=ZpFSq1xZtEndKM&ei=gmMEVdy2JOSt7gbRgYGYBA&tbm=isch&iact=rc&uact=3&dur=1234&page=1&start=0&ndsp=20&ved=0CCQQrQMwAQ">this</a>.<br/>
 But our tileset will look slightly different: the tile images will be ordered on the vertical axis, stucked to the right. Why? Because the horizontal axis will be used to store the animations frames.<br />
-So open your favourite image-editing software and create your own tileset. The tiles can be any size until they respect the isometric projection. Your tileset musts look like that:
+So open your favourite image-editing software and create your own tileset. The tiles can be any size until they respect the isometric projection. Your tileset musts look like that:<br/>
+
+![Tileset Example](https://github.com/AnselmeClergeot/FisoEngine/blob/master/Wiki-Images/tileset_example.png)<br/>
+If your tileset is composed as the same way, we can go on!
+
+##### 4) Let's start to code!
