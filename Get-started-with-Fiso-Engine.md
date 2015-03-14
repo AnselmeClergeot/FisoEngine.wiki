@@ -125,3 +125,5 @@ For SFML it's:
 myWindow.draw(myMap);
 ```
 And you can admire your beautiful map on screen!
+
+##### 7) Other map manipulations
