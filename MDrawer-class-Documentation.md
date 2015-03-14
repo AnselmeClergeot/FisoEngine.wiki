@@ -24,88 +24,35 @@ void updatePosition()
 ```
 Method to update the map position.
 ```C++
-void setTileSize(const Vector2 size)
+void setTilePosition(const Vector3 coord)
 ```
-Function to set global tile dimensions in pixel.
+Method to set specific tile screen position
 ```C++
-void setTileSize(const unsigned int w, const unsigned int h)
+void frameTile(const Vector2 coord, const unsigned int i)
 ```
-Function to set global tile dimensions in pixel.
-```C++
-void setTileBaseHeight(const unsigned int h)
-```
-Function to set the height of the base of the game tiles
-```C++
-void setTileAt(const Vector3 coord, const unsigned int tile, bool modifConf, bool modifDraw)
-```
-Function to set the tile at a specific map 3D coordinates.
-```C++
-void setTileAt(const unsigned int x, const unsigned int y, const unsigned int z, const unsigned int tile,bool modifConf, bool modifDraw)
-```
-Function to set the tile at a specific map 3D coordinates.
-```C++
-void setPosition(const Vector2 pos)
-```
-Function to set map position.
-```C++
-void setPosition(const unsigned int x, const unsigned int y)
-```
-Function to set map position.
-```C++
-void move(const Vector2 rate)
-```
-Function to move the map.
-```C++
-void move(const unsigned int rx, const unsigned int ry)
-```
-Function to move the map.
+Method to frame specific tile from tilesheet
 ```C++
 void draw(sf::RenderTarget& target, sf::RenderStates states) const
 ```
-Function to draw the map on screen.
+Method to draw all the tiles, to draw the map. (Called by Map)
 ```C++
-Vector3 getDimensions() const
+bool tileIsVisible(const Vector3 coord, sf::RenderTarget &target) const
 ```
-Function to get the map 3D dimensions.
-```C++
-Vector2 getPosition() const
-```
-Function to get the map position.
-```C++
-Vector2 getTileSize() const
-```
-Function to get the global tile size.
-```C++
-unsigned int getTileBaseHeight() const
-```
-Function to get the height of the base of the game tiles.
-```C++
-unsigned int getTileAt(const Vector3 coord)
-```
-Function to get the tile number at a specific map 3D coordinates.
-```C++
-unsigned int getTileAt(const unsigned int x, const unsigned int y, const unsigned int z)
-```
-Function to get the tile number at a specific map 3D coordinates.
-
+Method to know if a certain tile is visible on the screen.
 ##### Private attributes
 ___
 ```C++
-MData m_data
+sf::Texture m_texture
 ```
-Relative MData class.
+The spritesheet texture.
 ```C++
-MDataLoader m_dataLoader
+std::vector<sf::Sprite> m_tileSprites
 ```
-Relative MDataLoader class.
+The tile lists (tiles to draw)
 ```C++
-MDrawer m_drawer
+MData &m_data;
 ```
-Relative MDrawer class.
-```C++
-MDrawerLoader m_drawerLoader
-```
-Relative MDrawerLoader loader class.
+Reference to MData to get some essential data.
 ##### Detailed description
 ___
 Map class is the class that user manipulated to handles all the map events.
