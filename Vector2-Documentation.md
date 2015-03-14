@@ -98,3 +98,16 @@ void operator+=(const Vector2 &vec)
 void operator-=(const Vector2 &vec)
 ```
 -= operator
+##### Outside of class functions documentation
+```C++
+Vector2 operator+(const Vector2 &v1, const Vector2 &v2)
+```
+\+ operator
+```C++
+Vector2 operator-(const Vector2 &v1, const Vector2 &v2)
+```
+\- operator
+```C++
+bool operator==(const Vector2 &v1, const Vector2 &v2)
+```
+== operator
