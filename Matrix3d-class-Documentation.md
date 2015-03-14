@@ -104,28 +104,28 @@ Matrix3d is a class which allows user to simply manage a 3D array.
 The class emulates a simple 1D vector into 3D and offers many simple accessors.
 Usage example:
 ```C++
-Vector2 vc1();
-vc1.x = 120;
-vc1.y = -100;
-
-Vector2 vc2(100, 100);
-vc1+=vc2;
+Matrix3d matrix(10, 10, 5);
+matrix.at(9, 9, 4) = 123;
 //...
 ```
 ##### Constructor and Destructor documentation
 ___
 ```C++
-Vector2::Vector2()
+Matrix3d::Matrix3d()
 ```
-This constructor sets x and y to 0.
+This is se default constructor.
 ```C++
-Vector2::Vector2(const int paramx, const int paramy)
+Matrix3d(const Matrix3d &matrix)
 ```
-This constructor sets x and y to paramx and paramy.
+Copy constructor, sets all members same as matrix parameter.
 ```C++
-Vector2(const Vector2 &vec)
+Matrix3d(const unsigned int w, const unsigned int h, const unsigned int d)
 ```
-This constructor sets x and y as the same of vec x and y.
+Constructor for setting Matrix 3D size.
+```C++
+Matrix3d(const unsigned int w, const unsigned int h, const unsigned int d, const unsigned int f)
+```
+Constructor for setting Matrix 3D size + number to fill in.
 
 ##### Member functions documentation
 ___
