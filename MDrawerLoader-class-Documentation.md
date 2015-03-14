@@ -30,29 +30,25 @@ Method to set the spritesheet at all tiles.
 ```C++
 void setTilesRect()
 ```
-Method to
+Method to frame all tiles.
 ```C++
-void draw(sf::RenderTarget& target, sf::RenderStates states) const
+void resizeTileList()
 ```
-Method to draw all the tiles, to draw the map. (Called by Map)
-```C++
-bool tileIsVisible(const Vector3 coord, sf::RenderTarget &target) const
-```
-Method to know if a certain tile is visible on the screen.
+Method to resize the tiles list.
 ##### Private attributes
 ___
 ```C++
-sf::Texture m_texture
+MDrawer &m_drawer
 ```
-The spritesheet texture.
+Reference to the MDrawer.
 ```C++
-std::vector<sf::Sprite> m_tileSprites
+MData &m_data
 ```
-The tile lists (drawable tiles)
+Reference to the MData.
 ```C++
-MData &m_data;
+std::string m_path
 ```
-Reference to MData to get some essential data.
+Path of the spritesheet image.
 ##### Detailed description
 ___
 MDrawer class is charged of drawing the entire map on the screen. The data of this class is loaded by MDrawerLoader and other functions are called by the interface class Map.
