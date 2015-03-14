@@ -8,21 +8,21 @@ MDrawer(MData &data)
 ```
 The only constructor.
 ```C++
-void init()
+sf::Texture &getTexture()
 ```
-Function to start calculating the Map.
+Method to get a reference to the spritesheet texture (usefull for MDrawerLoader)
 ```C++
-void save()
+std::vector<sf::Sprite> &getTileList()
 ```
-Function to save the map configuration into the configuration files.
+Method to get a reference to the tile image lists (usefull for MDrawerLoader)
 ```C++
-void addLayerFile(const std::string path)
+void updateAt(const unsigned int i)
 ```
-Function to add a layer to the map from its configuration file.
+Method to update appearence of certain tile.
 ```C++
-void setTexture(const std::string path)
+void updatePosition()
 ```
-Function to set the map tilesheet.
+Method to update the map position.
 ```C++
 void setTileSize(const Vector2 size)
 ```
