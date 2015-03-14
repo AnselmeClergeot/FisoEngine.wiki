@@ -56,19 +56,19 @@ ___
 ```C++
 Matrix3d m_tempConf
 ```
-Temporary Matrix3d
+Temporary Matrix3d.
 ```C++
 Matrix3d m_permConf
 ```
-Permanent Matrix3d
+Permanent Matrix3dL
 ```C++
 Vector2 m_size
 ```
-Map dimensions in tiles
+Map dimensions in tiles.
 ```C++
 Vector2 m_position
 ```
-Map position in pixels
+Map position in pixels.
 ```C++
 Vector2 m_tileSize
 ```
@@ -83,50 +83,78 @@ The MData class is the container of all map essential data. It is used by many e
 ##### Constructor and Destructor documentation
 ___
 ```C++
-MDataLoader(MData &data)
+MData::MData()
 ```
-This constructor give a reference to the Map MData, to get some usefull data for the loading.
+The default constructor.
 ##### Member functions documentation
 ___
 ```C++
-bool fileExists(const std::string path)
+void setSize(const Vector2 size)
 ```
-This method returns true if the path informed is good, otherwise it returns false.
+Method to set map dimensions (Width is the same as height so we are using a Vector2d).
 ```C++
-void addLoadFile(const std::string path)
+void setPosition(const Vector2 position)
 ```
-This method add a new path to the paths list if the path is good.
+Method to set map position in pixels.
 ```C++
-void load()
+void move(const Vector2 rate)
 ```
-This method, called by Map, starts calculating all the stuff and send data to MData.
+Method to move map position, in pixels rate.
 ```C++
-void save()
+void setTileSize(const Vector2 size)
 ```
-This method save into the files that served for the loading the permanent configuration matrix of MData.
+Method to set tile dimensions in pixels.
 ```C++
-void resizeMatrices()
+void setTileBaseHeight(const unsigned int h)
 ```
-This method resizes the matrices of MData.
+Method to set the tile base height in pixels.
 ```C++
-void loadMapSize()
+Matrix3d &getTempConf()
 ```
-This method calculate from the file the dimensions of the map and send it to MData.
+Method to get a reference to the temporary Matrix3d. (Go to private members doc for more explanations)
 ```C++
-void loadMatrices()
+Matrix3d &getPermConf()
 ```
-Method to fill the MData permanent matrix from the configuration files.
+Method to get a reference to the permanent Matrix3d. (Go to private members doc for more explanations)
 ```C++
-void equalizeMatrices()
+Vector2 getSize()
 ```
-This method set the MData temporary matrix as the same of MData permanent matrix for the start of program.
+Method to get map dimensions in tiles.
+```C++
+Vector2 getPosition() const
+```
+Method to get map positon in pixels.
+```C++
+Vector2 getTileSize() const
+```
+Method to get tile dimensions in pixels.
+```C++
+unsigned int getTileBaseHeight() const
+```
+Method to get tile base height in pixels.
 ##### Private attributes documentation
 ___
 ```C++
-std::vector<std::string> m_paths
+Matrix3d m_tempConf
 ```
-The list of paths to the configurations files to read.
+This Matrix3d called "temporary" is used for drawing.
 ```C++
-MData &m_data
+Matrix3d m_permConf
 ```
-The reference to the MData, to send it data when calculated and loaded.
+This Matrix3d called "permanent" contains the configuration that has to be saved in the configuration files and reload at next program execution.
+```C++
+Vector2 m_size
+```
+Map dimensions in tiles.
+```C++
+Vector2 m_position
+```
+Map position in pixels.
+```C++
+Vector2 m_tileSize
+```
+Tile dimensions in pixels.
+```C++
+unsigned int m_tileBaseHeight
+```
+Tile base height in pixels.
