@@ -79,7 +79,7 @@ unsigned int m_tileBaseHeight
 Tile base height.
 ##### Detailed description
 ___
-The MDataLoader class is charged to load all essential map data including matrices and send these date to MData class. Its methods like load or save are called by the interface class Map and not directly by the user.
+The MData class is the container of all map essential data. It is used by many engine classes that needs these data. MData is loaded by MDataLoader and some setters are used by the interface class Map.
 ##### Constructor and Destructor documentation
 ___
 ```C++
