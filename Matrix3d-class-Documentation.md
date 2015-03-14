@@ -125,32 +125,75 @@ Constructor for setting Matrix 3D size.
 ```C++
 Matrix3d(const unsigned int w, const unsigned int h, const unsigned int d, const unsigned int f)
 ```
-Constructor for setting Matrix 3D size + number to fill in.
+Constructor for setting Matrix 3D size + filling default number.
 
 ##### Member functions documentation
 ___
 ```C++
-void operator=(const Vector2 &vec)
+void resize(const unsigned int w, const unsigned int h, const unsigned int d);
 ```
-Assignment operator
+Method to resize the matrix with specific dimensions.
 ```C++
-void operator+=(const Vector2 &vec)
+void clear();
 ```
-+= operator
+Method to clear the matrix data.
+
 ```C++
-void operator-=(const Vector2 &vec)
+int &at(const unsigned int x, const unsigned int y, const unsigned int z)
 ```
--= operator
-##### Outside of class functions documentation
+Method that returns a reference to the matrix data index concerned by the 3D coordinates (like operator[]).
 ```C++
-Vector2 operator+(const Vector2 &v1, const Vector2 &v2)
+int &at(const unsigned int index)
 ```
-\+ operator
+Method that returns a reference to the matrix data index concerned by the global iterator (cells count).
 ```C++
-Vector2 operator-(const Vector2 &v1, const Vector2 &v2)
+unsigned int getSize() const
 ```
-\- operator
+Method that returns the matrix data size (number total of cells).
 ```C++
-bool operator==(const Vector2 &v1, const Vector2 &v2)
+unsigned int getW() const
 ```
-== operator
+Method that returns the matrix width.
+```C++
+unsigned int getH() const
+```
+Method that returns the matrix height.
+```C++
+unsigned int getD() const
+```
+Method that returns the matrix depth.
+```C++
+unsigned int get3dIter(const unsigned int x, const unsigned int y, const unsigned int z)
+```
+Method that returns a global iterator from 3D coordinates.
+```C++
+unsigned int get2dIter(const unsigned int x, const unsigned int y)
+```
+Method that returns a global iterator from 2D coordinates.
+```C++
+Vector2 get2dFromIter(const unsigned int iter)
+```
+Method that returns 2D coordinates corresponding to a global iterator.
+```C++
+std::vector<int> getData() const
+```
+Method that returns the entire matrix data.
+
+##### Private attributes documentation
+___
+```C++
+std::vector<int> m_data
+```
+Vector that contains all the matrix data, and which is emulated by functions like get2dIter().
+```C++
+unsigned int m_w
+```
+Width of the array. (for emulating)
+```C++
+unsigned int m_h
+```
+Height of the array. (for emulating)
+```C++
+unsigned int m_d
+```
+Depth of the array. (for emulating)
