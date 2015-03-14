@@ -1,6 +1,6 @@
 #### Vector3 class reference
 ___
-*Vector3 is a simple class that contains 3 members x and y. It can be used to stock 3D coordinates for example.*
+*Vector3 is a simple class that contains 3 members x, y and z. It can be used to stock 3D coordinates for example.*
 ```C++
 #include <Vector3.h>
 ```
