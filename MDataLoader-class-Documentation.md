@@ -53,7 +53,7 @@ Reference to the Map MData.
 
 ##### Detailed description
 ___
-The MDataLoader class is charged to load all essential data and send it to MData class. Its methods are called by the interface class Map and not directly by the user.
+The MDataLoader class is charged to load all essential map data including matrices and send these date to MData class. Its methods like load or save are called by the interface class Map and not directly by the user.
 ##### Constructor and Destructor documentation
 ___
 ```C++
@@ -63,99 +63,44 @@ This constructor give a reference to the Map MData, to get some usefull data for
 ##### Member functions documentation
 ___
 ```C++
-void init()
+bool fileExists(const std::string path)
 ```
-This function orders to MDataLoader and MDrawerLoader to start loading/creating the map.
-Thus, before calling it, you have to informs all data that engine needs to know. Before this function was called, you cannot do certains operations such as drawing it.
+This method returns true if the path informed is good, otherwise it returns false.
+```C++
+void addLoadFile(const std::string path)
+```
+This method add a new path to the paths list if the path is good.
+```C++
+void load()
+```
+This method, called by Map, starts calculating all the stuff and send data to MData.
 ```C++
 void save()
 ```
-This function orders to MDataLoader to save the map configurations into the files that served to load the map.
+This method save into the files that served for the loading the permanent configuration matrix of MData.
 ```C++
-void addLayerFile(const std::string path)
+void resizeMatrices()
 ```
-For each layer you want to have in your map, you have to call this function by sending the layer-config file path.
-A layer config file looks like that (for a map of 10 tile width for example):
+This method resizes the matrices of MData.
 ```C++
-1,1,1,1,1,1,1,1,1,3
-1,1,1,1,1,1,1,1,1,1
-1,1,1,1,1,1,1,1,1,1
-1,1,1,1,1,1,1,1,1,3
-1,1,1,1,1,1,1,1,1,3
-1,1,1,1,1,1,1,1,1,1
-1,1,1,1,1,1,1,1,1,3
-1,1,1,1,1,1,1,1,1,1
-1,1,1,1,1,1,1,1,1,3
-1,1,1,1,1,1,1,1,3,1
+void loadMapSize()
 ```
-Do not panic, you can use <a href="http://dambots.com/dame-editor/">DAME</a> to easily edit your map.
+This method calculate from the file the dimensions of the map and send it to MData.
 ```C++
-void setTexture(const std::string path)
+void loadMatrices()
 ```
-Function to set the map tilesheet path. (Has to be called before init())
+Method to fill the MData permanent matrix from the configuration files.
 ```C++
-void setTileSize(const Vector2 size)
+void equalizeMatrices()
 ```
-Function to set the global tile size from width and height.
-```C++
-void setTileBaseHeight(const unsigned int h)
-```
-Function to set the tile base height.
-```C++
-void setTileAt(const Vector3 coord, const unsigned int tile, bool modifConf, bool modifDraw)
-```
-Function to set the tile at a specific map 3D coordinates.
-
-Setting modifyConf true will modify the permanent map configuration matrix, the configuration that is saved when the user call save().
-
-Setting modifyDraw true will modify the map aspect.
-```C++
-void setPosition(const Vector2 pos)
-```
-Function to set the map entire position. The position is relative to the top corner of the map.
-```C++
-void move(const Vector2 rate)
-```
-Function to move the map relatively from its position.
-```C++
-void draw(sf::RenderTarget& target, sf::RenderStates states) const
-```
-This function is called to draw the entire map on the screen.
-```C++
-Vector3 getDimensions() const
-```
-Function that returns the map 3D dimensions.
-```C++
-Vector2 getPosition() const
-```
-Function that returns the map position.
-```C++
-Vector2 getTileSize() const
-```
-Function that returns the size of the tiles of the map.
-```C++
-unsigned int getTileBaseHeight() const
-```
-Function that returns the height of the base of the tiles of the map.
-```C++
-unsigned int getTileAt(const Vector3 coord)
-```
-Function that returns the tile number at a specific map 3D coordinates.
+This method set the MData temporary matrix as the same of MData permanent matrix for the start of program.
 ##### Private attributes documentation
 ___
 ```C++
-MData m_data
+std::vector<std::string> m_paths
 ```
-The MData class of the map.
+The list of paths to the configurations files to read.
 ```C++
-MDataLoader m_dataLoader
+MData &m_data
 ```
-The MDataLoader class of the map
-```C++
-MDrawer m_drawer
-```
-The drawer of the map.
-```C++
-MDrawerLoader m_drawerLoader
-```
-This MDrawerLoader of the map.
+The reference to the MData, to send it data when calculated and loaded.
