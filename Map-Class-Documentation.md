@@ -188,3 +188,15 @@ Function to set the tile at a specific map 3D coordinates.
 Setting modifyConf true will modify the permanent map configuration matrix, the configuration that is saved when the user call save().
 
 Setting modifyDraw true will modify the map aspect.
+```C++
+void setPosition(const Vector2 pos)
+```
+Function to set the map entire position. The position is relative to the top corner of the map.
+```C++
+void move(const Vector2 rate)
+```
+Function to move the map relatively from its position.
+```C++
+void draw(sf::RenderTarget& target, sf::RenderStates states) const
+```
+This function is called to draw the entire map on the screen.
