@@ -106,6 +106,7 @@ int main()
 }
 ```
 Well done, our map is ready!
+Note: you can now try to use multiple layers to compose your map. Just create a new layer configuration file and add it like we have seen.
 
 ##### 5) Map positioning
 Positioning our map is something essential. For setting a relative position to the map you can call:
