@@ -1,6 +1,6 @@
 #### MDataLoader class reference
 ___
-*MDataLoader is a class used by Map to load all its data, including matrices, from parameters that user informed.*
+*MDataLoader is a class used by Map to load all its data, including matrices, from parameters that user informed. All these functions are not called by the user but by the interface Map.*
 ##### Public member functions
 ___
 ```C++
