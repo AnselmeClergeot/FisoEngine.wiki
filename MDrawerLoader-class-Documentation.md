@@ -69,7 +69,7 @@ bool fileExists(const std::string path)
 ```
 Method that returns true if the path is good, otherwise it returns false.
 ```C++
-void setSpritesheetPath(const std::string path)
+void setTilesetPath(const std::string path)
 ```
 Method to set the path of the map spritesheet.
 ```C++
