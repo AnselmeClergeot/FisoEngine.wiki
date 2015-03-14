@@ -32,25 +32,51 @@ Matrix3d &getTempConf()
 ```
 Method to get a reference to the temporary Matrix3d.
 ```C++
-void loadMatrices()
+Matrix3d &getPermConf()
 ```
-Method to fill the MData matrices from the loading files.
+Method to get a reference to the permanent Matrix3d.
 ```C++
-void equalizeMatrices()
+Vector2 getSize()
 ```
-Method to equalize the MData two matrices.
-
+Method to get map dimensions.
+```C++
+Vector2 getPosition() const
+```
+Method to get map positon.
+```C++
+Vector2 getTileSize() const
+```
+Method to get tile size.
+```C++
+unsigned int getTileBaseHeight() const
+```
+Method to get tile base height.
 ##### Private attributes
 ___
 ```C++
-std::vector<std::string> paths
+Matrix3d m_tempConf
 ```
-Container of the loading files paths.
+Temporary Matrix3d
 ```C++
-MData &m_data
+Matrix3d m_permConf
 ```
-Reference to the Map MData.
-
+Permanent Matrix3d
+```C++
+Vector2 m_size
+```
+Map dimensions in tiles
+```C++
+Vector2 m_position
+```
+Map position in pixels
+```C++
+Vector2 m_tileSize
+```
+Tile dimensions.
+```C++
+unsigned int m_tileBaseHeight
+```
+Tile base height.
 ##### Detailed description
 ___
 The MDataLoader class is charged to load all essential map data including matrices and send these date to MData class. Its methods like load or save are called by the interface class Map and not directly by the user.
