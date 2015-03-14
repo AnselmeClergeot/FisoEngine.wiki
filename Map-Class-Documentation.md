@@ -167,3 +167,4 @@ A layer config file looks like that (for a map of 10 tile width for example):
 1,1,1,1,1,1,1,1,1,3
 1,1,1,1,1,1,1,1,3,1
 ```
+Do not panic, you can use <a href="http://dambots.com/dame-editor/">DAME</a> to easily edit your map.
