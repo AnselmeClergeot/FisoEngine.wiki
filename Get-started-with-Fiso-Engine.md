@@ -26,7 +26,7 @@ Actually pretty simple: 10 tile width, 10 lines, and 10 number per lines separat
 *_Hey, I want to create big maps, and I will have to edit them on my notepad?! That's so boring!*<br/>
 No, of course no, you can use the <a href="http://dambots.com/dame-editor/">DAME software</a> to easily edit your maps! This software is pretty instinctive, I think I don't need to make a tutorial how to use it.
 
-##### 3) Creating our first spritesheet!
-Before starting to code, there remains one thing to do: creating our spritesheet.<br/>
-A spritesheet is the image that contains all the tile images. Like <a href="http://www.google.fr/imgres?imgurl=http%3A%2F%2Fopengameart.org%2Fsites%2Fdefault%2Ffiles%2Fterrain_0.png&imgrefurl=http%3A%2F%2Fopengameart.org%2Fcontent%2Fmodified-isometric-64x64-outside-tileset&h=1024&w=640&tbnid=-ZTsYIGn-F5tDM%3A&zoom=1&docid=ZpFSq1xZtEndKM&ei=gmMEVdy2JOSt7gbRgYGYBA&tbm=isch&iact=rc&uact=3&dur=1234&page=1&start=0&ndsp=20&ved=0CCQQrQMwAQ">this</a>.<br/>
-But our spritesheet will
+##### 3) Creating our tileset!
+Before starting to code, there remains one thing to do: creating our tileset.<br/>
+A tileset is the image that contains all the tile images. Like <a href="http://www.google.fr/imgres?imgurl=http%3A%2F%2Fopengameart.org%2Fsites%2Fdefault%2Ffiles%2Fterrain_0.png&imgrefurl=http%3A%2F%2Fopengameart.org%2Fcontent%2Fmodified-isometric-64x64-outside-tileset&h=1024&w=640&tbnid=-ZTsYIGn-F5tDM%3A&zoom=1&docid=ZpFSq1xZtEndKM&ei=gmMEVdy2JOSt7gbRgYGYBA&tbm=isch&iact=rc&uact=3&dur=1234&page=1&start=0&ndsp=20&ved=0CCQQrQMwAQ">this</a>.<br/>
+But our tileset will look slightly different: the tile images will be ordered on the vertical axis, stucked to the right. Why? Because the horizontal axis will be used to store the animations frames.
