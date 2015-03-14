@@ -10,7 +10,7 @@ The only constructor.
 ```C++
 void load()
 ```
-Method to start calculating/loading MDrawer stuff
+Method to start calculating/loading MDrawer stuff.
 ```C++
 bool fileExists(const std::string path)
 ```
@@ -26,7 +26,7 @@ Method to load the spritesheet from the path.
 ```C++
 void setTilesTex()
 ```
-Method to set the spritesheet at all tiles.
+Method to set the spritesheet to all tiles.
 ```C++
 void setTilesRect()
 ```
@@ -51,59 +51,54 @@ std::string m_path
 Path of the spritesheet image.
 ##### Detailed description
 ___
-MDrawer class is charged of drawing the entire map on the screen. The data of this class is loaded by MDrawerLoader and other functions are called by the interface class Map.
+MDrawerLoader class is charged of loading all MDrawer stuff, such as spritesheet, creating sprites, etc. The loading is launched by class interface Map and not directly by the user.
 ##### Constructor and Destructor documentation
 ___
 ```C++
-MDrawer(MData &data)
+MDrawerLoader(MDrawer &drawer, MData &data)
 ```
-The only constructor available, to set private MData link.
+The only constructor available, to set private MData and MDrawer references.
 ##### Member functions documentation
 ___
 ```C++
-sf::Texture &getTexture()
+void load()
 ```
-Method to get a reference to the spritesheet texture (usefull for MDrawerLoader)
+Method to start calculating/loading MDrawer stuff.
 ```C++
-std::vector<sf::Sprite> &getTileList()
+bool fileExists(const std::string path)
 ```
-Method to get a reference to the tile image lists (usefull for MDrawerLoader)
+Method that returns true if the path is good, otherwise it returns false.
 ```C++
-void updateAt(const unsigned int i)
+void setSpritesheetPath(const std::string path)
 ```
-Method to update appearence of certain tile, in terms of the MData temporary Matrix3d.
+Method to set the path of the map spritesheet.
 ```C++
-void updatePosition()
+void loadTexture()
 ```
-Method to update the map position.
+Method to load the spritesheet from the path.
 ```C++
-void setTilePosition(const Vector3 coord)
+void setTilesTex()
 ```
-Method to set a specific tile screen position.
+Method to set the spritesheet to all tiles.
 ```C++
-void frameTile(const Vector2 coord, const unsigned int i)
+void setTilesRect()
 ```
-Method to frame a specific tile from tilesheet.
+Method to frame all tiles from the list.
 ```C++
-void draw(sf::RenderTarget& target, sf::RenderStates states) const
+void resizeTileList()
 ```
-Method to draw all the tiles, to draw the map. (Called by Map)
-```C++
-bool tileIsVisible(const Vector3 coord, sf::RenderTarget &target) const
-```
-Method that returns true if a certain tile is visible on the screen, otherwise it returns false.
-
+Method to resize the tiles list.
 ##### Private attributes documentation
 ___
 ```C++
-sf::Texture m_texture
+MDrawer &m_drawer
 ```
-The spritesheet texture.
+Reference to the MDrawer, to send it loaded data.
 ```C++
-std::vector<sf::Sprite> m_tileSprites
+MData &m_data
 ```
-The tile lists, one image per tile.
+Reference to the MData, to get essential data.
 ```C++
-MData &m_data;
+std::string m_path
 ```
-Reference to MData to get some essential data.
+Path of the spritesheet image.
