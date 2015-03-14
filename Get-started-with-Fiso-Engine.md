@@ -132,3 +132,6 @@ And you can admire your beautiful map on screen!
 void setTileAt(const Vector3 coord, const unsigned int tile, bool modifConf, bool modifDraw)
 ```
 **Getting tile number at precise coordinates**: You have to call:
+```C++
+unsigned int getTileAt(const Vector3 coord)
+```
