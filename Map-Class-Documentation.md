@@ -139,3 +139,5 @@ ___
 Map::Map()
 ```
 Just the default constructor.
+##### Member functions documentation
+___
