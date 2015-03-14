@@ -112,3 +112,22 @@ Relative MDrawerLoader loader class.
 ##### Detailed description
 ___
 Map class is the class that user manipulated to handles all the map events.
+Usage example:
+```C++
+Map map;
+
+map.addLayerFile("layer1.map");
+
+carte.setTexture("texture.png");
+carte.setTileSize(Vector2(64, 72));
+carte.setTileBaseHeight(32);
+
+carte.setPosition(230, 230);
+
+carte.init();
+
+carte.move(100, 200);
+
+carte.setTileAt(9, 9, 0, 1, true, true);
+carte.save();
+```
