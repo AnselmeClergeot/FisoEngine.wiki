@@ -62,3 +62,31 @@ Function to move the map.
 void move(const unsigned int rx, const unsigned int ry)
 ```
 Function to move the map.
+```C++
+void draw(sf::RenderTarget& target, sf::RenderStates states) const
+```
+Function to draw the map on screen.
+```C++
+Vector3 getDimensions() const
+```
+Function to get the map 3D dimensions.
+```C++
+Vector2 getPosition() const
+```
+Function to get the map position.
+```C++
+Vector2 getTileSize() const
+```
+Function to get the global tile size.
+```C++
+unsigned int getTileBaseHeight() const
+```
+Function to get the height of the base of the game tiles.
+```C++
+unsigned int getTileAt(const Vector3 coord)
+```
+Function to get the tile number at a specific map 3D coordinates.
+```C++
+unsigned int getTileAt(const unsigned int x, const unsigned int y, const unsigned int z)
+```
+Function to get the tile number at a specific map 3D coordinates.
