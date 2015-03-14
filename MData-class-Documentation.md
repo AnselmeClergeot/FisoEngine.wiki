@@ -4,33 +4,33 @@ ___
 ##### Public member functions
 ___
 ```C++
-MDataLoader(MData &data)
+MData()
 ```
-The only constructor.
+The default constructor.
 ```C++
-bool fileExists(const std::string path)
+void setSize(const Vector2 size)
 ```
-Method to know if a file exists.
+Method to set map dimensions.
 ```C++
-void addLoadFile(const std::string path)
+void setPosition(const Vector2 position)
 ```
-Method to add a layer-config file.
+Method to set map position.
 ```C++
-void load()
+void move(const Vector2 rate)
 ```
-Method to start calculating and setting data to MData.
+Method to move map position.
 ```C++
-void save()
+void setTileSize(const Vector2 size)
 ```
-Method to save the map-configuration into the loading files.
+Method to set map tile size.
 ```C++
-void resizeMatrices()
+void setTileBaseHeight(const unsigned int h)
 ```
-Method to resize the MData two matrices.
+Method to set the map tiles base height.
 ```C++
-void loadMapSize()
+Matrix3d &getTempConf()
 ```
-Method to calculate and set the map dimensions.
+Method to get a reference to the temporary Matrix3d.
 ```C++
 void loadMatrices()
 ```
