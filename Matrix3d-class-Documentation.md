@@ -11,9 +11,18 @@ Matrix3d()
 ```
 The default constructor.
 ```C++
+Matrix3d(const unsigned int w, const unsigned int h, const unsigned int d)
+```
+Second constructor.
+```C++
+Matrix3d(const unsigned int w, const unsigned int h, const unsigned int d, const unsigned int f)
+```
+Third constructor.
+```C++
 Matrix3d(const Matrix3d &matrix)
 ```
 Copy constructor.
+
 ```C++
 void operator=(const Matrix3d &matrix)
 ```
@@ -37,23 +46,10 @@ Array height
 unsigned int m_d
 ```
 Array depth
-##### Outside of class functions
-```C++
-Vector2 operator+(const Vector2 &v1, const Vector2 &v2)
-```
-\+ operator
-```C++
-Vector2 operator-(const Vector2 &v1, const Vector2 &v2)
-```
-\- operator
-```C++
-bool operator==(const Vector2 &v1, const Vector2 &v2)
-```
-== operator
-___
 ##### Detailed description
 ___
-Vector2 is a class that contains 2 data x and y. You can use Vector2 to store 2D coordinates.
+Matrix3d is a class which allows user to simply manage a 3D array. 
+The class emulates a simple 1D vector into 3D and offers many simple accessors.
 Usage example:
 ```C++
 Vector2 vc1();
