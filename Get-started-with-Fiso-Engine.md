@@ -21,4 +21,20 @@ int main()
 }
 ```
 ##### 3) Editing our map!
-Before start coding, let's begin editing our map, to have 
+Before start coding, let's begin editing our map. We have to create **layer files**.<br/>
+If you have a map of 4 floors, you have to create 4 layer files.<br/>
+Let's start editing a map of one floor only. Takes your favourite text-editor and create a file named layer1.map, or whatever extension you want. <br/>
+*_Wait, what did I have to put in my file?*
+Let me show you an example layer file for a map of 10 tile width:
+```C++
+1,1,1,1,1,1,1,1,1,3
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,3
+1,1,1,1,1,1,1,1,1,3
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,3
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,3
+1,1,1,1,1,1,1,1,3,1
+```
