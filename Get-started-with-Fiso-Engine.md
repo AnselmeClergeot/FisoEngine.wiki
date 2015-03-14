@@ -28,4 +28,5 @@ No, of course no, you can use the <a href="http://dambots.com/dame-editor/">DAME
 
 ##### 3) Creating our first spritesheet!
 Before starting to code, there remains one thing to do: creating our spritesheet.<br/>
-A spritesheet is the image that contains all the tile images. Like this:
+A spritesheet is the image that contains all the tile images. Like <a href="http://www.google.fr/imgres?imgurl=http%3A%2F%2Fopengameart.org%2Fsites%2Fdefault%2Ffiles%2Fterrain_0.png&imgrefurl=http%3A%2F%2Fopengameart.org%2Fcontent%2Fmodified-isometric-64x64-outside-tileset&h=1024&w=640&tbnid=-ZTsYIGn-F5tDM%3A&zoom=1&docid=ZpFSq1xZtEndKM&ei=gmMEVdy2JOSt7gbRgYGYBA&tbm=isch&iact=rc&uact=3&dur=1234&page=1&start=0&ndsp=20&ved=0CCQQrQMwAQ">this</a>.<br/>
+
