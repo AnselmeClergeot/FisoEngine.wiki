@@ -90,3 +90,21 @@ Function to get the tile number at a specific map 3D coordinates.
 unsigned int getTileAt(const unsigned int x, const unsigned int y, const unsigned int z)
 ```
 Function to get the tile number at a specific map 3D coordinates.
+
+##### Private attributes
+```C++
+MData m_data
+```
+Relative data class.
+```C++
+MDataLoader m_dataLoader
+```
+Relative loader class.
+```C++
+MDrawer m_drawer
+```
+Relative drawer class.
+```C++
+MDrawerLoader m_drawerLoader
+```
+Relative drawer loader class.
