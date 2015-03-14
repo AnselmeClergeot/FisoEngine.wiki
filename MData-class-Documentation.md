@@ -1,6 +1,6 @@
 #### MData class reference
 ___
-*MData is the class that contains all the map data, from dimensions, tile dimensions, to configuration matrices, etc. These methods are called by the interface class Map or by the class loader MDataLoader.*
+*MData is the class that contains all the map data, from dimensions, tile dimensions, to configuration matrices, etc. These methods are called by the interface class Map or by the class loader MDataLoader, not directly by the user.*
 ##### Public member functions
 ___
 ```C++
