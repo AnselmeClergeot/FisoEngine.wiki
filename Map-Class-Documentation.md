@@ -112,6 +112,7 @@ Relative MDrawerLoader loader class.
 ##### Detailed description
 ___
 Map class is the class that user manipulated to handles all the map events.
+Thus, it is an interface and does not load/calulate/render the Map itself.
 Usage example:
 ```C++
 Map map;
@@ -132,3 +133,9 @@ carte.setTileAt(9, 9, 0, 1, true, true);
 carte.save();
 // And you can use all the usefull getters
 ```
+##### Constructor and Destructor documentation
+___
+```C++
+Map::Map()
+```
+Just the default constructor.
