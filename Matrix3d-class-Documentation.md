@@ -67,11 +67,11 @@ Function to get array depth.
 ```C++
 unsigned int get3dIter(const unsigned int x, const unsigned int y, const unsigned int z)
 ```
-Function to get 3D iterator from 3D coordinates.
+Function to get global iterator from 3D coordinates.
 ```C++
 unsigned int get2dIter(const unsigned int x, const unsigned int y)
 ```
-Function to get 2D iterator from 2D coordintates. (No report with 3D but still usefull)
+Function to get global iterator from 2D coordintates.
 ```C++
 Vector2 get2dFromIter(const unsigned int iter)
 ```
@@ -141,11 +141,11 @@ Method to clear the matrix data.
 ```C++
 int &at(const unsigned int x, const unsigned int y, const unsigned int z)
 ```
-Method that returns a reference to the matrix data index concerned by the 3D coordinates (like operator[]).
+Method that returns a reference to the matrix data index concerned by the 3D coordinates (like operator[][][]).
 ```C++
 int &at(const unsigned int index)
 ```
-Method that returns a reference to the matrix data index concerned by the global iterator (cells count).
+Method that returns a reference to the matrix data index concerned by the global iterator (like operator[]).
 ```C++
 unsigned int getSize() const
 ```
