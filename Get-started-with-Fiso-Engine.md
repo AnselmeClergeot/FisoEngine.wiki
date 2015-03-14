@@ -117,3 +117,11 @@ Or you can move the map relatively from its position by calling:
 myMap.move(rateX, rateY);
 ```
 You can call the positioning methods before the map initialization.
+
+##### 6) Finally, let's draw our map!
+To draw your map, you have to draw it inside your event loop. <br/>
+For SFML it's:
+```C++
+myWindow.draw(myMap);
+```
+And you can admire your beautiful map on screen!
