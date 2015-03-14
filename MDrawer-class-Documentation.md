@@ -95,7 +95,7 @@ Method to draw all the tiles, to draw the map. (Called by Map)
 ```C++
 bool tileIsVisible(const Vector3 coord, sf::RenderTarget &target) const
 ```
-Method that returns true if a certain tile is visible on the screen, otherwise it returns false
+Method that returns true if a certain tile is visible on the screen, otherwise it returns false.
 
 ##### Private attributes documentation
 ___
