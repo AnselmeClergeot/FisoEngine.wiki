@@ -23,7 +23,7 @@ void addLayerFile(const std::string path)
 ```
 Function to add a layer to the map from its configuration file.
 ```C++
-void setTexture(const std::string path)
+void setTileset(const std::string path)
 ```
 Function to set the map tilesheet.
 ```C++
@@ -169,7 +169,7 @@ A layer config file looks like that (for a map of 10 tile width for example):
 ```
 Do not panic, you can use <a href="http://dambots.com/dame-editor/">DAME</a> to easily edit your map.
 ```C++
-void setTexture(const std::string path)
+void setTileset(const std::string path)
 ```
 Function to set the map tilesheet path. (Has to be called before init())
 ```C++
