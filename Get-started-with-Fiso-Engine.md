@@ -37,13 +37,38 @@ If your tileset is composed as the same way, we can go on!
 
 ##### 4) Let's start to code!
 First, don't forget to put your layer file and your tileset image on the same folder as your project! When it's done, we can go on.<br/>
-Begin by including the Map header to your project.
+Begin by including the Map header to your project and instanciating
 ```C++
 #include "Map.h"
 
 int main()
 {
     Map myMap;
+
+    return 0;
+}
+```
+Then you have to add your layer file by doing:
+```C++
+#include "Map.h"
+
+int main()
+{
+    Map myMap;
+    myMap.addLayerFile("yourLayer.yourExtension");
+
+    return 0;
+}
+```
+We also have to set our tileset:
+```C++
+#include "Map.h"
+
+int main()
+{
+    Map myMap;
+    myMap.addLayerFile("yourLayer.yourExtension");
+    myMap.setTileset("yourTileset.png/jpg/etc");
 
     return 0;
 }
