@@ -16,5 +16,7 @@ Then, we have to instanciate a Map:
 int main()
 {
     Map myMap;
+    
+    return 0;
 }
 ```
