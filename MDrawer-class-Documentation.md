@@ -1,6 +1,6 @@
 #### MDrawer class reference
 ___
-*MDrawer class is charged of drawing the entire map tiles on the screen. These methods are called by interface class Map and not directly by the user.*
+*MDrawer class is charged of drawing the entire map on the screen. These methods are called by interface class Map or by MDrawerLoader when loading.*
 ##### Public member functions
 ___
 ```C++
