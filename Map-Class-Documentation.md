@@ -92,19 +92,23 @@ unsigned int getTileAt(const unsigned int x, const unsigned int y, const unsigne
 Function to get the tile number at a specific map 3D coordinates.
 
 ##### Private attributes
+___
 ```C++
 MData m_data
 ```
-Relative data class.
+Relative MData class.
 ```C++
 MDataLoader m_dataLoader
 ```
-Relative loader class.
+Relative MDataLoader class.
 ```C++
 MDrawer m_drawer
 ```
-Relative drawer class.
+Relative MDrawer class.
 ```C++
 MDrawerLoader m_drawerLoader
 ```
-Relative drawer loader class.
+Relative MDrawerLoader loader class.
+##### Detailed description
+___
+Map class is the class that user manipulated to handles all the map events.
