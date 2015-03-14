@@ -150,3 +150,20 @@ Thus, before calling it, you have to informs all data that engine needs to know.
 void save()
 ```
 This function orders to MDataLoader to save the map configurations into the files that served to load the map.
+```C++
+void addLayerFile(const std::string path)
+```
+For each layer you want to have in your map, you have to call this function by sending the layer-config file path.
+A layer config file looks like that (for a map of 10 tile width for example):
+```C++
+1,1,1,1,1,1,1,1,1,3
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,3
+1,1,1,1,1,1,1,1,1,3
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,3
+1,1,1,1,1,1,1,1,1,1
+1,1,1,1,1,1,1,1,1,3
+1,1,1,1,1,1,1,1,3,1
+```
