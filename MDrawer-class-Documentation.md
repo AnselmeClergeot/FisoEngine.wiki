@@ -48,35 +48,14 @@ The spritesheet texture.
 ```C++
 std::vector<sf::Sprite> m_tileSprites
 ```
-The tile lists (tiles to draw)
+The tile lists (drawable tiles)
 ```C++
 MData &m_data;
 ```
 Reference to MData to get some essential data.
 ##### Detailed description
 ___
-Map class is the class that user manipulated to handles all the map events.
-Thus, it is an interface and does not load/calulate/render the Map itself.
-Usage example:
-```C++
-Map map;
-
-map.addLayerFile("layer1.map");
-
-carte.setTexture("texture.png");
-carte.setTileSize(Vector2(64, 72));
-carte.setTileBaseHeight(32);
-
-carte.setPosition(230, 230);
-
-carte.init();
-
-carte.move(100, 200);
-
-carte.setTileAt(9, 9, 0, 1, true, true);
-carte.save();
-// And you can use all the usefull getters
-```
+MDrawer class is charged of drawing the entire map on the screen. The data of this class is loaded by MDrawerLoader and other functions are called by the interface class Map.
 ##### Constructor and Destructor documentation
 ___
 ```C++
