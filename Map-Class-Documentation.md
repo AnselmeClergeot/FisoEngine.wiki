@@ -144,5 +144,9 @@ ___
 ```C++
 void init()
 ```
-init() orders to MDataLoader and MDrawerLoader to start loading/creating the map.
-Thus, before this function was called, 
+This function orders to MDataLoader and MDrawerLoader to start loading/creating the map.
+Thus, before calling it, you have to informs all data that engine needs to know. Before this function was called, you cannot do certains operations such as drawing it.
+```C++
+void save()
+```
+This function orders to MDataLoader to save the map configurations into the files that served to load the map.
