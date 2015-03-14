@@ -73,3 +73,18 @@ int main()
     return 0;
 }
 ```
+Then let's set the tile parameters:
+```C++
+#include "Map.h"
+
+int main()
+{
+    Map myMap;
+    myMap.addLayerFile("yourLayer.yourExtension");
+    myMap.setTileset("yourTileset.png/jpg/etc");
+    myMap.setTileSize(40, 40)//Set your real tile dimensions
+    myMap.setTileBaseHeight(20)//Set your real tile base height
+
+    return 0;
+}
+```
