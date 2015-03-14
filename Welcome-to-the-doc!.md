@@ -10,5 +10,5 @@
 * <a href="https://github.com/AnselmeClergeot/IsometricEngine/wiki/Map-Class-Documentation">Map class Documentation</a>
 * <a href="https://github.com/AnselmeClergeot/IsometricEngine/wiki/IsometricMath-file-Documentation">IsometricMath file Documentation</a>
 
-**Or get started with Fiso Engine with this tutorial:**
+**Or get started with Fiso Engine with this tutorial:**<br/>
 <a href="https://github.com/AnselmeClergeot/IsometricEngine/wiki/Get-started-with-Fiso-Engine">Get started with Fiso Engine</a>
