@@ -1,111 +1,56 @@
 #### MDataLoader class reference
 ___
-*MDataLoader is a class used by Map to load all its data, including matrices.*
+*MDataLoader is a class used by Map to load all its data, including matrices, from parameters that user informed.*
 ##### Public member functions
 ___
 ```C++
-Map()
+MDataLoader(MData &data)
 ```
-The default constructor.
+The only constructor.
 ```C++
-void init()
+bool fileExists(const std::string path)
 ```
-Function to start calculating the Map.
+Method to know if a file exists.
+```C++
+void addLoadFile(const std::string path)
+```
+Method to add a layer-config file.
+```C++
+void load()
+```
+Method to start calculating and setting data to MData.
 ```C++
 void save()
 ```
-Function to save the map configuration into the configuration files.
+Method to save the map-configuration into the loading files.
 ```C++
-void addLayerFile(const std::string path)
+void resizeMatrices()
 ```
-Function to add a layer to the map from its configuration file.
+Method to resize the MData two matrices.
 ```C++
-void setTexture(const std::string path)
+void loadMapSize()
 ```
-Function to set the map tilesheet.
+Method to calculate and set the map dimensions.
 ```C++
-void setTileSize(const Vector2 size)
+void loadMatrices()
 ```
-Function to set global tile dimensions in pixel.
+Method to fill the MData matrices from the loading files.
 ```C++
-void setTileSize(const unsigned int w, const unsigned int h)
+void equalizeMatrices()
 ```
-Function to set global tile dimensions in pixel.
-```C++
-void setTileBaseHeight(const unsigned int h)
-```
-Function to set the height of the base of the game tiles
-```C++
-void setTileAt(const Vector3 coord, const unsigned int tile, bool modifConf, bool modifDraw)
-```
-Function to set the tile at a specific map 3D coordinates.
-```C++
-void setTileAt(const unsigned int x, const unsigned int y, const unsigned int z, const unsigned int tile,bool modifConf, bool modifDraw)
-```
-Function to set the tile at a specific map 3D coordinates.
-```C++
-void setPosition(const Vector2 pos)
-```
-Function to set map position.
-```C++
-void setPosition(const unsigned int x, const unsigned int y)
-```
-Function to set map position.
-```C++
-void move(const Vector2 rate)
-```
-Function to move the map.
-```C++
-void move(const unsigned int rx, const unsigned int ry)
-```
-Function to move the map.
-```C++
-void draw(sf::RenderTarget& target, sf::RenderStates states) const
-```
-Function to draw the map on screen.
-```C++
-Vector3 getDimensions() const
-```
-Function to get the map 3D dimensions.
-```C++
-Vector2 getPosition() const
-```
-Function to get the map position.
-```C++
-Vector2 getTileSize() const
-```
-Function to get the global tile size.
-```C++
-unsigned int getTileBaseHeight() const
-```
-Function to get the height of the base of the game tiles.
-```C++
-unsigned int getTileAt(const Vector3 coord)
-```
-Function to get the tile number at a specific map 3D coordinates.
-```C++
-unsigned int getTileAt(const unsigned int x, const unsigned int y, const unsigned int z)
-```
-Function to get the tile number at a specific map 3D coordinates.
+Method to equalize the MData two matrices.
 
 ##### Private attributes
 ___
 ```C++
-MData m_data
+std::vector<std::string> paths
 ```
-Relative MData class.
+Container of the loading files paths.
 ```C++
-MDataLoader m_dataLoader
+MData &m_data
 ```
-Relative MDataLoader class.
-```C++
-MDrawer m_drawer
-```
-Relative MDrawer class.
-```C++
-MDrawerLoader m_drawerLoader
-```
-Relative MDrawerLoader loader class.
+Reference to the Map MData.
+
 ##### Detailed description
 ___
 Map class is the class that user manipulated to handles all the map events.
