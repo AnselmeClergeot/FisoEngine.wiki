@@ -43,37 +43,47 @@ int y
 y data
 
 ##### Outside of class functions
+```C++
+Vector2 operator+(const Vector2 &v1, const Vector2 &v2)
+```
++ operator
+```C++
+Vector2 operator-(const Vector2 &v1, const Vector2 &v2)
+```
+- operator
+```C++
+bool operator==(const Vector2 &v1, const Vector2 &v2)
+```
+== operator
 ___
 ##### Detailed description
 ___
-Map class is the class that user manipulated to handles all the map events.
-Thus, it is an interface and does not load/calulate/render the Map itself.
+Vector2 is a class that contains 2 data x and y. You can use Vector2 to store coordinates.
 Usage example:
 ```C++
-Map map;
+Vector2 vc1();
+vc1.x = 120;
+vc1.y = -100;
 
-map.addLayerFile("layer1.map");
-
-carte.setTexture("texture.png");
-carte.setTileSize(Vector2(64, 72));
-carte.setTileBaseHeight(32);
-
-carte.setPosition(230, 230);
-
-carte.init();
-
-carte.move(100, 200);
-
-carte.setTileAt(9, 9, 0, 1, true, true);
-carte.save();
-// And you can use all the usefull getters
+Vector2 vc2(100, 100);
+vc1+=vc2
+//...
 ```
 ##### Constructor and Destructor documentation
 ___
 ```C++
-Map::Map()
+Vector2::Vector2()
 ```
-Just the default constructor.
+This constructor sets x and y to 0.
+```C++
+Vector2::Vector2(const int paramx, const int paramy)
+```
+This constructor sets x and y to paramx and paramy.
+```C++
+Vector2(const Vector2 &vec)
+```
+This constructor sets x and y as the same of vec x and y.
+This constructor instanciates x a
 ##### Member functions documentation
 ___
 ```C++
