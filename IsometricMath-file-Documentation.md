@@ -13,3 +13,4 @@ ___
 ```C++
 Vector2 toIsometricPosition(const Vector3 coord, const MData &map_data)
 ```
+From the coordinates of a tile relatively to the map, this function returns a screen-position in pixels taking into account the map position.
