@@ -29,9 +29,9 @@ void operator=(const Matrix3d &matrix)
 Assignment operator
 
 ```C++
-void resize(const unsigned int w, const unsigned int h, const unsigned int d)
+void resize(const unsigned int w, const unsigned int h, const unsigned int d, const unsigned int fill)
 ```
-Function to resize vector
+Function to resize vector.
 ```C++
 void clear()
 ```
@@ -130,9 +130,9 @@ Constructor for setting Matrix 3D size + filling default number.
 ##### Member functions documentation
 ___
 ```C++
-void resize(const unsigned int w, const unsigned int h, const unsigned int d);
+void resize(const unsigned int w, const unsigned int h, const unsigned int d, const unsigned int fill);
 ```
-Method to resize the matrix with specific dimensions.
+Method to resize the matrix with specific dimensions and default filling value.
 ```C++
 void clear();
 ```
