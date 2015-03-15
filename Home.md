@@ -9,8 +9,10 @@ ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MDrawer-class-Documentation">MDrawer</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MDrawerLoader-class-Documentation">MDrawerLoader</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Map-class-Documentation">Map</a><br/>
+
 **Index of files documentation**<br/>
 ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/IsometricMath-file-Documentation">IsometricMath</a><br/>
-**Or learn how to use Fiso Engine with these tutorials:**
+
+**Tutorials:**
 * <a href="https://github.com/AnselmeClergeot/IsometricEngine/wiki/Get-started-with-Fiso-Engine">Get started with Fiso Engine</a>
