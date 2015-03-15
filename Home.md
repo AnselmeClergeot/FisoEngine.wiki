@@ -13,6 +13,8 @@ ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MDrawerLoader-class-Documentation">MDrawerLoader</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Map-class-Documentation">Map</a><br/>
 
+*Shadows classes*<br/>
+
 **Index of files documentation:**<br/>
 ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/IsometricMath-file-Documentation">IsometricMath</a><br/>
