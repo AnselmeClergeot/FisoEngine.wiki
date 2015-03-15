@@ -1,4 +1,4 @@
-### Welcome to the Fiso Engine doc!
+### Welcome to the Fiso Engine wiki!
 **Here you can access all engine classes doc:**<br/>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MData-class-Documentation">MData</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MDataLoader-class-Documentation">MDataLoader</a>
