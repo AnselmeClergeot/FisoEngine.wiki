@@ -18,7 +18,8 @@ ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/SDataLoader-class-Documentation">SDataLoader</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/SDrawer-class-Documentation">SDrawer</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/SDrawerLoader-class-Documentation">SDrawerLoader</a>
-* <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/ShadowsInterface-class-Documentation">ShadowsInterface</a><br/>
+* <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/ShadowsInterface-class-Documentation">ShadowsInterface</a>
+
 **Index of files documentation:**<br/>
 ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/IsometricMath-file-Documentation">IsometricMath</a><br/>
