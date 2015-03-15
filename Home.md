@@ -1,5 +1,5 @@
 ### Welcome to the Fiso Engine wiki!
-**Index of classes documentation**<br/>
+**Index of classes documentation:**<br/>
 ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Vector2-class-Documentation">Vector2</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Vector3-class-Documentation">Vector3</a>
@@ -10,9 +10,10 @@ ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MDrawerLoader-class-Documentation">MDrawerLoader</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Map-class-Documentation">Map</a><br/>
 
-**Index of files documentation**<br/>
+**Index of files documentation:**<br/>
 ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/IsometricMath-file-Documentation">IsometricMath</a><br/>
 
-**Tutorials:**
+**Tutorials:**<br/>
+___
 * <a href="https://github.com/AnselmeClergeot/IsometricEngine/wiki/Get-started-with-Fiso-Engine">Get started with Fiso Engine</a>
