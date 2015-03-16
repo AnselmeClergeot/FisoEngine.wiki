@@ -16,36 +16,48 @@ std::vector<sf::Sprite> &getTiles()
 ```
 To get a reference to the list of tiles for (loader).
 ```C++
+Matrix3d &getConfig()
+```
+To get a reference to the tilegroup configuration.
+```C++
+unsigned int getSize() const
+```
+To get the tilegroup tile number.
+```C++
+sf::Sprite &spriteAt(const unsigned int index)
+```
+To get a reference to a certain tile.
+```C++
 void updatePosition()
 ```
-Method to update the global tile group position.
+To update the global tilegroup position.
+```C++
+void setTilePosition(const Vector3 coord)
+```
+To cet a certain tile position.
 ```C++
 void updateTile(const unsigned int index)
 ```
-To update the appearance of a specific tile.
+To update a certain tile appearance.
 ```C++
 void frameTile(const unsigned int index, const Vector2 coord)
 ```
-To set a specific tile tileset-coordinate.
-```C++
-void draw(sf::RenderTarget& target, sf::RenderStates states, const unsigned int layer) const
-```
-To draw a certain tile-group layer.
+To set a certain tile tileset-coordinates.
 
 ##### Private attributes
 ___
 ```C++
-TileGroupData m_data
+sf::Texture m_tileset
 ```
-The tile-group data.
+The tileset texture.
 ```C++
-TileGroupLoader m_loader
+std::vector<sf::Sprite> m_tiles
 ```
-The tile-group loader
+The list of tiles.
 ```C++
-TileGroupDrawer m_drawer
+Matrix3d &m_config
 ```
-The tile-group drawer.
+A reference to the tilegroup configuration matrix.
 
 ##### Detailed description
 ___
