@@ -58,16 +58,20 @@ The list of tiles.
 Matrix3d &m_config
 ```
 A reference to the tilegroup configuration matrix.
+```C++
+MData &m_mapData
+```
+A reference to the MData.
 
 ##### Detailed description
 ___
-TileGroup is a class (using TileGroupData, Loader and Drawer) that from a tileset and an array-configuration creates a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example). It offers methods such as setting a specific tile tileset-coordinates, updating the global position from the Map position, drawing a specific tile-layer, etc... The advantage of a such class is the possibility of handling the screen-map and its shadows as the same way (Because these two elements are in fact group of tiles).
+TileGroupData is the class that contains all the TileGroup data such as tile list, configuration, etc... This class is loaded by TileGroupLoader.
 ##### Constructor and Destructor documentation
 ___
 ```C++
-TileGroup(Matrix3d &config, MData &mapData)
+TileGroupData(Matrix3d &config, MData &mapData)
 ```
-The only constructor avalaible, to get a reference to the configuration and to the MData.
+The only constructor avalaible, to get a reference to the tilegroup configuration and to the MData.
 ##### Member functions documentation
 ```C++
 void setTilesetPath(const std::string path)
