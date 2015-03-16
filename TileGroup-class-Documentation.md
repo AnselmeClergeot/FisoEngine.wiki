@@ -49,7 +49,7 @@ The tile-group drawer.
 
 ##### Detailed description
 ___
-TileGroup is a class (using TileGroupData, Loader and Drawer) that from a tileset and a matrix configuration creates a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example). It offers methods such as setting a specific tile tileset-coordinates, updating the global position from the Map position, drawing a specific tile-layer... The advantage of a such class is the possibility of handling the map and its shadows as the same way.
+TileGroup is a class (using TileGroupData, Loader and Drawer) that from a tileset and a matrix configuration creates a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example). It offers methods such as setting a specific tile tileset-coordinates, updating the global position from the Map position, drawing a specific tile-layer... The advantage of a such class is the possibility of handling the map drawing and its shadows as the same way (Because these two elements are "roughly" group of tiles).
 ##### Constructor and Destructor documentation
 ___
 ```C++
