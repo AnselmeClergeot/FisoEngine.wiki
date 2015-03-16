@@ -26,31 +26,12 @@ To update the appearance of a specific tile.
 ```C++
 void frameTile(const unsigned int index, const Vector2 coord)
 ```
-To set
+To set a specific tile tileset-coordinate.
 ```C++
-Matrix3d &getTempConf()
+void draw(sf::RenderTarget& target, sf::RenderStates states, const unsigned int layer) const
 ```
-Method to get a reference to the temporary Matrix3d.
-```C++
-Matrix3d &getPermConf()
-```
-Method to get a reference to the permanent Matrix3d.
-```C++
-Vector2 getSize()
-```
-Method to get map dimensions.
-```C++
-Vector2 getPosition() const
-```
-Method to get map positon.
-```C++
-Vector2 getTileSize() const
-```
-Method to get tile size.
-```C++
-unsigned int getTileBaseHeight() const
-```
-Method to get tile base height.
+To draw a certain tile-group layer.
+
 ##### Private attributes
 ___
 ```C++
