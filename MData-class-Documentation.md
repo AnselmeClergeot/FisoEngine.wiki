@@ -60,7 +60,7 @@ Temporary Matrix3d.
 ```C++
 Matrix3d m_permConf
 ```
-Permanent Matrix3dL
+Permanent Matrix3d
 ```C++
 Vector2 m_size
 ```
