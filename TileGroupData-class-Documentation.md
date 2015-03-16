@@ -127,4 +127,4 @@ A reference to the tilegroup configuration matrix.
 ```C++
 MData &m_mapData
 ```
-A reference to the MData.
+A reference to the MData, to get some essential data to do certain operations.
