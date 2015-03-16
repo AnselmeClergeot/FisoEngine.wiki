@@ -1,16 +1,12 @@
 ### Welcome to the Fiso Engine wiki!
 **Index of classes documentation:**<br/>
 ___
-*Utilities classes*<br/>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Vector2-class-Documentation">Vector2</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Vector3-class-Documentation">Vector3</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Matrix3d-class-Documentation">Matrix3d</a>
-
-*Map classes*<br/>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MData-class-Documentation">MData</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MDataLoader-class-Documentation">MDataLoader</a>
-* <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MDrawer-class-Documentation">MDrawer</a>
-* <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MDrawerLoader-class-Documentation">MDrawerLoader</a>
+* <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/TileGroup-class-Documentation">TileGroup</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Map-class-Documentation">Map</a><br/>
 
 ___
