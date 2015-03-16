@@ -4,29 +4,29 @@ ___
 ##### Public member functions
 ___
 ```C++
-MData()
+TileGroup(Matrix3d &config, MData &mapData)
 ```
-The default constructor.
+The only constructor avalaible.
 ```C++
-void setSize(const Vector2 size)
+void setTilesetPath(const std::string path)
 ```
-Method to set map dimensions.
+To set the TileGroup tileset image path.
 ```C++
-void setPosition(const Vector2 position)
+void initialize()
 ```
-Method to set map position.
+To start creating/configurating the tile group.
 ```C++
-void move(const Vector2 rate)
+void updatePosition()
 ```
-Method to move map position.
+Method to update the global tile group position.
 ```C++
-void setTileSize(const Vector2 size)
+void updateTile(const unsigned int index)
 ```
-Method to set map tile size.
+To update the appearance of a specific tile.
 ```C++
-void setTileBaseHeight(const unsigned int h)
+void frameTile(const unsigned int index, const Vector2 coord)
 ```
-Method to set the map tiles base height.
+To set
 ```C++
 Matrix3d &getTempConf()
 ```
