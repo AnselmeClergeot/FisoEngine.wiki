@@ -1,6 +1,6 @@
 #### TileGroup class reference
 ___
-*TileGroup is a class that from a tileset and a matrix configuration creates a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example).*
+*TileGroup is a class that from a tileset and an array-configuration creates a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example).*
 ##### Public member functions
 ___
 ```C++
@@ -49,82 +49,49 @@ The tile-group drawer.
 
 ##### Detailed description
 ___
-TileGroup is a class (using TileGroupData, Loader and Drawer) that from a tileset and a matrix configuration creates a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example). It offers methods such as setting a specific tile tileset-coordinates, updating the global position from the Map position, drawing a specific tile-layer... The advantage of a such class is the possibility of handling the map drawing and its shadows as the same way (Because these two elements are "roughly" group of tiles).
+TileGroup is a class (using TileGroupData, Loader and Drawer) that from a tileset and an array-configuration creates a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example). It offers methods such as setting a specific tile tileset-coordinates, updating the global position from the Map position, drawing a specific tile-layer, etc... The advantage of a such class is the possibility of handling the screen-map and its shadows as the same way (Because these two elements are in fact group of tiles).
 ##### Constructor and Destructor documentation
 ___
 ```C++
-MData::MData()
+TileGroup(Matrix3d &config, MData &mapData)
 ```
-The default constructor.
+The only constructor avalaible, to get a reference to the configuration and to the MData.
 ##### Member functions documentation
-___
 ```C++
-void setSize(const Vector2 size)
+void setTilesetPath(const std::string path)
 ```
-Method to set map dimensions (Width is the same as height so we are using a Vector2d).
+To set the TileGroup tileset image path.
 ```C++
-void setPosition(const Vector2 position)
+void initialize()
 ```
-Method to set map position in pixels.
+To start creating/configurating the tile group.
 ```C++
-void move(const Vector2 rate)
+void updatePosition()
 ```
-Method to move map position, in pixels rate.
+Method to update the global tile group position form the position informed by MData.
 ```C++
-void setTileSize(const Vector2 size)
+void updateTile(const unsigned int index)
 ```
-Method to set tile dimensions in pixels.
+To update the appearance of a specific tile.
 ```C++
-void setTileBaseHeight(const unsigned int h)
+void frameTile(const unsigned int index, const Vector2 coord)
 ```
-Method to set the tile base height in pixels.
+To set a specific tile tileset-coordinate (frame).
 ```C++
-Matrix3d &getTempConf()
+void draw(sf::RenderTarget& target, sf::RenderStates states, const unsigned int layer) const
 ```
-Method to get a reference to the temporary Matrix3d. (Go to private members doc for more explanations)
-```C++
-Matrix3d &getPermConf()
-```
-Method to get a reference to the permanent Matrix3d. (Go to private members doc for more explanations)
-```C++
-Vector2 getSize()
-```
-Method to get map dimensions in tiles.
-```C++
-Vector2 getPosition() const
-```
-Method to get map positon in pixels.
-```C++
-Vector2 getTileSize() const
-```
-Method to get tile dimensions in pixels.
-```C++
-unsigned int getTileBaseHeight() const
-```
-Method to get tile base height in pixels.
+To draw a certain tile-group layer.
 ##### Private attributes documentation
 ___
 ```C++
-Matrix3d m_tempConf
+TileGroupData m_data
 ```
-This Matrix3d called "temporary" is used for drawing.
+The tile-group data, that contains tile list.
 ```C++
-Matrix3d m_permConf
+TileGroupLoader m_loader
 ```
-This Matrix3d called "permanent" contains the configuration that has to be saved in the configuration files and reload at next program execution.
+The tile-group loader, that configures the TileGroupData tile lists.
 ```C++
-Vector2 m_size
+TileGroupDrawer m_drawer
 ```
-Map dimensions in tiles.
-```C++
-Vector2 m_position
-```
-Map position in pixels.
-```C++
-Vector2 m_tileSize
-```
-Tile dimensions in pixels.
-```C++
-unsigned int m_tileBaseHeight
-```
-Tile base height in pixels.
+The tile-group drawer, that can draws a specific tile-layer on demand.
