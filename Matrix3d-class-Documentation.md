@@ -24,7 +24,7 @@ Matrix3d(const Matrix3d &matrix)
 Copy constructor.
 
 ```C++
-void operator=(const Matrix3d &matrix)
+Matrix3d& operator=(const Matrix3d &matrix)
 ```
 Assignment operator
 
@@ -129,6 +129,10 @@ Constructor for setting Matrix 3D size + filling default number.
 
 ##### Member functions documentation
 ___
+```C++
+Matrix3d& operator=(const Matrix3d &matrix)
+```
+Assignment operator, returns a reference to *this.
 ```C++
 void resize(const unsigned int w, const unsigned int h, const unsigned int d, const unsigned int fill);
 ```
