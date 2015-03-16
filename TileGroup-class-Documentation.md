@@ -1,6 +1,6 @@
 #### TileGroup class reference
 ___
-*TileGroup is a class that from a tileset create a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example).*
+*TileGroup is a class that from a tileset and a matrix configuration creates a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example).*
 ##### Public member functions
 ___
 ```C++
@@ -35,32 +35,21 @@ To draw a certain tile-group layer.
 ##### Private attributes
 ___
 ```C++
-Matrix3d m_tempConf
+TileGroupData m_data
 ```
-Temporary Matrix3d.
+The tile-group data.
 ```C++
-Matrix3d m_permConf
+TileGroupLoader m_loader
 ```
-Permanent Matrix3dL
+The tile-group loader
 ```C++
-Vector2 m_size
+TileGroupDrawer m_drawer
 ```
-Map dimensions in tiles.
-```C++
-Vector2 m_position
-```
-Map position in pixels.
-```C++
-Vector2 m_tileSize
-```
-Tile dimensions.
-```C++
-unsigned int m_tileBaseHeight
-```
-Tile base height.
+The tile-group drawer.
+
 ##### Detailed description
 ___
-The MData class is the container of all map essential data. It is used by many engine classes that needs these data. MData is loaded by MDataLoader and some setters are used by the interface class Map.
+TileGroup is a class (using TileGroupData, Loader and Drawer) that from a tileset and a matrix configuration creates a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example). It offers methods such as setting a specific tile tileset-coordinates, updating the global position from the Map position, drawing a specific tile-layer... The advantage of a such class is the possibility of handling the map and its shadows as the same way.
 ##### Constructor and Destructor documentation
 ___
 ```C++
