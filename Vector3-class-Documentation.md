@@ -19,7 +19,7 @@ Vector3(const Vector3 &vec);
 ```
 Copy constructor.
 ```C++
-void operator=(const Vector3 &vec)
+Vector3& operator=(const Vector3 &vec)
 ```
 Assignment operator
 ```C++
@@ -91,7 +91,7 @@ This constructor sets x, y and z as the same of vec x, y and z.
 ##### Member functions documentation
 ___
 ```C++
-void operator=(const Vector3 &vec)
+Vector3& operator=(const Vector3 &vec)
 ```
 Assignment operator
 ```C++
