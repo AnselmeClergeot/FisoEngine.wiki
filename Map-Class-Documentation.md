@@ -102,13 +102,9 @@ MDataLoader m_dataLoader
 ```
 Relative MDataLoader class.
 ```C++
-MDrawer m_drawer
+TileGroup m_tileGroup;
 ```
-Relative MDrawer class.
-```C++
-MDrawerLoader m_drawerLoader
-```
-Relative MDrawerLoader loader class.
+The map tilegroup.
 ##### Detailed description
 ___
 Map class is the class that user manipulated to handles all the map events.
@@ -231,9 +227,9 @@ MDataLoader m_dataLoader
 ```
 The MDataLoader class of the map
 ```C++
-MDrawer m_drawer
+TileGroup m_tileGroup;
 ```
-The drawer of the map.
+The TileGroup of the map itself, just the map tiles only.
 ```C++
 MDrawerLoader m_drawerLoader
 ```
