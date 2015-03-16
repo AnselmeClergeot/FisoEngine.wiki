@@ -19,7 +19,7 @@ Vector2(const Vector2 &vec);
 ```
 Copy constructor.
 ```C++
-void operator=(const Vector2 &vec)
+Vector2& operator=(const Vector2 &vec)
 ```
 Assignment operator
 ```C++
@@ -87,9 +87,9 @@ This constructor sets x and y as the same of vec x and y.
 ##### Member functions documentation
 ___
 ```C++
-void operator=(const Vector2 &vec)
+Vector2& operator=(const Vector2 &vec)
 ```
-Assignment operator
+Assignment operator, that returns a reference to *this.
 ```C++
 void operator+=(const Vector2 &vec)
 ```
