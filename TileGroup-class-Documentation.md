@@ -1,6 +1,6 @@
 #### TileGroup class reference
 ___
-*TileGroup is a class that load a tileset, create a tile list from the world size and offers many methods such as set global position, drawing a specific layer, etc... (Loading, drawing and stocking stuff is not handled by TileGroup itself but respectively by TileGroupLoader, TileGroupData and TileGroupDrawer).*
+*TileGroup is a class that from a tileset create a ready-to-use isometric group of ready-positioned tiles (for the map itself or its shadows for example).*
 ##### Public member functions
 ___
 ```C++
