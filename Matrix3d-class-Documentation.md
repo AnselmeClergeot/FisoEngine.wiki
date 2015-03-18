@@ -67,15 +67,15 @@ Function to get array depth.
 ```C++
 unsigned int get3dIter(const unsigned int x, const unsigned int y, const unsigned int z)
 ```
-Function to get global iterator from 3D coordinates.
+Function to get global vector position from 3D coordinates.
 ```C++
 unsigned int get2dIter(const unsigned int x, const unsigned int y)
 ```
-Function to get global iterator from 2D coordintates.
+Function to get vector position from 2D coordintates.
 ```C++
 Vector2 get2dFromIter(const unsigned int iter)
 ```
-Function to get 2D coordinates from global iterator. (No report with 3D but still usefull)
+Function to get 2D coordinates from global vector position. (No report with 3D but still usefull)
 ```C++
 std::vector<int> getData() const
 ```
@@ -169,15 +169,15 @@ Method that returns the matrix depth.
 ```C++
 unsigned int get3dIter(const unsigned int x, const unsigned int y, const unsigned int z)
 ```
-Method that returns a global iterator from 3D coordinates.
+Method that returns a global vector position from 3D coordinates.
 ```C++
 unsigned int get2dIter(const unsigned int x, const unsigned int y)
 ```
-Method that returns a global iterator from 2D coordinates.
+Method that returns a global vector position from 2D coordinates.
 ```C++
 Vector2 get2dFromIter(const unsigned int iter)
 ```
-Method that returns 2D coordinates corresponding to a global iterator.
+Method that returns 2D coordinates corresponding to a global vector position.
 ```C++
 std::vector<int> getData() const
 ```
