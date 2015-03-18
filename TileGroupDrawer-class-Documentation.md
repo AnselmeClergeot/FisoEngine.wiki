@@ -1,4 +1,4 @@
-#### TileGrouDrawer class reference
+#### TileGroupDrawer class reference
 ___
 *TileGroupDrawer is the class that is charged to draw certain layers on user demand.*
 ##### Public member functions
