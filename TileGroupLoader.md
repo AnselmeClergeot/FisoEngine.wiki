@@ -52,50 +52,46 @@ The TileGroupLoader class calculates/initializes all the TileGroupData stuff. Ti
 ##### Constructor and Destructor documentation
 ___
 ```C++
-MDataLoader(MData &data)
+TileGroupLoader(TileGroupData &data)
 ```
-This constructor give a reference to the Map MData, to get some usefull data for the loading.
+This constructor give a reference to the TileGroupData, the classes that have to be loaded.
 ##### Member functions documentation
 ___
 ```C++
 bool fileExists(const std::string path)
 ```
-This method returns true if the path informed is good, otherwise it returns false.
+Method to know if a file exists.
 ```C++
-void addLoadFile(const std::string path)
+void setTilesetPath(const std::string path)
 ```
-This method add a new path to the paths list if the path is good.
+Method to set the tileset path, to load the tileset later.
 ```C++
-void load()
+void loadTileset()
 ```
-This method, called by Map, starts calculating all the stuff and send data to MData.
+Method to load the tileset texture from the tileset path.
 ```C++
-void save()
+void resizeTileList()
 ```
-This method save into the files that served for the loading the permanent configuration matrix of MData.
+Method to resize the tile lists of TileGroupData.
 ```C++
-void resizeMatrices()
+void setTilesTileset()
 ```
-This method resizes the matrices of MData.
+Method to set the same tileset to all the tiles in the list.
 ```C++
-void loadMapSize()
+void setTilesRect()
 ```
-This method calculate from the file the dimensions of the map and send it to MData.
+Method to set all the tiles good starting tileset-coordinates. (for appearance)
 ```C++
-void loadMatrices()
+void initialize()
 ```
-Method to fill the MData permanent matrix from the configuration files.
-```C++
-void equalizeMatrices()
-```
-This method set the MData temporary matrix as the same of MData permanent matrix for the start of program.
+Method to start calculating/loading all the stuff using the above functions.
 ##### Private attributes documentation
 ___
 ```C++
-std::vector<std::string> m_paths
+std::string m_tilesetPath
 ```
-The list of paths to the configurations files to read.
+The tileset path for later loading.
 ```C++
-MData &m_data
+TileGroupData &m_data
 ```
-The reference to the MData, to send it data when calculated and loaded.
+Reference to the TileGroupData to load/send calculated stuff.
