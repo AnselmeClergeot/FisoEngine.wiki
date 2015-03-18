@@ -18,47 +18,22 @@ Method to draw a layer.
 ##### Private attributes
 ___
 ```C++
-MData m_data
+MData &m_mapData
 ```
-Relative MData class.
+Reference to MData.
 ```C++
-MDataLoader m_dataLoader
+TileGroupData &m_data
 ```
-Relative MDataLoader class.
-```C++
-TileGroup m_tileGroup;
-```
-The map tilegroup.
+Reference to the TileGroupData.
 ##### Detailed description
 ___
-Map class is the class that user manipulated to handles all the map events.
-Thus, it is an interface and does not load/calulate/render the Map itself.
-Usage example:
-```C++
-Map map;
-
-map.addLayerFile("layer1.map");
-
-carte.setTexture("texture.png");
-carte.setTileSize(Vector2(64, 72));
-carte.setTileBaseHeight(32);
-
-carte.setPosition(230, 230);
-
-carte.init();
-
-carte.move(100, 200);
-
-carte.setTileAt(9, 9, 0, 1, true, true);
-carte.save();
-// And you can use all the usefull getters
-```
+TileGroupDrawer is the class that, using TileGroupData (and some global map data from MData), draw a certain tile-layer, taking in account of each tile visibility, etc.
 ##### Constructor and Destructor documentation
 ___
 ```C++
-Map::Map()
+TileGroupDrawer(MData &mapData, TileGroupData &data)
 ```
-Just the default constructor.
+The only constructor, to get a reference to MData and the TileGroupData.
 ##### Member functions documentation
 ___
 ```C++
