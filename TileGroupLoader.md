@@ -38,17 +38,17 @@ Method to start calculating/loading all the stuff.
 ##### Private attributes
 ___
 ```C++
-std::vector<std::string> paths
+std::string m_tilesetPath
 ```
-Container of the loading files paths.
+The tileset path.
 ```C++
-MData &m_data
+TileGroupData &m_data
 ```
-Reference to the Map MData.
+Reference to the TileGroupData.
 
 ##### Detailed description
 ___
-The MDataLoader class is charged to load all essential map data including matrices and send these date to MData class. Its methods like load or save are called by the interface class Map and not directly by the user.
+The TileGroupLoader class calculates/initializes all the TileGroupData stuff. Till this class has not start loading the stuff, the TileGroup classes can't do anything such as drawing, or calling specific methods like updating a specific tile.
 ##### Constructor and Destructor documentation
 ___
 ```C++
