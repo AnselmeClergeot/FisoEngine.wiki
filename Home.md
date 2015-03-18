@@ -7,6 +7,8 @@ ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MData-class-Documentation">MData</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/MDataLoader-class-Documentation">MDataLoader</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/TileGroup-class-Documentation">TileGroup</a>
+* <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/TileGroupData-class-Documentation">TileGroupData</a>
+* <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/TileGroupLoader-class-Documentation">TileGroupLoader</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Map-class-Documentation">Map</a><br/>
 
 ___
