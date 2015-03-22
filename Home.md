@@ -11,6 +11,9 @@ ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/TileGroupDrawer-class-Documentation">TileGroupDrawer</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/TileGroupLoader-class-Documentation">TileGroupLoader</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Map-class-Documentation">Map</a><br/>
+* <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/ShadowsInterface-class-Documentation">ShadowsInterface</a><br/>
+* <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/SData-class-Documentation">SData</a><br/>
+* <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/SLoader-class-Documentation">SLoader</a><br/>
 
 ___
 **Index of files documentation:**<br/>
