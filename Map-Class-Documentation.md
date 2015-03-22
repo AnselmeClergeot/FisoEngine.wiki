@@ -37,7 +37,15 @@ Function to set global tile dimensions in pixel.
 ```C++
 void setTileBaseHeight(const unsigned int h)
 ```
-Function to set the height of the base of the game tiles
+Function to set the height of the base of the game tiles.
+```C++
+void setInvisibleTile(const unsigned int tile)
+```
+To set the map invisible tile number.
+```C++
+void addTranslucentTile(const unsigned int tile)
+```
+To add a translucent tile number.
 ```C++
 void setTileAt(const Vector3 coord, const unsigned int tile, bool modifConf, bool modifDraw)
 ```
@@ -83,6 +91,14 @@ unsigned int getTileBaseHeight() const
 ```
 Function to get the height of the base of the game tiles.
 ```C++
+unsigned int getInvisibleTile() const
+```
+To get the map invisible tile number.
+```C++
+bool isTranslucent(const unsigned int tile) const
+```
+To know if a tile type is translucent.
+```C++
 unsigned int getTileAt(const Vector3 coord)
 ```
 Function to get the tile number at a specific map 3D coordinates.
@@ -90,6 +106,10 @@ Function to get the tile number at a specific map 3D coordinates.
 unsigned int getTileAt(const unsigned int x, const unsigned int y, const unsigned int z)
 ```
 Function to get the tile number at a specific map 3D coordinates.
+```C++
+ShadowsInterface &shadows()
+```
+To get a reference to the shading system interface, for user.
 
 ##### Private attributes
 ___
