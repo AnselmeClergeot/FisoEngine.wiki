@@ -28,6 +28,14 @@ void setTileBaseHeight(const unsigned int h)
 ```
 Method to set the map tiles base height.
 ```C++
+void setInvisibleTile(const unsigned int tile)
+```
+To set the map invisible tile number.
+```C++
+void addTranslucentTile(const unsigned int tile)
+```
+To add a translucent tile number.
+```C++
 Matrix3d &getTempConf()
 ```
 Method to get a reference to the temporary Matrix3d.
@@ -51,6 +59,14 @@ Method to get tile size.
 unsigned int getTileBaseHeight() const
 ```
 Method to get tile base height.
+```C++
+unsigned int getInvisibleTile() const
+```
+To get the map invisible tile number.
+```C++
+bool isTranslucent(const unsigned int tile) const
+```
+To know if a tile type is translucent.
 ##### Private attributes
 ___
 ```C++
@@ -77,6 +93,14 @@ Tile dimensions.
 unsigned int m_tileBaseHeight
 ```
 Tile base height.
+```C++
+unsigned m_invisibleTile
+```
+The invisible tile number.
+```C++
+std::vector<unsigned int> m_translucentTiles
+```
+The list of translucent tiles numbers.
 ##### Detailed description
 ___
 The MData class is the container of all map essential data. It is used by many engine classes that needs these data. MData is loaded by MDataLoader and some setters are used by the interface class Map.
@@ -158,3 +182,11 @@ Tile dimensions in pixels.
 unsigned int m_tileBaseHeight
 ```
 Tile base height in pixels.
+```C++
+unsigned m_invisibleTile
+```
+The invisible tile number.
+```C++
+std::vector<unsigned int> m_translucentTiles
+```
+The list of translucent tiles numbers.
