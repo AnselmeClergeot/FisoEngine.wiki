@@ -24,5 +24,6 @@ ___
 **Tutorials:**<br/>
 ___
 * <a href="https://github.com/AnselmeClergeot/IsometricEngine/wiki/Get-started-with-Fiso-Engine">Get started with Fiso Engine</a>
+* <a href="https://github.com/AnselmeClergeot/IsometricEngine/wiki/Shading-your-map">Learn how to shade your map!</a>
 
 ___
