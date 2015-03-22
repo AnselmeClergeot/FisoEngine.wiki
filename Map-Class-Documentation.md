@@ -268,6 +268,10 @@ To know if a tile type is translucent.
 unsigned int getTileAt(const Vector3 coord)
 ```
 Function that returns the tile number at a specific map 3D coordinates.
+```C++
+ShadowsInterface &shadows()
+```
+To get a reference to the shading system interface, for that user can interact with it.
 ##### Private attributes documentation
 ___
 ```C++
