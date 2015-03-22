@@ -105,6 +105,22 @@ Relative MDataLoader class.
 TileGroup m_tileGroup;
 ```
 The map tilegroup.
+```C++
+SLoader m_shadowsLoader
+```
+The shading system loader.
+```C++
+SData m_shadowsData
+```
+The shading system global data.
+```C++
+TileGroup m_shadowsTilegroup
+```
+The shading system tilegroup.
+```C++
+ShadowsInterface m_shadowsInterface
+```
+The shading system interface.
 ##### Detailed description
 ___
 Map class is the class that user manipulated to handles all the map events.
