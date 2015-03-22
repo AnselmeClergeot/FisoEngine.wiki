@@ -22,7 +22,7 @@ To get a reference to the configuration matrix.
 ```C++
 void setNewTile(const Vector3 coord, TileGroup &tilegroup)
 ```
-To update new shadows position from new tile coord.
+To update/add new shadows from updated new tile at a specific coord.
 ```C++
 bool isOn() const
 ```
@@ -61,28 +61,44 @@ The only constructor, used to initialize the MData reference member.
 ##### Member functions documentation
 ___
 ```C++
-void setTileset(const std::string path)
-```
-To set the shadows tileset path, for loading later.
-```C++
-void init()
-```
-To start rendering/calculating shadows system stuff. This methods call SLoader methods.
-```C++
 void setOn(bool on)
 ```
-To set the shading system on/off.
+To set the system on/off.
+```C++
+void setInitialized()
+```
+To set the system initialized/calculated state to true.
+```C++
+Matrix3d &getMatrix()
+```
+To get a reference to the shadows configuration matrix.
+```C++
+void setNewTile(const Vector3 coord, TileGroup &tilegroup)
+```
+To update/add new shadows from updated new tile at a specific coord.
+```C++
+bool isOn() const
+```
+To know if the system is on/off.
+```C++
+bool isInitialized() const
+```
+To know if the system is initialized.
 ##### Private attributes documentation
 ___
 ```C++
-SLoader &m_loader
+MData &m_mapData
 ```
-Reference to the shadows system loader, to call its methods when loading.
+Reference to the MData to get essential data.
 ```C++
-SData &m_data
+Matrix3d m_matrix
 ```
-Reference to the shadows system data.
+The shadows configuration matrix.
 ```C++
-TileGroup &m_tilegroup
+bool m_on
 ```
-Reference to the shadows system tilegroup.
+The on/off system state.
+```C++
+bool m_initialized
+```
+The initialized system state.
