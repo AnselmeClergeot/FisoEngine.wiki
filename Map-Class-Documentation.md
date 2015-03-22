@@ -237,16 +237,28 @@ ___
 ```C++
 MData m_data
 ```
-The MData class of the map.
+Relative MData class.
 ```C++
 MDataLoader m_dataLoader
 ```
-The MDataLoader class of the map
+Relative MDataLoader class.
 ```C++
 TileGroup m_tileGroup;
 ```
-The TileGroup of the map itself, just the map tiles only.
+The map tilegroup, tilegroup that contains only the map tiles.
 ```C++
-MDrawerLoader m_drawerLoader
+SLoader m_shadowsLoader
 ```
-This MDrawerLoader of the map.
+The shading system loader.
+```C++
+SData m_shadowsData
+```
+The shading system global data.
+```C++
+TileGroup m_shadowsTilegroup
+```
+The shading system tilegroup, that contais shading tiles only.
+```C++
+ShadowsInterface m_shadowsInterface
+```
+The shading system interface.
