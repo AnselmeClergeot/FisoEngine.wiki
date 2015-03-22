@@ -191,7 +191,7 @@ unsigned int m_tileBaseHeight
 ```
 Tile base height in pixels.
 ```C++
-unsigned m_invisibleTile
+unsigned int m_invisibleTile
 ```
 The invisible tile number.
 ```C++
