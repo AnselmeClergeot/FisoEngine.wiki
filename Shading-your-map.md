@@ -1,1 +1,1 @@
-e
+### Here you will learn how to use the shading functionality for your map. Let's go!
