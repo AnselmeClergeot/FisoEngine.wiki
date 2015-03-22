@@ -1,6 +1,6 @@
 #### SData class reference
 ___
-*SData  class is the class that warp shading-system global data, such as on/off state, configuration matrix, and that offers some calculating methods concerning calculating shading configuration matrix.*
+*SData  class warps shading-system global data, such as on/off state, configuration matrix, and that offers some calculating methods concerning calculating shading configuration matrix.*
 ##### Public member functions
 ___
 ```C++
