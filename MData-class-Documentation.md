@@ -94,7 +94,7 @@ unsigned int m_tileBaseHeight
 ```
 Tile base height.
 ```C++
-unsigned m_invisibleTile
+unsigned int m_invisibleTile
 ```
 The invisible tile number.
 ```C++
@@ -156,6 +156,14 @@ Method to get tile dimensions in pixels.
 unsigned int getTileBaseHeight() const
 ```
 Method to get tile base height in pixels.
+```C++
+unsigned int getInvisibleTile() const
+```
+To get the map invisible tile number.
+```C++
+bool isTranslucent(const unsigned int tile) const
+```
+To know if a tile type (from its number) is translucent.
 ##### Private attributes documentation
 ___
 ```C++
