@@ -213,6 +213,14 @@ void setTileBaseHeight(const unsigned int h)
 ```
 Function to set the tile base height.
 ```C++
+void setInvisibleTile(const unsigned int tile)
+```
+To set the map invisible tile number.
+```C++
+void addTranslucentTile(const unsigned int tile)
+```
+To add a translucent tile number.
+```C++
 void setTileAt(const Vector3 coord, const unsigned int tile, bool modifConf, bool modifDraw)
 ```
 Function to set the tile at a specific map 3D coordinates.
@@ -248,6 +256,14 @@ Function that returns the size of the tiles of the map.
 unsigned int getTileBaseHeight() const
 ```
 Function that returns the height of the base of the tiles of the map.
+```C++
+unsigned int getInvisibleTile() const
+```
+To get the map invisible tile number.
+```C++
+bool isTranslucent(const unsigned int tile) const
+```
+To know if a tile type is translucent.
 ```C++
 unsigned int getTileAt(const Vector3 coord)
 ```
