@@ -39,78 +39,34 @@ The ShadowsInterface class is used by the user to interact with the shading func
 ##### Constructor and Destructor documentation
 ___
 ```C++
-MData::MData()
+ShadowsInterface(SLoader &loader, SData &data, TileGroup &tilegroup)
 ```
-The default constructor.
+The only constructor, used to initialize reference members.
 ##### Member functions documentation
 ___
 ```C++
-void setSize(const Vector2 size)
+void setTileset(const std::string path)
 ```
-Method to set map dimensions (Width is the same as height so we are using a Vector2d).
+To set the shadows tileset path, for loading later.
 ```C++
-void setPosition(const Vector2 position)
+void init()
 ```
-Method to set map position in pixels.
+To start rendering/calculating shadows system stuff. This methods call SLoader methods.
 ```C++
-void move(const Vector2 rate)
+void setOn(bool on)
 ```
-Method to move map position, in pixels rate.
-```C++
-void setTileSize(const Vector2 size)
-```
-Method to set tile dimensions in pixels.
-```C++
-void setTileBaseHeight(const unsigned int h)
-```
-Method to set the tile base height in pixels.
-```C++
-Matrix3d &getTempConf()
-```
-Method to get a reference to the temporary Matrix3d. (Go to private members doc for more explanations)
-```C++
-Matrix3d &getPermConf()
-```
-Method to get a reference to the permanent Matrix3d. (Go to private members doc for more explanations)
-```C++
-Vector2 getSize()
-```
-Method to get map dimensions in tiles.
-```C++
-Vector2 getPosition() const
-```
-Method to get map positon in pixels.
-```C++
-Vector2 getTileSize() const
-```
-Method to get tile dimensions in pixels.
-```C++
-unsigned int getTileBaseHeight() const
-```
-Method to get tile base height in pixels.
+To set the shading system on/off.
 ##### Private attributes documentation
 ___
 ```C++
-Matrix3d m_tempConf
+SLoader &m_loader
 ```
-This Matrix3d called "temporary" is used for drawing.
+Reference to the shadows system loader, to call its methods when loading.
 ```C++
-Matrix3d m_permConf
+SData &m_data
 ```
-This Matrix3d called "permanent" contains the configuration that has to be saved in the configuration files and reload at next program execution.
+Reference to the shadows system data.
 ```C++
-Vector2 m_size
+TileGroup &m_tilegroup
 ```
-Map dimensions in tiles.
-```C++
-Vector2 m_position
-```
-Map position in pixels.
-```C++
-Vector2 m_tileSize
-```
-Tile dimensions in pixels.
-```C++
-unsigned int m_tileBaseHeight
-```
-Tile base height in pixels.
+Reference to the shadows system tilegroup.
