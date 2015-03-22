@@ -11,4 +11,4 @@ And that's all! So, let's start by talking about our shadows tileset.
 I hope you remember how do a tileset work: if you already forgot it, return reading the "Get started with Fiso Engine" tutorial. When it's done, you can go on! 
 
 The shadows tileset will be a tileset that contains all the shadows images of each tiles: these images will have to be aligned as the same way as the base map tileset. <br/>
-For example: on our map tileset, our tile number 3 start at 100px: in our shadows tileset, the shadow image corresponding to tile number 3 will have to start at 100px. 
+For example: in our map tileset, our tile number 3 start at 100px: in our shadows tileset, the shadow image corresponding to tile number 3 will have to start at 100px. 
