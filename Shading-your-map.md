@@ -8,4 +8,6 @@ Shading your map is actually very simple. The only thing you will have to do is:
 
 And that's all! So, let's start by talking about our shadows tileset.
 
-You remember how does a tileset work: if you already forgot it, return reading the "Get started with Fiso Engine" tutorial.
+I hope you remember how do a tileset work: if you already forgot it, return reading the "Get started with Fiso Engine" tutorial. When it's done, you can go on! 
+
+The shadows tileset will be a tileset that contains all the shadows images of each tiles: these images will have to be aligned as the same way as the base map tileset.
