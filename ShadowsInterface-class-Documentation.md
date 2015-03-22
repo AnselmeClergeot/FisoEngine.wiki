@@ -4,82 +4,38 @@ ___
 ##### Public member functions
 ___
 ```C++
-MData()
+ShadowsInterface(SLoader &loader, SData &data, TileGroup &tilegroup)
 ```
-The default constructor.
+The only constructor.
 ```C++
-void setSize(const Vector2 size)
+void setTileset(const std::string path)
 ```
-Method to set map dimensions.
+To set the shadows tileset path.
 ```C++
-void setPosition(const Vector2 position)
+void init()
 ```
-Method to set map position.
+To start rendering/calculating shadows system stuff.
 ```C++
-void move(const Vector2 rate)
+void setOn(bool on)
 ```
-Method to move map position.
-```C++
-void setTileSize(const Vector2 size)
-```
-Method to set map tile size.
-```C++
-void setTileBaseHeight(const unsigned int h)
-```
-Method to set the map tiles base height.
-```C++
-Matrix3d &getTempConf()
-```
-Method to get a reference to the temporary Matrix3d.
-```C++
-Matrix3d &getPermConf()
-```
-Method to get a reference to the permanent Matrix3d.
-```C++
-Vector2 getSize()
-```
-Method to get map dimensions.
-```C++
-Vector2 getPosition() const
-```
-Method to get map positon.
-```C++
-Vector2 getTileSize() const
-```
-Method to get tile size.
-```C++
-unsigned int getTileBaseHeight() const
-```
-Method to get tile base height.
+To set the system on/off.
 ##### Private attributes
 ___
 ```C++
-Matrix3d m_tempConf
+SLoader &m_loader
 ```
-Temporary Matrix3d.
+Reference to the shadows system loader.
 ```C++
-Matrix3d m_permConf
+SData &m_data
 ```
-Permanent Matrix3d
+Reference to the shadows system data.
 ```C++
-Vector2 m_size
+TileGroup &m_tilegroup
 ```
-Map dimensions in tiles.
-```C++
-Vector2 m_position
-```
-Map position in pixels.
-```C++
-Vector2 m_tileSize
-```
-Tile dimensions.
-```C++
-unsigned int m_tileBaseHeight
-```
-Tile base height.
+Reference to the shadows system tilegroup.
 ##### Detailed description
 ___
-The MData class is the container of all map essential data. It is used by many engine classes that needs these data. MData is loaded by MDataLoader and some setters are used by the interface class Map.
+The ShadowsInterface class is used by the user to interact with the shading functionality, such as setting the system on/off, initializing the system, etc...
 ##### Constructor and Destructor documentation
 ___
 ```C++
