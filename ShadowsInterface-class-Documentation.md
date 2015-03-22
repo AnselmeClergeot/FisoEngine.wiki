@@ -51,7 +51,7 @@ To set the shadows tileset path, for loading later.
 ```C++
 void init()
 ```
-To start rendering/calculating shadows system stuff. This methods call SLoader methods.
+To start rendering/calculating shadows system stuff. This methods call SLoader methods. While this methods has not been called by the user, the shading system is not available.
 ```C++
 void setOn(bool on)
 ```
