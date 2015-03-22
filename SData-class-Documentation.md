@@ -34,20 +34,24 @@ To know if the system is initialized.
 ##### Private attributes
 ___
 ```C++
-SLoader &m_loader
+MData &m_mapData
 ```
-Reference to the shadows system loader.
+Reference to the MData.
 ```C++
-SData &m_data
+Matrix3d m_matrix
 ```
-Reference to the shadows system data.
+The shadows configuration matrix.
 ```C++
-TileGroup &m_tilegroup
+bool m_on
 ```
-Reference to the shadows system tilegroup.
+The on/off system state.
+```C++
+bool m_initialized
+```
+The initialized system state.
 ##### Detailed description
 ___
-The ShadowsInterface class is used by the user to interact with the shading functionality, such as setting the system on/off, initializing the system, etc...
+The SData class is the container of global shading system data, and the class is charged of calculating/updating the shading configuration matrix.
 ##### Constructor and Destructor documentation
 ___
 ```C++
