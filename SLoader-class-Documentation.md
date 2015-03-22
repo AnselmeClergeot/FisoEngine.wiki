@@ -8,97 +8,57 @@ SLoader(SData &data, MData &mapData)
 ```
 The only constructor.
 ```C++
-void setOn(bool on)
+void initialize()
 ```
-To set the system on/off.
+To start calculating/filling the confiuguration matrix.
 ```C++
-void setInitialized()
+void resizeMatrix()
 ```
-To set the system initialized/calculated state to true.
+To resize the shadows configuration matrix.
 ```C++
-Matrix3d &getMatrix()
+void calculateMatrix()
 ```
-To get a reference to the configuration matrix.
-```C++
-void setNewTile(const Vector3 coord, TileGroup &tilegroup)
-```
-To update/add new shadows from updated new tile at a specific coord.
-```C++
-bool isOn() const
-```
-To know if the system is on/off.
-```C++
-bool isInitialized() const
-```
-To know if the system is initialized.
+To calculate and then fill the shadows configuration matrix.
 ##### Private attributes
 ___
+```C++
+SData &m_data
+```
+Reference to the SData to load.
 ```C++
 MData &m_mapData
 ```
 Reference to the MData.
-```C++
-Matrix3d m_matrix
-```
-The shadows configuration matrix.
-```C++
-bool m_on
-```
-The on/off system state.
-```C++
-bool m_initialized
-```
-The initialized system state.
 ##### Detailed description
 ___
-The SData class is the container of global shading system data, and the class is charged of calculating/updating the shading configuration matrix when needed.
+The SLoader class is charged of calculating/loading the shading configuration matrix of SData.
 ##### Constructor and Destructor documentation
 ___
 ```C++
-SData(MData &mapData)
+SLoader(SData &data, MData &mapData)
 ```
-The only constructor, used to initialize the MData reference member.
+The only constructor, used to initialize the SData and MData reference members.
 ##### Member functions documentation
 ___
 ```C++
-void setOn(bool on)
+void initialize()
 ```
-To set the system on/off.
+To start calculating/filling the confiuguration matrix.
 ```C++
-void setInitialized()
+void resizeMatrix()
 ```
-To set the system initialized/calculated state to true.
+To resize the shadows configuration matrix.
 ```C++
-Matrix3d &getMatrix()
+void calculateMatrix()
 ```
-To get a reference to the shadows configuration matrix.
-```C++
-void setNewTile(const Vector3 coord, TileGroup &tilegroup)
-```
-To update/add new shadows from updated new tile at a specific coord.
-```C++
-bool isOn() const
-```
-To know if the system is on/off.
-```C++
-bool isInitialized() const
-```
-To know if the system is initialized.
+To calculate and then fill the shadows configuration matrix.
 ##### Private attributes documentation
 ___
 ```C++
+SData &m_data
+```
+Reference to the SData to load.
+```C++
 MData &m_mapData
 ```
-Reference to the MData to get essential data.
-```C++
-Matrix3d m_matrix
-```
-The shadows configuration matrix.
-```C++
-bool m_on
-```
-The on/off system state.
-```C++
-bool m_initialized
-```
-The initialized system state.
+Reference to the MData, to get essential data.
