@@ -1,6 +1,6 @@
 #### SData class reference
 ___
-*SData  class warps shading-system global data, such as on/off state, configuration matrix, and that offers some calculating methods concerning calculating shading configuration matrix.*
+*SData  class warps shading-system global data, such as on/off state, configuration matrix.*
 ##### Public member functions
 ___
 ```C++
@@ -51,13 +51,13 @@ bool m_initialized
 The initialized system state.
 ##### Detailed description
 ___
-The SData class is the container of global shading system data, and the class is charged of calculating/updating the shading configuration matrix.
+The SData class is the container of global shading system data, and the class is charged of calculating/updating the shading configuration matrix when needed.
 ##### Constructor and Destructor documentation
 ___
 ```C++
-ShadowsInterface(SLoader &loader, SData &data, TileGroup &tilegroup)
+SData(MData &mapData)
 ```
-The only constructor, used to initialize reference members.
+The only constructor, used to initialize the MData reference member.
 ##### Member functions documentation
 ___
 ```C++
