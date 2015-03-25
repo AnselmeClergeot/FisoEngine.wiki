@@ -259,19 +259,19 @@ Setting modifyDraw true will modify the map aspect.
 ```C++
 void setSpecificOpacity(const Vector3 coord, const unsigned int opacity)
 ```
-To set a particular tile opacity from its 3D coordinates.
+To set a particular tile opacity from its 3D coordinates. (opacity value must be either than -1 and lower than 256)
 ```C++
 void setSpecificOpacity(const unsigned int x,const unsigned int y,const unsigned int z,const unsigned int opacity)
 ```
-To set a particular tile opacity from its 3D coordinates.
+To set a particular tile opacity from its 3D coordinates. (opacity value must be either than -1 and lower than 256)
 ```C++
 void setGlobalOpacity(const unsigned int tile, const unsigned int opacity)
 ```
-To set the opacity of all tiles of a certain type.
+To set the opacity of all tiles of a certain type. (opacity value must be either than -1 and lower than 256)
 ```C++
 void setGroupOpacity(const unsigned int opacity)
 ```
-To set the opacity of all the map tiles.
+To set the opacity of all the map tiles. (opacity value must be either than -1 and lower than 256)
 ```C++
 void setPosition(const Vector2 pos)
 ```
