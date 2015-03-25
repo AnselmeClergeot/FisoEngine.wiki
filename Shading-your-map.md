@@ -24,11 +24,13 @@ So, we are ready to go next with coding. To access the shading system methods, h
 ```C++
 map.shadows()//.someMethod()
 ```
+And here is the code block useful to initiate the shading system:
 ```C++
-carte.shadows().setTileset("myShadowsTileset.png"); //Setting the 
+carte.shadows().setTileset("myShadowsTileset.png"); //Setting the tileset to the system.
+//THE SYSTEM IS UNAVAILABLE...
+carte.shadows().init(); //Order to start calculating/initiating the system. 
+//THE SYSTEM IS NOW AVALAIBLE!
+carte.shadows().setOpacity(128); //Setting the shadows opacity.
 
-carte.shadows().init();
-carte.shadows().setOpacity(128);
-
-carte.shadows().setOn(true);
+carte.shadows().setOn(true);//And finally, setting the system on. And off if you want.
 ```
