@@ -12,6 +12,10 @@ void setTileset(const std::string path)
 ```
 To set the shadows tileset path.
 ```C++
+void setOpacity(const unsigned int opacity)
+```
+To set the shadows opacity.
+```C++
 void init()
 ```
 To start rendering/calculating shadows system stuff.
@@ -48,6 +52,10 @@ ___
 void setTileset(const std::string path)
 ```
 To set the shadows tileset path, for loading later.
+```C++
+void setOpacity(const unsigned int opacity)
+```
+To set the shadows opacity.
 ```C++
 void init()
 ```
