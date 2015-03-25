@@ -14,3 +14,5 @@ To set for example an half opacity for all the tile-type of 1, you have to call:
 ```C++
 map.setGlobalOpacity(1, 128)//The opacity parameter must be either than -1 and lower than 256.
 ```
+
+### 3) Setting a particular tile opacity
