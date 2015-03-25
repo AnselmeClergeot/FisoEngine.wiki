@@ -85,10 +85,6 @@ void setNewTile(const Vector3 coord)
 ```
 To update/add new shadows from updated new tile at a specific coord. This setNewTile() implementation just modify the configuration matrix, not the appearences.
 ```C++
-void setNewTile(const Vector3 coord, TileGroup &tilegroup)
-```
-To update/add new shadows from updated new tile at a specific coord.
-```C++
 bool isOn() const
 ```
 To know if the system is on/off.
