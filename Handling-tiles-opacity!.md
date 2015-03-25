@@ -10,7 +10,7 @@ And that's all.
 
 ### 2) Setting a particular tile-type opacity
 
-To set for example the opacity of all the tile-type of 1, you have to call:
+To set for example an half opacity for all the tile-type of 1, you have to call:
 ```C++
-map.setGlobalOpacity()//The opacity parameter must be either than -1 and lower than 256.
+map.setGlobalOpacity(1, 128)//The opacity parameter must be either than -1 and lower than 256.
 ```
