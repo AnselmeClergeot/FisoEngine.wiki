@@ -20,4 +20,6 @@ You want to set the opacity of the tile at (20, 40, 0) for example. It is very s
 ```C++
 map.setSpecificOpacity(20, 40, 0, 128)//The opacity parameter must be either than -1 and lower than 256.
 ```
-Note: if the shading system of your map is on, the map tiles opacity will influenced the shadows opacity too.
+Note: if the shading system of your map is on, the map tiles opacity will influenced the caused shadow opacity too.
+
+**Well down, you know how to handle the tiles opacity!**
