@@ -136,7 +136,7 @@ void setTileAt(const Vector3 coord, const unsigned int tile, bool modifConf, boo
 ```C++
 unsigned int getTileAt(const Vector3 coord)
 ```
-**Saving the map**: You have to call:
+**Saving the map in configuration files**: You have to call:
 ```C++
 void save()
 ```
