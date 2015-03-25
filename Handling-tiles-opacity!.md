@@ -1,1 +1,1 @@
-e
+For many reasons, it may be necessary to handle the opacity of a particular tile. So we gonna learn how to do this!
