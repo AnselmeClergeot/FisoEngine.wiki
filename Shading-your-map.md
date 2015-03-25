@@ -12,4 +12,4 @@ I hope you remember how do a tileset work: if you already forgot it, return read
 
 The shadows tileset will be a tileset that contains all the shadows images of each tiles: these images will have to be aligned as the same way as the base map tileset. <br/>
 For example: in our map tileset, our tile number 3 start at 100px: in our shadows tileset, the shadow image corresponding to tile number 3 will have to start at 100px. <br/>
-**And in the tileset, do I have
+**In the tileset, do I have to set the shadows semi-opacity directly ?**<br/>
