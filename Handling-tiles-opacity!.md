@@ -16,3 +16,7 @@ map.setGlobalOpacity(1, 128)//The opacity parameter must be either than -1 and l
 ```
 
 ### 3) Setting a particular tile opacity
+You want to set the opacity of the tile at (20, 40, 0) for example. It is very simple, here is how to do it:
+```C++
+
+```
