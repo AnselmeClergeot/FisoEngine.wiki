@@ -14,3 +14,4 @@ The shadows tileset will be a tileset that contains all the shadows images of ea
 For example: in our map tileset, our tile number 3 start at 100px: in our shadows tileset, the shadow image corresponding to tile number 3 will have to start at 100px. 
 
 *In the tileset, do I have to set the shadows semi-opacity directly ?*<br/>
+No, you will have to set the shadows opacity parameter in the code directly. But of course, if you want to set a specific shadow more or less contrasted
