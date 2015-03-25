@@ -9,3 +9,8 @@ map.setGroupOpacity(200)//The opacity parameter must be either than -1 and lower
 And that's all.
 
 ### 2) Setting a particular tile-type opacity
+
+To set for example the opacity of all the tile-type of 1, you have to call:
+```C++
+map.setGlobalOpacity()//The opacity parameter must be either than -1 and lower than 256.
+```
