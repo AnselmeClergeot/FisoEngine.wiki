@@ -15,4 +15,4 @@ For example: in our map tileset, our tile number 3 start at 100px: in our shadow
 
 *In the tileset, do I have to set the shadows semi-opacity directly ?*
 
-No, you will have to set the shadows opacity parameter in the code directly. But of course, if you want to set a specific shadow more or less contrasted, you can operate directly on your image editing software (Remembers that shadows opacity are automatically modified by the opacity of the tile causing this shadow).
+No, you will have to set the shadows opacity parameter in the code directly. But of course, if you want to set a specific shadow more or less contrasted, you can operate directly on your image editing software (Remembers that shadows opacity are automatically modified by the opacity of the tile causing this shadow). So to be simple to start, set your shadows-tileset with all-black tiles.  
