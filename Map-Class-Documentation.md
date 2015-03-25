@@ -257,6 +257,22 @@ Setting modifyConf true will modify the permanent map configuration matrix, the 
 
 Setting modifyDraw true will modify the map aspect.
 ```C++
+void setSpecificOpacity(const Vector3 coord, const unsigned int opacity)
+```
+To set a particular tile opacity from its 3D coordinates.
+```C++
+void setSpecificOpacity(const unsigned int x,const unsigned int y,const unsigned int z,const unsigned int opacity)
+```
+To set a particular tile opacity from its 3D coordinates.
+```C++
+void setGlobalOpacity(const unsigned int tile, const unsigned int opacity)
+```
+To set the opacity of all tiles of a certain type.
+```C++
+void setGroupOpacity(const unsigned int opacity)
+```
+To set the opacity of all the map tiles.
+```C++
 void setPosition(const Vector2 pos)
 ```
 Function to set the map entire position. The position is relative to the top corner of the map.
