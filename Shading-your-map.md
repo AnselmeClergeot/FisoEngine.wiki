@@ -34,4 +34,6 @@ carte.shadows().setOpacity(128); //Setting the shadows opacity.
 
 carte.shadows().setOn(true);//And finally, setting the system on. And off if you want.
 ```
+Note that the opacity parameter must be greater or equal that 0 and lower or equal to 255.
+
 **You can now admire your beautiful shaded map!**
