@@ -17,4 +17,5 @@ For example: in our map tileset, our tile number 3 start at 100px: in our shadow
 
 No, you will have to set the shadows opacity parameter in the code directly. But of course, if you want to set a specific shadow more or less contrasted, you can operate directly on your image editing software (Remembers that shadows opacity are automatically modified by the opacity of the tile causing this shadow). So to be simple to start, set your shadows-tileset with all-black tiles. When it's done, your tileset should look like that:
 
-<img src="https://github.com/AnselmeClergeot/FisoEngine/blob/master/Wiki-Images/shadowsTex.png" style="border:5px solid black"></img>
+<img src="https://github.com/AnselmeClergeot/FisoEngine/blob/master/Wiki-Images/shadowsTex.png"></img>
+(Sorry for the missing border...)
