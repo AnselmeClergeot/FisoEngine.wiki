@@ -20,7 +20,11 @@ Matrix3d &getMatrix()
 ```
 To get a reference to the configuration matrix.
 ```C++
-void setNewTile(const Vector3 coord, TileGroup &tilegroup)
+void setNewTile(const Vector3 coord, TileGroup &mapTg, TileGroup &shadowsTg)
+```
+To update/add new shadows from updated new tile at a specific coord.
+```C++
+void setNewTile(const Vector3 coord)
 ```
 To update/add new shadows from updated new tile at a specific coord.
 ```C++
