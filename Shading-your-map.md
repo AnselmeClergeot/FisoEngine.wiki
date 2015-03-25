@@ -19,4 +19,4 @@ No, you will have to set the shadows opacity parameter in the code directly. But
 
 <img src="https://github.com/AnselmeClergeot/FisoEngine/blob/master/Wiki-Images/shadowsTex.png"></img>
 
-(Sorry for the missing border... The shadows starts at second tile coordinate, because the first one is the transparent tile).
+(Sorry for the missing border... The only shadow starts at second tile coordinate, because the first one is the transparent tile).
