@@ -123,6 +123,18 @@ unsigned int getTileAt(const unsigned int x, const unsigned int y, const unsigne
 ```
 Function to get the tile number at a specific map 3D coordinates.
 ```C++
+unsigned int getGroupOpacity() const
+```
+To get the map tilegroup opacity.
+```C++
+unsigned int getTileOpacity(const Vector3 coord)
+```
+To get a particular tile opacity from its 3D coordinates.
+```C++
+unsigned int getTileOpacity(const unsigned int x, const unsigned int y, const unsigned int z)
+```
+To get a particular tile opacity from its 3D coordinates.
+```C++
 ShadowsInterface &shadows()
 ```
 To get a reference to the shading system interface, for user.
