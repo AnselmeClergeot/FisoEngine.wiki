@@ -43,7 +43,30 @@ To update a certain tile appearance.
 void frameTile(const unsigned int index, const Vector2 coord)
 ```
 To set a certain tile tileset-coordinates.
-
+```C++
+void setSpecificOpacity(const unsigned int index, const unsigned int opacity)
+```
+To set a specific tile opacity.
+```C++
+void setGlobalOpacity(const unsigned int tile, const unsigned int opacity)
+```
+To set a tile-type opacity.
+```C++
+void setGroupOpacity(const unsigned int opacity)
+```
+To set tilegroup opacity.
+```C++
+void applyGroupOpacity()
+```
+To apply the tilegroup opacity to its tiles.
+```C++
+unsigned int getTileOpacity(const unsigned int index) const
+```
+To get the opacity of a particular tile at relative-index.
+```C++
+unsigned int getGroupOpacity() const
+```
+To get the tilegroup opacity.
 ##### Private attributes
 ___
 ```C++
@@ -62,6 +85,10 @@ A reference to the tilegroup configuration matrix.
 MData &m_mapData
 ```
 A reference to the MData.
+```C++
+unsigned int m_opacity
+```
+The tilegroup opacity.
 
 ##### Detailed description
 ___
