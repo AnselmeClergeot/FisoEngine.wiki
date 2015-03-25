@@ -98,9 +98,30 @@ void frameTile(const unsigned int index, const Vector2 coord)
 ```
 To set a specific tile tileset-coordinate (frame).
 ```C++
+void setSpecificOpacity(const unsigned int index, const unsigned int opacity)
+```
+To set a particular tile opacity.
+```C++
+void setGlobalOpacity(const unsigned int tile, const unsigned int opacity)
+```
+To set the opacity of particular tile type.
+```C++
+void setGroupOpacity(const unsigned int opacity)
+```
+To set all the tile opacity.
+```C++
 void draw(sf::RenderTarget& target, sf::RenderStates states, const unsigned int layer) const
 ```
 To draw a certain tile-group layer.
+```C++
+unsigned int getTileOpacity(const unsigned int index) const
+```
+To get the opacity of a particular tile at relative-index.
+```C++
+unsigned int getGroupOpacity() const
+```
+To get the global tilegroup opacity.
+
 ##### Private attributes documentation
 ___
 ```C++
