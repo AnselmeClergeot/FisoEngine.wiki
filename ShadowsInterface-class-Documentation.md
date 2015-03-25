@@ -55,7 +55,7 @@ To set the shadows tileset path, for loading later.
 ```C++
 void setOpacity(const unsigned int opacity)
 ```
-To set the shadows opacity.
+To set the shadows opacity. (opacity must be either than -1 and lower than 256)
 ```C++
 void init()
 ```
