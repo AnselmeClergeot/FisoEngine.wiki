@@ -19,4 +19,16 @@ No, you will have to set the shadows opacity parameter in the code directly. But
 
 <img src="https://github.com/AnselmeClergeot/FisoEngine/blob/master/Wiki-Images/shadowsTex.png"></img>
 
-(Sorry for the missing border... The only shadow starts at second tile coordinate, because the first one is the transparent tile).
+(Sorry for the missing border... The only shadow starts at second tile coordinate, because the first one is the transparent tile).<br/>
+So, we are ready to go next with coding. To access the shading system methods, here is how to do it:
+```C++
+map.shadows()//.someMethod()
+```
+```C++
+carte.shadows().setTileset("myShadowsTileset.png"); //Setting the 
+
+carte.shadows().init();
+carte.shadows().setOpacity(128);
+
+carte.shadows().setOn(true);
+```
