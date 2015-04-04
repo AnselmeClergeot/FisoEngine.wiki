@@ -32,5 +32,11 @@ Map::getTileOpacity(const unsigned int x, const unsigned int y, const unsigned i
 //or
 Map::getTileOpacity(const Vector3 coord);
 ```
-This will return the raw opacity of the tile at these coords.
+This will return the raw opacity of the tile at a specific world coordinates.
+
+Getting the map group opacity:
+```C++
+Map::getGroupOpacity() const;
+```
+This will return the map general start opacity that has eventually been setted.
 **Well down, you know how to handle the tiles opacity!**
