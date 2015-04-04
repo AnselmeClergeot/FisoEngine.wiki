@@ -22,4 +22,15 @@ map.setSpecificOpacity(20, 40, 0, 128)//The opacity parameter must be either tha
 ```
 Note: if the shading system of your map is on, the map tiles opacity will influenced the caused shadow opacity too.
 
+### 4) Usefull accessors
+
+We have just seen that you can easily set tiles opacity : but you will want to know how to get the opacity of a particular type, etc.
+
+Getting the raw opacity of a particular type:
+```C++
+Map::getTileOpacity(const unsigned int x, const unsigned int y, const unsigned int z);
+//or
+Map::getTileOpacity(const Vector3 coord);
+```
+This will return the raw opacity of the tile at these coords.
 **Well down, you know how to handle the tiles opacity!**
