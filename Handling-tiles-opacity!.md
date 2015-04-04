@@ -39,4 +39,5 @@ Getting the map group opacity:
 Map::getGroupOpacity() const;
 ```
 This will return the map general start opacity that has eventually been setted.
+
 **Well down, you know how to handle the tiles opacity!**
