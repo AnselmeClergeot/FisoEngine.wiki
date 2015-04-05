@@ -47,7 +47,7 @@ int main()
     return 0;
 }
 ```
-For now, the only thing you have to do on your RunEnvironment instance is setting the window dimensions on which the map will be drawn:
+For now, the only thing you have to do on your RunEnvironment instance is setting the window dimensions on which the map will be drawn. Don't forget to include the RunEnvironment header!
 ```C++
 #include "Map.h"
 
@@ -61,8 +61,8 @@ int main()
 ```
 And here we are ready to instanciate our map itself.
 
-First, don't forget to put your layer file and your tileset image on the same folder as your project! When it's done, we can go on.<br/>
-Begin by including the Map header to your project and instanciating
+Don't forget to put your layer file and your tileset image on the same folder as your project! When it's done, we can go on.<br/>
+Begin by including the Map header to your project and instanciating our map. You have to inform on which environment your map will be running, so set 
 ```C++
 #include "Map.h"
 
