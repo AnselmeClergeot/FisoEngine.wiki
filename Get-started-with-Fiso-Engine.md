@@ -62,7 +62,7 @@ int main()
 And here we are ready to instanciate our map itself.
 
 Don't forget to put your layer file and your tileset image on the same folder as your project! When it's done, we can go on.<br/>
-Then include the Map header to your project. You have to inform on which environment your map will be running when calling your Map constructor:
+Then include the Map header to your project. Instanciate your Map object by informing on which environment your Map is corresponding:
 ```C++
 #include "Map.h"
 
@@ -79,7 +79,7 @@ Then you have to add your layer file by doing:
 
 int main()
 {
-    Map myMap;
+    Map myMap(myEnvironment);
     myMap.addLayerFile("yourLayer.yourExtension");
 
     return 0;
@@ -91,7 +91,7 @@ We also have to set our tileset:
 
 int main()
 {
-    Map myMap;
+    Map myMap(myEnvironment);
     myMap.addLayerFile("yourLayer.yourExtension");
     myMap.setTileset("yourTileset.png/jpg/etc");
 
@@ -104,7 +104,7 @@ Then let's set the tile parameters:
 
 int main()
 {
-    Map myMap;
+    Map myMap(myEnvironment);
     myMap.addLayerFile("yourLayer.yourExtension");
     myMap.setTileset("yourTileset.png/jpg/etc");
     myMap.setTileSize(40, 40)//Set your real tile dimensions
@@ -117,7 +117,7 @@ The last thing to do before drawing our map is initializing it:
 ```c++
 int main()
 {
-    Map myMap;
+    Map myMap(myEnvironment);
     myMap.addLayerFile("yourLayer.yourExtension");
     myMap.setTileset("yourTileset.png/jpg/etc");
     myMap.setTileSize(40, 40)//Set your real tile dimensions
