@@ -1,1 +1,1 @@
-//COMING SOON
+### Learn how to use the entities system to manage your game stuff!
