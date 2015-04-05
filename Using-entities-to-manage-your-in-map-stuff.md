@@ -1,1 +1,0 @@
-### Learn how to use the entity system to manage your game stuff!
