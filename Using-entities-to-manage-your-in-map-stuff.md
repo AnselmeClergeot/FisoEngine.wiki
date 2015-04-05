@@ -1,1 +1,1 @@
-### Learn how to use the entities system to manage your game stuff!
+### Learn how to use the entity system to manage your game stuff!
