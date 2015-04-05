@@ -62,13 +62,13 @@ int main()
 And here we are ready to instanciate our map itself.
 
 Don't forget to put your layer file and your tileset image on the same folder as your project! When it's done, we can go on.<br/>
-Begin by including the Map header to your project and instanciating our map. You have to inform on which environment your map will be running, so set 
+Then include the Map header to your project. You have to inform on which environment your map will be running when calling your Map constructor:
 ```C++
 #include "Map.h"
 
 int main()
 {
-    Map myMap;
+    Map myMap(myEnvironment);
 
     return 0;
 }
