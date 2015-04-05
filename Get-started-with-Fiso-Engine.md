@@ -36,6 +36,31 @@ So open your favourite image-editing software and create your own tileset. The t
 If your tileset is composed as the same way, we can go on!
 
 ##### 4) Let's start to code!
+First, before instanciating our map, we have to set an **RunEnvironment** instance. This class warp all data about the environment on which the map is drawing.
+```C++
+#include "Map.h"
+
+int main()
+{
+    RunEnvironment myEnvironment;
+
+    return 0;
+}
+```
+For now, the only thing you have to do on your RunEnvironment instance is setting the window dimensions on which the map will be drawn:
+```C++
+#include "Map.h"
+
+int main()
+{
+    RunEnvironment myEnvironment;
+    myEnvironment.setWindowResolution(800, 600) //Example value
+
+    return 0;
+}
+```
+And here we are ready to instanciate our map itself.
+
 First, don't forget to put your layer file and your tileset image on the same folder as your project! When it's done, we can go on.<br/>
 Begin by including the Map header to your project and instanciating
 ```C++
