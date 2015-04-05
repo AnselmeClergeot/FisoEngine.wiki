@@ -1,11 +1,11 @@
 ### Welcome to the Fiso Engine wiki!
 **Index of classes documentation:**<br/>
 ___
-COMING SOON
+
 ___
 **Index of files documentation:**<br/>
 ___
-COMING SOON
+
 ___
 **Tutorials:**<br/>
 ___
