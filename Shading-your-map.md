@@ -36,4 +36,7 @@ carte.shadows().setOn(true);//And finally, setting the system on. And off if you
 ```
 Note that the opacity parameter must be greater or equal than 0 and lower or equal than 255.
 
+*How do I do for tiles that should not generates and receives shadows? I mean like water, etc?*<br/>
+You are right. Let's talk about **translucent tiles**.
+
 **You can now admire your beautiful shaded map!**
