@@ -40,4 +40,5 @@ Map::getGroupOpacity() const;
 ```
 This will return the map general start opacity that has eventually been setted.
 
+Note: if the shadows system is on, the shadows of your map will be modified automatically by the opacity of the tiles.
 **Well down, you know how to handle the tiles opacity!**
