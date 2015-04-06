@@ -27,27 +27,27 @@ No, you will have to set the shadows opacity parameter in the code directly. But
 (Sorry for the missing border... The only shadow starts at second tile coordinate, because the first one is the transparent tile).<br/>
 So, we are ready to go next with coding. To access the shading system methods, here is how to do it:
 ```C++
-map.shadows()//.someMethod()
+myMap.shadows()//.someMethod()
 ```
 And here is the code block useful to initiate the shading system:
 ```C++
-carte.shadows().setTileset("myShadowsTileset.png"); //Setting the tileset to the system.
+myMap.shadows().setTileset("myShadowsTileset.png"); //Setting the tileset to the system.
 //THE SYSTEM IS UNAVAILABLE...
-carte.shadows().init(); //Order to start calculating/initiating the system. 
+myMap.shadows().init(); //Order to start calculating/initiating the system. 
 //THE SYSTEM IS NOW AVALAIBLE!
-carte.shadows().setOpacity(128); //Setting the shadows opacity.
+myMap.shadows().setOpacity(128); //Setting the shadows opacity.
 
-carte.shadows().setOn(true);//And finally, setting the system on. And off if you want.
+myMap.shadows().setOn(true);//And finally, setting the system on. And off if you want.
 ```
 Note that the opacity parameter must be greater or equal than 0 and lower or equal than 255.
 
 *How do I do for tiles that should not generates and receives shadows? I mean like water, etc?*<br/>
 Let's talk about **translucent tiles**. For example, if the water tile corresponds to the number 4, you will have to add a translucent tile number to the map by doing:
 ```C++
-carte.addTranslucentTile(4);
+myMap.addTranslucentTile(4);
 ```
 And you can add as many translucent tiles as you want. As the same way, you can remove a translucent tile number from the list by doing:
 ```C++
-carte.removeTranslucentTile(yourTileNumberToRemove);
+myMap.removeTranslucentTile(yourTileNumberToRemove);
 ```
 **You can now admire your beautiful shaded map!**
