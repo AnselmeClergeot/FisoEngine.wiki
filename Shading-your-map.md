@@ -46,6 +46,8 @@ Let's talk about **translucent tiles**. For example, if the water tile correspon
 ```C++
 carte.addTranslucentTile(4);
 ```
-And you can add as many translucent tiles as you want.
-
+And you can add as many translucent tiles as you want. As the same way, you can remove a translucent tile number from the list by doing:
+```C++
+carte.removeTranslucentTile(yourTileNumberToRemove);
+```
 **You can now admire your beautiful shaded map!**
