@@ -37,6 +37,10 @@ carte.shadows().setOn(true);//And finally, setting the system on. And off if you
 Note that the opacity parameter must be greater or equal than 0 and lower or equal than 255.
 
 *How do I do for tiles that should not generates and receives shadows? I mean like water, etc?*<br/>
-You are right. Let's talk about **translucent tiles**.
+Let's talk about **translucent tiles**. For example, if the water tile corresponds to the number 4, you will have to add a translucent tile number to the map by doing:
+```C++
+carte.addTranslucentTile(4);
+```
+And you can add as many translucent tiles as you want.
 
 **You can now admire your beautiful shaded map!**
