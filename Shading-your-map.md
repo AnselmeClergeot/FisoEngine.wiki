@@ -7,8 +7,11 @@ Shading your map is actually very simple. The only thing you will have to do is:
 * Call initialization of the shadows system
 * Setting the shading system on
 
-Let's start by setting
-And that's all! So, let's start by talking about our shadows tileset.
+Let's start by setting the invisible tile number of our map. (For example 0)
+```C++
+myMap.setInvisibleTile(0);
+```
+Let's continue by talking about our shadows tileset.
 
 I hope you remember how do a tileset work: if you already forgot it, return reading the "Get started with Fiso Engine" tutorial. When it's done, you can go on! 
 
