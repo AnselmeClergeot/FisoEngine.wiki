@@ -24,3 +24,6 @@ objectIndex is the object number from the creating order. If player2 is the seco
 myMap.entities().doOperationOn(1, /*Param1, Param2...*/);
 ```
 Remember: like in arrays, we start counting from zero.
+
+###### 2)b Adding an image to our entity
+Add
