@@ -5,4 +5,4 @@
 The entities system is one of the very important part of the engine: this is the functionality you will use to add objects (characters, item objects, etc.). This system take cares of interposing your entities in the right drawing order for that your entities be hide behind tiles in front of them.
 
 #### 2) Adding our first entity to our world!
-We gonna add our first entity to our little map. But first, I advise to create a map looking like a labyrinth: 
+We gonna add our first entity to our little map. But first, I advise to create a map looking like a labyrinth, for that you can see if your entity is well hidden behind tiles.
