@@ -52,3 +52,25 @@ myMap.entities().setBaseCoordOf(0, Vector2(10, 40));
 myMap.entities().setBaseCoordOf(0, 10, 40);
 ```
 Let's go next.
+
+###### 2)d Setting the layer of your entity
+To set on which map-layer the entity is supposed to progress, you have to set the active layer of your entity by doing:
+```C++
+myMap.entities().setLayeroOf(0, yourLayer);
+```
+When it's done, you can go on.
+
+###### 2)e Setting the pixel position of your entity
+Of course, you would like to set the position of your entity. This is very simple:
+```C++
+myMap.entities().updatePixelPositionOf(0, Vector2(x, y));
+//Or
+myMap.entities().updatePixelPositionOf(0, x, y);
+```
+
+###### 2)f Set your entity to be drawn
+The last thing to do is setting your entity drawing state to on. If the drawing state is on, the entity will be drawn, and conversely. Very simple:
+```C++
+myMap.entities().setDrawStateOf(0, true*/Or*/false);
+``` 
+**Now your entity should be drawn and interposed on your map layer!**
