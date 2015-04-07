@@ -6,4 +6,11 @@ The entities system is one of the very important part of the engine: this is the
 
 #### 2) Adding our first entity to our world!
 We gonna add our first entity to our little map. But first, I advise to create a map looking like a labyrinth, for that you can see if your entity is well hidden behind tiles.<br/>
-Start by creating an image for your entity: to test a simple rectangle or oval will be ok.
+Start by creating an image for your entity: to test a simple rectangle will be ok. When it's done, put this image on your project's folder and let's go on. 
+
+###### 2)a Adding an entity to the world
+We have to create an entity and add it to the world by doing:
+```C++
+carte.entities().createEntity();
+```
+This will add an entity to the list.
