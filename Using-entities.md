@@ -34,7 +34,7 @@ That's all.
 
 ###### 2)c Setting the dimensions of your entity
 You have to inform the entities system about the dimensions of your entity. <br/>
-Note: *the entity dimensions don't have to be the same as the image entity dimensions.*
+Note: *the entity dimensions don't have to be the same as the image entity dimensions.* But for the test, set the entity dimensions as the same of the image ones.
 ```C++
 myMap.entities().setDimensionsOf(0, Vector2(20, 40));
 //Or 
