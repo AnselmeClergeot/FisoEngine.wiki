@@ -34,4 +34,4 @@ That's all.
 
 ###### 2)c Setting the dimensions of your entity
 You have to inform the entities system about the dimensions of your entity. <br/>
-Note: the entity dimension don't have to be the same as the 
+Note: *the entity dimension don't have to be the same as the image entity dimension.*
