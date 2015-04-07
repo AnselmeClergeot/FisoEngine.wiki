@@ -34,4 +34,14 @@ That's all.
 
 ###### 2)c Setting the dimensions of your entity
 You have to inform the entities system about the dimensions of your entity. <br/>
-Note: *the entity dimension don't have to be the same as the image entity dimension.*
+Note: *the entity dimensions don't have to be the same as the image entity dimensions.*
+```C++
+myMap.entities().setDimensionsOf(0, Vector2(20, 40));
+//Or 
+myMap.entities().setDimensionsOf(0, 20, 40);
+```
+And it's ok.
+
+###### 2)c Setting the entity base coordinates of your entity
+*Wait, what is the "base coordinates" of my entity?*<br/>
+The base coordinates of the entity is the relative-to-the entity-dimensions coordinates that generally corresponds to the point on which the entity is touching the floor.
