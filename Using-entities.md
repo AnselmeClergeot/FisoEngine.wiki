@@ -82,4 +82,4 @@ You can easily get a reference to the image of your entity by doing:
 myMap.entities().getSpriteOf(objectIndex)/*.doSomeCoolOperation();
 ```
 
-**Well done! You now master the entities system!**
+**Well done! You now master the entities system of FisoEngine!**
