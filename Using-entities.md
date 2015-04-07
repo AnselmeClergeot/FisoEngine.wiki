@@ -14,3 +14,8 @@ We have to create an entity and add it to the world by doing:
 carte.entities().createEntity();
 ```
 This will add an entity to the list.
+
+**Important:** when you wants to operate on any entity, this is how it works:
+```C++
+myMap.doAnyOperationsOn(objectIndex, /*Param1, Param2...*/);
+```
