@@ -46,3 +46,9 @@ And it's ok.
 *Wait, what is the "base coordinates" of my entity?*<br/>
 The base coordinates of the entity is the relative-to-the entity-dimensions coordinates that generally corresponds to the point on which the entity is touching the floor. I advise to set the base coord of your entity to the feet, I mean to the middle-bottom of your image. For example, if your entity dimensions are 20x40 pixels, set the base coords to (10; 40). <br/>
 Let's do it:
+```C++
+myMap.entities().setBaseCoordOf(0, Vector2(10, 40));
+//Or
+myMap.entities().setBaseCoordOf(0, 10, 40);
+```
+Let's go next.
