@@ -17,5 +17,10 @@ This will add an entity to the list.
 
 **Important:** when you wants to operate on any entity, this is how it works:
 ```C++
-myMap.doAnyOperationsOn(objectIndex, /*Param1, Param2...*/);
+myMap.entities().doAnyOperationOn(objectIndex, /*Param1, Param2...*/);
 ```
+objectIndex is the object number from the creating order. If player2 is the second object created in the order, then you will operate on player2 like that:
+```C++
+myMap.entities().doOperationOn(1, /*Param1, Param2...*/);
+```
+Remember: like in arrays, we start counting from zero.
