@@ -1,1 +1,5 @@
-s
+#### Here you can learn how to use the entities system to add characters, etc. to your world.
+
+#### 1) What is the entities system?
+
+The entities system is one of the very important part of the engine: this is the functionality you will use to add objects (characters, item objects, etc.)
