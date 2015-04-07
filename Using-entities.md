@@ -31,3 +31,7 @@ Add your entity image you have created to your entity by doing:
 myMap.entities().setImagePathOf(0, "your/path/to/image...");
 ```
 That's all.
+
+###### 2)c Setting the dimensions of your entity
+You have to inform the entities system about the dimensions of your entity. <br/>
+Note: the entity dimension don't have to be the same as the 
