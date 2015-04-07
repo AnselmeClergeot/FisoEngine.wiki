@@ -26,4 +26,8 @@ myMap.entities().doOperationOn(1, /*Param1, Param2...*/);
 Remember: like in arrays, we start counting from zero.
 
 ###### 2)b Adding an image to our entity
-Add
+Add your entity image you have created to your entity by doing:
+```C++
+myMap.entities().setImagePathOf(0, "your/path/to/image...");
+```
+That's all.
