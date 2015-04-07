@@ -2,4 +2,4 @@
 
 #### 1) What is the entities system?
 
-The entities system is one of the very important part of the engine: this is the functionality you will use to add objects (characters, item objects, etc.)
+The entities system is one of the very important part of the engine: this is the functionality you will use to add objects (characters, item objects, etc.). This system take cares of interposing your entities in the right drawing order for that your entities be hide behind tiles in front of them.
