@@ -73,4 +73,13 @@ The last thing to do is setting your entity drawing state to on. If the drawing 
 ```C++
 myMap.entities().setDrawStateOf(0, true*/Or*/false);
 ``` 
-**Now your entity should be drawn and interposed on your map layer!**
+**Now your entity should be drawn and interposed on the map layer you choosed!**
+
+#### One last thing: editing the entity image
+*Hey! I want my character to be animated... So how can I manipulate directely the image of my entity?*<br/>
+You can easily get a reference to the image of your entity by doing:
+```C++
+myMap.entities().getSpriteOf(objectIndex)*/.doSomeCoolOperation();
+```
+
+**Well done! You now master the entities system!**
