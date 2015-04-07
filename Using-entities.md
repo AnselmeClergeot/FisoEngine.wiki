@@ -44,4 +44,4 @@ And it's ok.
 
 ###### 2)c Setting the entity base coordinates of your entity
 *Wait, what is the "base coordinates" of my entity?*<br/>
-The base coordinates of the entity is the relative-to-the entity-dimensions coordinates that generally corresponds to the point on which the entity is touching the floor.
+The base coordinates of the entity is the relative-to-the entity-dimensions coordinates that generally corresponds to the point on which the entity is touching the floor. I advise to set the base coord of your entity to the feet, I mean to the middle-bottom. 
