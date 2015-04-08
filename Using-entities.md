@@ -36,9 +36,9 @@ That's all.
 You have to inform the entities system about the dimensions of your entity. <br/>
 Note: *the entity dimensions don't have to be the same as the image entity dimensions.* But for the test, set the entity dimensions as the same of the image ones.
 ```C++
-myMap.entities().entityAt().setDimensionsOf(0, Vector2(20, 40));
+myMap.entities().entityAt(0).setDimensions(Vector2(20, 40));
 //Or 
-myMap.entities().setDimensionsOf(0, 20, 40);
+myMap.entities().entityAt(0).setDimensions(20, 40);
 ```
 And it's ok.
 
@@ -47,31 +47,31 @@ And it's ok.
 The base coordinates of the entity is the relative-to-the entity-dimensions coordinates that generally corresponds to the point on which the entity is touching the floor. I advise to set the base coord of your entity to the feet, I mean to the middle-bottom of your image. For example, if your entity dimensions are 20x40 pixels, set the base coords to (10; 40). <br/>
 Let's do it:
 ```C++
-myMap.entities().setBaseCoordOf(0, Vector2(10, 40));
+myMap.entities().entityAt(0).setBaseCoord(Vector2(10, 40));
 //Or
-myMap.entities().setBaseCoordOf(0, 10, 40);
+myMap.entities().entityAt(0).setBaseCoord(10, 40);
 ```
 Let's go next.
 
 ###### 2)d Setting the layer of your entity
 To set on which map-layer the entity is supposed to progress, you have to set the active layer of your entity by doing:
 ```C++
-myMap.entities().setLayeroOf(0, yourLayer);
+myMap.entities().entityAt(0).setLayer(yourLayer);
 ```
 When it's done, you can go on.
 
 ###### 2)e Setting the pixel position of your entity
 Of course, you would like to set the position of your entity. This is very simple:
 ```C++
-myMap.entities().updatePixelPositionOf(0, Vector2(x, y));
+myMap.entities().entityAt(0).updatePixelPosition(Vector2(x, y));
 //Or
-myMap.entities().updatePixelPositionOf(0, x, y);
+myMap.entities().entityAt(0).updatePixelPosition(x, y);
 ```
 
 ###### 2)f Set your entity to be drawn
 The last thing to do is setting your entity drawing state to on. If the drawing state is on, the entity will be drawn, and conversely. Very simple:
 ```C++
-myMap.entities().setDrawStateOf(0, true/*Or*/false);
+myMap.entities().entityAt(0).setDrawState(true/*Or*/false);
 ``` 
 **Now your entity should be drawn and interposed on the map layer you choosed!**
 
@@ -79,7 +79,7 @@ myMap.entities().setDrawStateOf(0, true/*Or*/false);
 *Hey! I want my character to be animated... So how can I manipulate directely the image of my entity?*<br/>
 You can easily get a reference to the image of your entity by doing:
 ```C++
-myMap.entities().getSpriteOf(objectIndex)/*.doSomeCoolOperation();
+myMap.entities().entityAt(0).getSprite(objectIndex)/*.doSomeCoolOperation();
 ```
 
 **Well done! You now master the entities system of FisoEngine!**
