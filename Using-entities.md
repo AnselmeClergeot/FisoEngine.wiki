@@ -17,18 +17,18 @@ This will add an entity to the list.
 
 **Important:** when you wants to operate on any entity, this is how it works:
 ```C++
-myMap.entities().entityAt()/*.someCoolOperation();
+myMap.entities().entityAt(objectIndex)/*.someCoolOperation();
 ```
 objectIndex is the object number from the creating order. If player2 is the second object created in the order, then you will operate on player2 like that:
 ```C++
-myMap.entities().entityAt(0)*/operate();
+myMap.entities().entityAt(0)*/.operate();
 ```
 Remember: like in arrays, we start counting from zero.
 
 ###### 2)b Adding an image to our entity
 Add your entity image you have created to your entity by doing:
 ```C++
-myMap.entities().setImagePathOf(0, "your/path/to/image...");
+myMap.entities().entityAt(0).setImagePath("your/path/to/image...");
 ```
 That's all.
 
@@ -36,7 +36,7 @@ That's all.
 You have to inform the entities system about the dimensions of your entity. <br/>
 Note: *the entity dimensions don't have to be the same as the image entity dimensions.* But for the test, set the entity dimensions as the same of the image ones.
 ```C++
-myMap.entities().setDimensionsOf(0, Vector2(20, 40));
+myMap.entities().entityAt().setDimensionsOf(0, Vector2(20, 40));
 //Or 
 myMap.entities().setDimensionsOf(0, 20, 40);
 ```
