@@ -21,7 +21,7 @@ myMap.entities().entityAt(objectIndex)/*.someCoolOperation();
 ```
 objectIndex is the object number from the creating order. If player2 is the second object created in the order, then you will operate on player2 like that:
 ```C++
-myMap.entities().entityAt(0)*/.operate();
+myMap.entities().entityAt(0)/*.operate();
 ```
 Remember: like in arrays, we start counting from zero.
 
