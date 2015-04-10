@@ -67,7 +67,7 @@ myMap.entities().entityAt(0).updatePixelPosition(Vector2(x, y));
 //Or
 myMap.entities().entityAt(0).updatePixelPosition(x, y);
 ```
-
+The function name is "update"PixelPosition() because each time you will move your entity, you will have to call this function.
 ###### 2)f Set your entity to be drawn
 The last thing to do is setting your entity drawing state to on. If the drawing state is on, the entity will be drawn, and conversely. Very simple:
 ```C++
@@ -75,11 +75,15 @@ myMap.entities().entityAt(0).setDrawState(true/*Or*/false);
 ``` 
 **Now your entity should be drawn and interposed on the map layer you choosed!**
 
-#### One last thing: editing the entity image
+#### Editing the entity image
 *Hey! I want my character to be animated... So how can I manipulate directely the image of my entity?*<br/>
 You can easily get a reference to the image of your entity by doing:
 ```C++
 myMap.entities().entityAt(0).getSprite(objectIndex)/*.doSomeCoolOperation();
 ```
-
+#### Updating the tile position of your entity
+In very particular case, you could want to directely call the tile coord updating of your entity. To do that:
+```C++
+myMap.entities().entityAt(yourEntity).calculateTilePosition();
+```
 **Well done! You now master the entities system of FisoEngine!**
