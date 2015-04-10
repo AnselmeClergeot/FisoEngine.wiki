@@ -63,11 +63,16 @@ When it's done, you can go on.
 ###### 2)e Setting the pixel position of your entity
 Of course, you would like to set the position of your entity. This is very simple:
 ```C++
-myMap.entities().entityAt(0).updatePixelPosition(Vector2(x, y));
+myMap.entities().entityAt(0).setPixelPosition(Vector2(x, y));
 //Or
-myMap.entities().entityAt(0).updatePixelPosition(x, y);
+myMap.entities().entityAt(0).setPixelPosition(x, y);
 ```
-The function name is "update"PixelPosition() because each time you will move your entity, you will have to call this function.
+Note that you can also move your entity like that:
+```C++
+myMap.entities().entityAt(0).move(Vector2(x, y));
+//Or
+myMap.entities().entityAt(0).move(x, y);
+```
 ###### 2)f Set your entity to be drawn
 The last thing to do is setting your entity drawing state to on. If the drawing state is on, the entity will be drawn, and conversely. Very simple:
 ```C++
