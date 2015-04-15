@@ -166,4 +166,12 @@ unsigned int getTileAt(const Vector3 coord)
 void save()
 ```
 
+##### 8) Reloading the map
+Performing map reloading may be usefull. You may have to perform map reloading to completely change the map configuration. For example, when handling a pretty large world you will have to load such or such world layers to not loose any performance. So the first thing to do (unless you just want to add new layers) is:
+```C++
+myMap.resetLayerFiles();
+```
+Calling this function reset the layer files. After this function call, your map does not contain any layer. <br/>
+Then, recompose your map as you like and let's go on.
+
 ### Well done! You master the Fiso Engine basics!
