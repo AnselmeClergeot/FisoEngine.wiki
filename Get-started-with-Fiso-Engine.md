@@ -172,6 +172,10 @@ Performing map reloading may be usefull. You may have to perform map reloading t
 myMap.resetLayerFiles();
 ```
 Calling this function reset the layer files. After this function call, your map does not contain any layer. <br/>
-Then, recompose your map as you like and let's go on.
+Then, recompose your map as you like by adding layers and let's go on by call map reloading:
+```C++
+myMap.reload();
+```
+After this function, your map is configured and you can now operates on your map as you did before.
 
 ### Well done! You master the Fiso Engine basics!
