@@ -27,7 +27,7 @@ myMap.animations().setAnimation(2, 4);
 With doing only this, you should see your tiles number 2 animating with 4 frames. When you only call this method, the number 2 tiles will be set to always loop. By doing this, the number 2 tiles are **global** animations: used for water, lava, etc. If your number 2 tile should always loop, work is done.<br />
 If number 2 tiles should only be single played at specific moments, let's go on to see what to do.
 
-##### 3) Setting a single animation tile-index
+##### 3) Setting a single animation tile
 If you want to manage tile animations that have to be launch at a specific moment, you have to use single animations (for doors, etc.).
 Start by setting the animation of your tile by the way seen above.<br/>
 If for example tile number 7 corresponds to door animation, call:
@@ -36,7 +36,7 @@ myMap.animations().setSingleAnimKind(7);
 ```
 Contrary to the above behaviour, number 7 tiles will not be automatically animating but wating for.
 
-##### 4) Launching single animations
+##### 4) Launching animations
 When the time is come to anim one of your tile:
 ```C++
 myMap.animations().launchAnimation(your3DCoordinates); 
@@ -44,9 +44,11 @@ myMap.animations().launchAnimation(your3DCoordinates);
 And the tile at the specific coordinates sent should play once.<br/>
 **Note that if you call to animate a global tile animation (that have been set "stopped" for example), the tile should restart to loop permanently and not once.**
 
-##### 5) Stopping single animations
+##### 5) Stopping animations
 When you want to stop an animation, you have to call:
 ```C++
 myMap.animations().stopAnimation(your3DCoordinates);
 ```
 And the tile at your3DCoordinates should stop playing, global or not.
+
+###### 6) Setting the kind of a tile at specific coordinates
