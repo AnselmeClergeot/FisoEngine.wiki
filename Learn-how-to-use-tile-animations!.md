@@ -24,7 +24,7 @@ Without going into details, the first thing to do is setting up a tile animation
 ```C++
 myMap.animations().setAnimation(2, 4);
 ```
-With doing only this, you should see your tiles number 2 animating with 4 frames. And that's the expected behaviour: when you only call this method, the number 2 tiles will be set to always play in loop.
+With doing only this, you should see your tiles number 2 animating with 4 frames. When you only call this method, the number 2 tiles will be set to always loop. By doing this, the number 2 tiles are **global** animations: used for water, lava, etc.
 
 ##### 3) Setting a single animation index
 If you want to manage tile animations that have to be launch at a specific moment, you have to use single animations (for doors, etc.).
