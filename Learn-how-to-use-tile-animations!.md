@@ -62,8 +62,11 @@ yourType can be Single or Global, corresponding to your will.
 
 ##### 7) One last thing: setting the direction of the animation of a tile
 If you set a door animation that opens it, it may be usefull to close this door.<br/>
-To do that, you just have to play the animation of this tile backward by setting it a direction:
+To do that, you just have to play this animation backward.<br/>
+To set the direction of any animated tile (Global or Single), do that:
 ```C++
-
+myMap.animations().setDirectionOf(your3DCoordinates, yourDirection);
 ```
+yourDirection can be Left or Right, corresponding to your will.
+
 **Note:** Default direction for animations is Right.
