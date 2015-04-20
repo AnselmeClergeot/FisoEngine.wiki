@@ -42,6 +42,7 @@ When the time is come to anim one of your tile:
 carte.animations().launchAnimation(your3DCoordinates); 
 ```
 And the tile at the specific coordinates sent should play once.<br/>
-**Note than only single animation tiles can be launched, not the global one.**
+**Note than if you call to animate a global tile animation (that have been set "stopped" for example), the tile should restart to loop.**
 
 ##### 5) Stopping single animations
+When you want to stop an animation, you have to call:
