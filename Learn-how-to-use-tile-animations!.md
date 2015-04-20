@@ -1,3 +1,7 @@
-### Let's learn how to animate our map!
+### Let's learn how to animate the tiles of our map!
 
-Now that you know how to manipulate, shade your world, add entities, it may be usefull to know how to animate your map. Ready?
+Now that you know how to manipulate, shade your world, add entities, it may be usefull to know how to animate your map tiles. Ready?
+
+##### Where does my animations sheet are stored?
+
+You may be wondering why the tile images in your tileset are vertically-aligned... It's because the horizontal alignment is reserved to the animations. See this 
