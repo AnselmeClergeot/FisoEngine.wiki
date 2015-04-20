@@ -59,3 +59,11 @@ You have to operate like this:
 myMap.animations().setKindOf(your3DCoordinates, yourType);
 ```
 yourType can be Single or Global, corresponding to your will.
+
+##### 7) One last thing: setting the direction of the animation of a tile
+If you set a door animation that opens it, it may be usefull to close this door.<br/>
+To do that, you just have to play the animation of this tile backward by setting it a direction:
+```C++
+
+```
+**Note:** Default direction for animations is Right.
