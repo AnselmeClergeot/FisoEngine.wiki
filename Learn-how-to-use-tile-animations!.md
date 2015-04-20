@@ -67,6 +67,7 @@ To set the direction of any animated tile (Global or Single), do that:
 ```C++
 myMap.animations().setDirectionOf(your3DCoordinates, yourDirection);
 ```
+Then the tile at "your3DCoordinates" should play the direction you set.
 yourDirection can be Left or Right, corresponding to your will.
 
 **Note:** Default direction for animations is Right.
