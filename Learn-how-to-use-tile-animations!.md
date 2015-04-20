@@ -29,3 +29,9 @@ If number 2 tiles should only be single played at specific moments, let's go on 
 
 ##### 3) Setting a single animation tile-index
 If you want to manage tile animations that have to be launch at a specific moment, you have to use single animations (for doors, etc.).
+Start by setting the animation of your tile by the way seen above.<br/>
+If for example tile number 7 corresponds to door animation, call:
+```C++
+myMap.animations().setSingleAnimKind(7);
+```
+And that's all.
