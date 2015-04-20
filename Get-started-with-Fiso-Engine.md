@@ -2,7 +2,7 @@
 This tutorial is made for learning the basics.
 
 ##### 1) Including Fiso Engine to your project
-To use Fiso Engine, you have to put src, include and ExternClasses folders next to your project folder and add theses files in your project. Then you are ready to use Fiso Engine!
+To use Fiso Engine, it's very simple: just go to your "search directories" tab of your project's build options and add the FE include folder path.
 
 ##### 2) Editing our map!
 Before start coding, let's begin editing our map. We have to create **layer files**.<br/>
