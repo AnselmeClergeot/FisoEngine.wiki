@@ -9,9 +9,16 @@ You may be wondering why the tile images in your tileset are vertically-aligned.
 The 1, 2, 3 numbers represents the first, second and third frames.<br/>
 Note that you can set different animations lengths for each tile type in the tileset.
 
-##### 1) Setting a global animation index
+##### 1) Setting the speed of our animations
 First, you have to know that you need to access the animations interface by doing:
 ```C++
 myMap.animations()//.coolStuff();
 ```
-If you want to handle global animations (that are supposed to always playing) corresponding to a specific tile (like the water tile for example), you will have to set a global animation index: this is how we do:
+
+Then before beggining to set tile animations up, you have to set the speed of the animations in delay between each frame:
+```C++
+myMap.animations().setSpeed(100); //For example
+```
+##### 1) Setting a global animation index
+
+If you want to handle global animations (that are supposed to be always playing) corresponding to a specific tile (like the water tile for example), you will have to set a global animation index: this is how we do:
