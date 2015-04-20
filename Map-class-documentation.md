@@ -1,6 +1,6 @@
 ### Map class reference
 
-Map is the interface to all map events and that offers interfaces to special other events like animations, etc.<br/>
+Map is the interface to all map events including others interfaces to others events like animations, etc.<br/>
 ```C++
 #include <Map.h>
 ```
