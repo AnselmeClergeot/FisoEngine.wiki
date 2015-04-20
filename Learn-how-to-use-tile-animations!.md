@@ -12,17 +12,17 @@ Note that you can set different animations lengths for each tile type in the til
 ##### 1) Setting the speed of our animations
 First, you have to know that you need to access the animations interface by doing:
 ```C++
-myMap.animations()//.coolStuff();
+myMap.animator()//.coolStuff();
 ```
 
 Then before beggining to set tile animations up, you have to set the speed of the animations in delay between each frame:
 ```C++
-myMap.animations().setSpeed(100); //For example
+myMap.animator().setSpeed(100); //For example
 ```
 ##### 2) Setting an animation
 Without going into details, the first thing to do is setting up a tile animation by informing the tile number and the length of the animation in frames. For tile number 2 that is composed of 4 frames, you will have to do:
 ```C++
-myMap.animations().setAnimation(2, 4);
+myMap.animator().setAnimation(2, 4);
 ```
 With doing only this, you should see your tiles number 2 animating with 4 frames. When you only call this method, the number 2 tiles will be set to always loop. By doing this, the number 2 tiles are **global** animations: used for water, lava, etc. If your number 2 tile should always loop, work is done.<br />
 If number 2 tiles should only be single played at specific moments, let's go on to see what to do.
@@ -32,14 +32,14 @@ If you want to manage tile animations that have to be launch at a specific momen
 Start by setting the animation of your tile by the way seen above.<br/>
 If for example tile number 7 corresponds to door animation, call:
 ```C++
-myMap.animations().setSingleAnimKind(7);
+myMap.animator().setSingleAnimKind(7);
 ```
 Contrary to the above behaviour, number 7 tiles will not be automatically animating but wating for.
 
 ##### 4) Launching animations
 When the time is come to anim one of your tile:
 ```C++
-myMap.animations().launchAnimation(your3DCoordinates); 
+myMap.animator().launchAnimation(your3DCoordinates); 
 ```
 And the tile at the specific coordinates sent should play once.<br/>
 **Note that if you call to animate a global tile animation (that have been set "stopped" for example), the tile should restart to loop permanently and not once.**
@@ -47,7 +47,7 @@ And the tile at the specific coordinates sent should play once.<br/>
 ##### 5) Stopping animations
 When you want to stop an animation, you have to call:
 ```C++
-myMap.animations().stopAnimation(your3DCoordinates);
+myMap.animator().stopAnimation(your3DCoordinates);
 ```
 And the tile at your3DCoordinates should stop playing, global or not.
 
@@ -56,7 +56,7 @@ Imagine that one day you say: "oh, I want that this tile, corresponding to globa
 It's possible. <br/>For example, imagine a fire tile that is always playing. Sudenly, the player extinguishes it and could have the possibility to re-light the fire. Then *this* fire tile should become of single kind.<br/>
 You have to operate like this:
 ```C++
-myMap.animations().setKindOf(your3DCoordinates, yourType);
+myMap.animator().setKindOf(your3DCoordinates, yourType);
 ```
 yourType can be Single or Global, corresponding to your will.
 
@@ -65,7 +65,7 @@ If you set a door animation that opens it, it may be usefull to close this door.
 To do that, you just have to play this animation backward.<br/>
 To set the direction of any animated tile (Global or Single), do that:
 ```C++
-myMap.animations().setDirectionOf(your3DCoordinates, yourDirection);
+myMap.animator().setDirectionOf(your3DCoordinates, yourDirection);
 ```
 Then the tile at "your3DCoordinates" should play the direction you set.<br/>
 yourDirection can be Left or Right, corresponding to your will.
