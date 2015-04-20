@@ -36,4 +36,10 @@ myMap.animations().setSingleAnimKind(7);
 ```
 Contrary to the above behaviour, number 7 tiles will not be automatically animating but wating for.
 
-##### 4)
+##### 4) Launching single animations
+When the time is come to anim one of your single animations:
+```C++
+carte.animations().launchAnimation(your3DCoordinates); 
+```
+And the tile at the specific coordinates sent should play once.
+**Note than only single animation tiles can be launched.**
