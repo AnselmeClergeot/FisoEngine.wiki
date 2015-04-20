@@ -52,4 +52,5 @@ myMap.animations().stopAnimation(your3DCoordinates);
 And the tile at your3DCoordinates should stop playing, global or not.
 
 ##### 6) Setting the kind of a tile at specific coordinates
-Imagine that one day you say: "oh, I want that this tile, corresponding to global animations, become a single animation tile. But only this one, not all the tile of the same number!"
+Imagine that one day you say: "oh, I want that this tile, corresponding to global animations, become a single animation tile. But only this one, not all the tile of the same number!"<br/>
+It's possible. For example, imagine a fire tile that is always playing. Sudenly, the player extinguishes it and could have the possibility to re-light the fire. Then *this* fire tile should become of single kind.
