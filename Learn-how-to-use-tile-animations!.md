@@ -21,7 +21,7 @@ myMap.animations().setSpeed(100); //For example
 ```
 ##### 2) Setting a global animation index
 
-If you want to handle global animations (that are supposed to be always playing) corresponding to a specific tile (like the water tile for example), you will have to set a global animation index: this is how we do:
+If you want to handle global animations (that are supposed to be always playing) corresponding to a specific tile (like the water tile for example), you will have to set a global animation index. Let's imagine the water tile is number 2 and the tile is composed of 6 frames. Then this is how we will do:
 ```C++
-myMap.animations().setAnimation(yourTileNumberToAnim, yourFrameNumber);
+myMap.animations().setAnimation(2, 6);
 ```
