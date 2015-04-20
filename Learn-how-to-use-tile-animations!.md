@@ -19,9 +19,12 @@ Then before beggining to set tile animations up, you have to set the speed of th
 ```C++
 myMap.animations().setSpeed(100); //For example
 ```
-##### 2) Setting a global animation index
-
-If you want to handle global animations (that are supposed to be always playing) corresponding to a specific tile (like the water tile for example), you will have to set a global animation index. Let's imagine the water tile is number 2 and the tile is composed of 6 frames. Then this is how we will do:
+##### 2) Setting an animation
+Without going into details, the first thing to do is setting up a tile animation by informing the tile number and the length of the animation in frames. For tile number 2 that is composed of 4 frames, you will have to do:
 ```C++
-myMap.animations().setAnimation(2, 6);
+myMap.animations().setAnimation(2, 4);
 ```
+And that's all! Your number 2 tiles should be animated with 6 frames.
+
+##### 3) Setting a single animation index
+If you want to manage tile animations that have to be launch at a specific moment, you have to use single animations (for doors, etc.).
