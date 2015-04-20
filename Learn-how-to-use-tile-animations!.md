@@ -34,4 +34,4 @@ If for example tile number 7 corresponds to door animation, call:
 ```C++
 myMap.animations().setSingleAnimKind(7);
 ```
-And that's all.
+And that's all. Contrary to the above behaviour, number 7 tiles will not be automatically animating.
