@@ -52,53 +52,85 @@ void setTileSize(const unsigned int w, const unsigned int h);
 ```
 To set the map tile standard dimensions
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setTileBaseHeight(const unsigned int h);
+```
+To set the height of the base of the standard tile
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setInvisibleTile(const unsigned int tile);
+```
+To set the tile number corresponding to the invisible tile
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void addTranslucentTile(const unsigned int tile);
+```
+To add a translucent tile type to the list
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void removeTranslucentTile(const unsigned int tile);
+```
+To remove a translucent tile type from the list
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setTileAt(const Vector3 coord, const unsigned int tile, bool modifConf, bool modifDraw);
+```
+To set the tile at specific coordinates
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setTileAt(const unsigned int x, const unsigned int y, const unsigned int z, const unsigned int tile,                  bool modifConf, bool modifDraw);
+```
+To set the tile at specific coordinates
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setSpecificOpacity(const Vector3 coord, const unsigned int opacity);
+```
+To set the opacity of a specific tile
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setSpecificOpacity(const unsigned int x,const unsigned int y,const unsigned int z, const unsigned int opacity);
+```
+To set the opacity of a specific tile
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setTypeOpacity(const unsigned int tile, const unsigned int opacity);
+```
+To set the opacity of all tiles of same number
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setGroupOpacity(const unsigned int opacity);
+```
+To set the opacity of all map tiles
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setPosition(const Vector2 pos);
+```
+To set the position of the map
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setPosition(const unsigned int x, const unsigned int y);
+```
+To set the position of the map
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void move(const Vector2 rate);
+```
+To move the map relatively
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void move(const unsigned int rx, const unsigned int ry);
+```
+To move the map relatively
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void draw(sf::RenderTarget& target, sf::RenderStates states) const;
+```
+To draw the map and wanted entities
 
-```C++ ```<br/>
-<br/>
+```C++ 
+Vector3 getDimensions() const;
+```
+To get the dimensions of the map
 
 ```C++ ```<br/>
 <br/>
