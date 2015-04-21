@@ -2,6 +2,7 @@
 **Classes documentation:**<br/>
 ___
 * <a href="https://github.com/AnselmeClergeot/IsometricEngine/wiki/Map class documentation">Map class</a>
+
 ___
 
 **Tutorials:**<br/>
