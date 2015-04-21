@@ -128,7 +128,8 @@ To call the map configuration saving into layer files<br/>
 <br/>
 #### Private members
 
-```C++ RunEnvironment &m_environment; ``` <br/>
+```C++ 
+RunEnvironment &m_environment; ``` <br/>
 Reference to the RunEnvironment instance of the user. <br/>
 
 ```C++ MData m_data; ``` <br/>
