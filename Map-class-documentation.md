@@ -4,6 +4,7 @@ Map is the interface to all map events including others interfaces to others eve
 ```C++
 #include <Map.h>
 ```
+**With SFML binding:** Class inherited from sf::Drawable.
 
 #### Public methods
 
