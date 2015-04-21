@@ -135,20 +135,28 @@ Reference to the RunEnvironment instance of the user
 
 ```C++ 
 MData m_data; 
-``` <br/>
-The data container of the map<br/>
+```
+The data container of the map
 
-```C++ MConfigsLoader m_configsLoader; ```<br/>
-The configuration loader<br/>
+```C++ 
+MConfigsLoader m_configsLoader; 
+```
+The configuration loader
 
-```C++ MConfigsSaver m_configsSaver; ```<br/>
-The configuration saver<br/>
+```C++
+MConfigsSaver m_configsSaver; 
+```
+The configuration saver
 
-```C++ TileGroup m_tileGroup; ```<br/>
-The main tilegroup, containing tiles<br/>
+```C++ 
+TileGroup m_tileGroup; 
+```
+The main tilegroup, containing tiles
 
-```C++ TileGroup m_shadowsTilegroup; ```<br/>
-The shadows tilegroup, containing shadows<br/>
+```C++ 
+TileGroup m_shadowsTilegroup; 
+```
+The shadows tilegroup, containing shadows
 
 ```C++ SStates m_shadowsStates; ```<br/>
 The shadows system states container<br/>
