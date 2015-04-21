@@ -132,23 +132,35 @@ Vector3 getDimensions() const;
 ```
 To get the dimensions of the map
 
-```C++ ```<br/>
-<br/>
+```C++ 
+Vector2 getPosition() const;
+```
+To get the position of the map
 
-```C++ ```<br/>
-<br/>
+```C++ 
+Vector2 getTileSize() const;
+```
+To get the map standard tile size
 
-```C++ ```<br/>
-<br/>
+```C++ 
+unsigned int getTileBaseHeight() const;
+```
+To get the standard map-tile base height
 
-```C++ ```<br/>
-<br/>
+```C++ 
+unsigned int getInvisibleTile() const;
+```
+To get the map invisible tile number
 
-```C++ ```<br/>
-<br/>
+```C++ 
+bool isTranslucent(const unsigned int tile) const;
+```
+To know if a tile number corresponds to a translucent tile
 
-```C++ ```<br/>
-<br/>
+```C++ 
+unsigned int getTileAt(const Vector3 coord);
+```
+To get the tile number at specific coordinates
 
 ```C++ ```<br/>
 <br/>
