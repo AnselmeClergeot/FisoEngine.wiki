@@ -24,9 +24,14 @@ The shadows tilegroup, containing shadows<br/>
 ```C++ SStates m_shadowsStates; ```<br/>
 The shadows system states container<br/>
 ```C++ SInitializer m_shadowsInitializer; ```<br/>
-The shadows system initializer
-```C++ ShadowsInterface m_shadowsInterface; ```
-```C++ DynamicShader m_dynamicShader; ```
-```C++ EntitiesContainer m_entityContainer; ```
-```C++ EntitiesInterposing m_interposing; ```
-```C++ Animator m_animator; ```
+The shadows system initializer<br/>
+```C++ ShadowsInterface m_shadowsInterface; ```<br/>
+The shadows system interface, for the user<br/>
+```C++ DynamicShader m_dynamicShader; ```<br/>
+The class that handles dynamic shading<br/>
+```C++ EntitiesContainer m_entityContainer; ```<br/>
+The entity container that manages adding/deleting objects<br/>
+```C++ EntitiesInterposing m_interposing; ```<br/>
+The class that interposes objects between tiles<br/>
+```C++ Animator m_animator; ```<br/>
+The class that animates the tiles and that is also the user accessor
