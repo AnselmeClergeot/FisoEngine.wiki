@@ -131,9 +131,11 @@ To call the map configuration saving into layer files<br/>
 ```C++ 
 RunEnvironment &m_environment; 
 ```
-Reference to the RunEnvironment instance of the user. <br/>
+Reference to the RunEnvironment instance of the user
 
-```C++ MData m_data; ``` <br/>
+```C++ 
+MData m_data; 
+``` <br/>
 The data container of the map<br/>
 
 ```C++ MConfigsLoader m_configsLoader; ```<br/>
