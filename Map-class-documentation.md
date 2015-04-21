@@ -7,6 +7,125 @@ Map is the interface to all map events including others interfaces to others eve
 
 #### Public methods
 
+```C++ Map(RunEnvironment &environment); ```<br/>
+The constructor that takes the RunEnvironment instance<br/>
+
+```C++ void init(); ```<br/>
+The method to call map initialization<br/>
+
+```C++ void reload(); ```<br/>
+The method to reload the map from new layer files<br/>
+
+```C++ void save(); ```<br/>
+To call the map configuration saving into layer files<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
+
+```C++ ```<br/>
+<br/>
 #### Private members
 
 ```C++ RunEnvironment &m_environment; ``` <br/>
