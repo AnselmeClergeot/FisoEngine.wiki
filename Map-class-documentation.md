@@ -21,8 +21,10 @@ The configuration saver<br/>
 The main tilegroup, containing tiles<br/>
 ```C++ TileGroup m_shadowsTilegroup; ```<br/>
 The shadows tilegroup, containing shadows<br/>
-```C++ SStates m_shadowsStates; ```
-```C++ SInitializer m_shadowsInitializer; ```
+```C++ SStates m_shadowsStates; ```<br/>
+The shadows system states container<br/>
+```C++ SInitializer m_shadowsInitializer; ```<br/>
+The shadows system initializer
 ```C++ ShadowsInterface m_shadowsInterface; ```
 ```C++ DynamicShader m_dynamicShader; ```
 ```C++ EntitiesContainer m_entityContainer; ```
