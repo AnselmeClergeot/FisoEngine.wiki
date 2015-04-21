@@ -175,29 +175,34 @@ To get the map set-opacity
 
 ```C++ 
 unsigned int getTileOpacity(const Vector3 coord);
-```<br/>
-<br/>
+```
+To get the opacity of a tile at specific coordinates
 
-```C++ ```<br/>
-<br/>
+```C++ 
+unsigned int getTileOpacity(const unsigned int x, const unsigned int y, const unsigned int z);
+```
+To get the opacity of a tile at specific coordinates
 
-```C++ ```<br/>
-<br/>
+```C++ 
+Vector2 getTileCoordAtPixels(const Vector2 pixels, const unsigned int layer) const;
+```
+To get the tile coordinates pointed by 2D screen coordinates
 
-```C++ ```<br/>
-<br/>
+```C++ 
+ShadowsInterface &shadows();
+```
+To access the shadows interface
 
-```C++ ```<br/>
-<br/>
+```C++ 
+EntitiesContainer &entities();
+```
+To access the entity container to add/remove/access entities
 
-```C++ ```<br/>
-<br/>
+```C++ 
+Animator &animator();
+```
+To access the tile animator
 
-```C++ ```<br/>
-<br/>
-
-```C++ ```<br/>
-<br/>
 #### Private members
 
 ```C++ 
