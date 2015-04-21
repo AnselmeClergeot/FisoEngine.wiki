@@ -163,13 +163,19 @@ unsigned int getTileAt(const Vector3 coord);
 ```
 To get the tile number at specific coordinates
 
-```C++ ```<br/>
-<br/>
+```C++ 
+unsigned int getTileAt(const unsigned int x, const unsigned int y, const unsigned int z);
+```
+To get the tile number at specific coordinates
 
-```C++ ```<br/>
-<br/>
+```C++ 
+unsigned int getGroupOpacity() const;
+```
+To get the map set-opacity
 
-```C++ ```<br/>
+```C++ 
+unsigned int getTileOpacity(const Vector3 coord);
+```<br/>
 <br/>
 
 ```C++ ```<br/>
