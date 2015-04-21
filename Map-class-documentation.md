@@ -7,29 +7,50 @@ Map is the interface to all map events including others interfaces to others eve
 
 #### Public methods
 
-```C++ Map(RunEnvironment &environment); ```<br/>
-The constructor that takes the RunEnvironment instance<br/>
+```C++ 
+Map(RunEnvironment &environment); 
+```
+The constructor that takes the RunEnvironment instance
 
-```C++ void init(); ```<br/>
-The method to call map initialization<br/>
+```C++ 
+void init(); 
+```
+The method to call map initialization
 
-```C++ void reload(); ```<br/>
-The method to reload the map from new layer files<br/>
+```C++ 
+void reload(); 
+```
+The method to reload the map from new layer files
 
-```C++ void save(); ```<br/>
-To call the map configuration saving into layer files<br/>
+```C++ 
+void save(); 
+```
+To call the map configuration saving into layer files
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void addLayerFile(const std::string path);
+```
+To add a layer file to the map
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void resetLayerFiles();
+```
+To reset the layer file list to start a new map configuration
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setTileset(const std::string path);
+```
+To set the map tileset image
 
-```C++ ```<br/>
-<br/>
+```C++ 
+void setTileSize(const Vector2 size);
+```
+To set the map tile standard dimensions
+
+```C++ 
+void setTileSize(const unsigned int w, const unsigned int h);
+```
+To set the map tile standard dimensions
 
 ```C++ ```<br/>
 <br/>
