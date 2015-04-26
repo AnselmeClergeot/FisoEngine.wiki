@@ -86,3 +86,21 @@ yourDirection can be Left or Right, corresponding to your will.
 You would like to get some informations from different parts of the animations system. Let's see how to get them.
 
 ###### 1) Get the present animation frame of a specific tile
+To get the present frame number of the animation of a tile, here is how to do:
+```C++
+myMap.animator().getFrameAt(tileCoordinates);
+```
+
+###### 2) Get the status of an animation
+The status of an animation is playing/not playing. To get the status of the animation of a tile:
+```C++
+myMap.animator().getStatusAt(tileCoordinates);
+```
+
+###### 3) Get the animation kind of a tile
+To get the animation kind of any tile, you have to do:
+```C++
+myMap.animator().getKindAt(tileCoordinates);
+```
+
+###### 4) Get the animation direction of a tile
