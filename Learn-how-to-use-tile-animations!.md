@@ -104,3 +104,19 @@ myMap.animator().getKindAt(tileCoordinates);
 ```
 
 ###### 4) Get the animation direction of a tile
+To get the animation direction of any tile, you have to do:
+```C++
+myMap.animator().getDirectionAt(tileCoordinates);
+```
+
+###### 5) Get the length of an animation
+To get the animation length of the tiles of the same number, you have to call:
+```C++
+myMap.animator().getAnimLengthOfTile(tileNumber);
+```
+
+###### 6) Get the kind of an animation from its tile number
+To get the animation kind of the tiles of the same number, do:
+```C++
+myMap.animator().getAnimKindOfTile(tileNumber);
+```
