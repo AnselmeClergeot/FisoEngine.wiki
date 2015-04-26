@@ -2,7 +2,7 @@
 This tutorial is made for learning the basics.
 
 ##### 1) Including Fiso Engine to your project
-To use Fiso Engine, it's very simple: include all FisoEngine files in your project and just go to your "search directories" tab of your project's build options and add the FE include folder path.
+To use Fiso Engine, it's very simple: link your project with the library by adding "FisoEngine.a" in your IDE linker settings and then put all the .h files of the engine next to your project.
 
 ##### 2) Editing our map!
 Before start coding, let's begin editing our map. We have to create **layer files**.<br/>
