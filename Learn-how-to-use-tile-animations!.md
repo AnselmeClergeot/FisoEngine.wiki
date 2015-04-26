@@ -36,6 +36,11 @@ myMap.animator().setSingleAnimKind(7);
 ```
 Contrary to the above behaviour, number 7 tiles will not be automatically animating but wating for.
 
+You can do the same operation for setting a tile type to "Global" kind like that:
+```C++
+myMap.animator().setGlobalAnimKind(7);
+```
+And this operation works as the same way as the one above.
 ##### 4) Launching animations
 When the time is come to anim one of your tile:
 ```C++
