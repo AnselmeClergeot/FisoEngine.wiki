@@ -39,7 +39,11 @@ myMap.shadows().setOpacity(128); //Setting the shadows opacity.
 
 myMap.shadows().setOn(true);//And finally, setting the system on. And off if you want.
 ```
-Note that the opacity parameter must be greater or equal than 0 and lower or equal than 255.
+Note that the opacity parameter must be greater or equal than 0 and lower or equal than 255.<br/>
+You can get the opacity of the shadows by doing:
+```C++
+myMap.shadows().getOpacity();
+```
 
 *How do I do for tiles that should not generates and receives shadows? I mean like water, etc?*<br/>
 Let's talk about **translucent tiles**. For example, if the water tile corresponds to the number 4, you will have to add a translucent tile number to the map by doing:
