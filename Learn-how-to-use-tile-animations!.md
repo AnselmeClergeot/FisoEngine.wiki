@@ -19,6 +19,10 @@ Then before beggining to set tile animations up, you have to set the speed of th
 ```C++
 myMap.animator().setSpeed(100); //For example
 ```
+Note that you can get the animations speed:
+```C++
+myMap.animator().getSpeed();
+```
 ##### 2) Setting an animation
 Without going into details, the first thing to do is setting up a tile animation by informing the tile number and the length of the animation in frames. For tile number 2 that is composed of 4 frames, you will have to do:
 ```C++
@@ -80,3 +84,5 @@ yourDirection can be Left or Right, corresponding to your will.
 ##### 8) Useful accessor with the animations
 
 You would like to get some informations from different parts of the animations system. Let's see how to get them.
+
+###### 1) Get
