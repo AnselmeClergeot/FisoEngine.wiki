@@ -85,4 +85,4 @@ yourDirection can be Left or Right, corresponding to your will.
 
 You would like to get some informations from different parts of the animations system. Let's see how to get them.
 
-###### 1) Get
+###### 1) Get the present animation frame of a specific tile
