@@ -78,3 +78,5 @@ yourDirection can be Left or Right, corresponding to your will.
 **Note:** Default direction for animations is Right.
 
 ##### 8) Useful accessor with the animations
+
+You would like to get some informations from different parts of the animations system. Let's see how to get them.
