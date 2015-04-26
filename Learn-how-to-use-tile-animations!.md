@@ -115,7 +115,7 @@ To get the animation length of the tiles of the same number, you have to call:
 myMap.animator().getAnimLengthOfTile(tileNumber);
 ```
 
-###### 6) Get the kind of an animation from its tile number
+###### 6) Get the kind of an animation
 To get the animation kind of the tiles of the same number, do:
 ```C++
 myMap.animator().getAnimKindOfTile(tileNumber);
