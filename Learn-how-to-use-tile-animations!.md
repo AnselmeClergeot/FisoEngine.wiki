@@ -56,7 +56,7 @@ myMap.animator().stopAnimation(your3DCoordinates);
 ```
 And the tile at your3DCoordinates should stop playing, global or not.
 
-##### 6) Setting the kind of a tile at specific coordinates
+##### 6) Setting the animation kind of a specific tile
 Imagine that one day you say: "oh, I want that this tile, corresponding to global animations, become a single animation tile (or vice versa). But only this one, not all the tile of the same number!"<br/>
 It's possible. <br/>For example, imagine a fire tile that is always playing. Sudenly, the player extinguishes it and could have the possibility to re-light the fire. Then *this* fire tile should become of single kind.<br/>
 You have to operate like this:
@@ -65,7 +65,7 @@ myMap.animator().setKindOf(your3DCoordinates, yourType);
 ```
 yourType can be Single or Global, corresponding to your will.
 
-##### 7) One last thing: setting the direction of the animation of a tile
+##### 7) Setting the direction of the animation of a tile
 If you set a door animation that opens it, it may be usefull to close this door.<br/>
 To do that, you just have to play this animation backward.<br/>
 To set the direction of any animated tile (Global or Single), do that:
@@ -76,3 +76,5 @@ Then the tile at "your3DCoordinates" should play the direction you set.<br/>
 yourDirection can be Left or Right, corresponding to your will.
 
 **Note:** Default direction for animations is Right.
+
+##### 8) Useful accessor with the animations
