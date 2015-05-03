@@ -113,7 +113,7 @@ int main()
     return 0;
 }
 ```
-The last thing to do before drawing our map is initializing it:
+The last thing to do before drawing our map is creating it:
 ```c++
 int main()
 {
@@ -124,7 +124,7 @@ int main()
     myMap.setTileBaseHeight(20)//Set your real tile base height
 
     //At this point our map is unavalaible for drawing, etc
-    myMap.init();
+    myMap.create();
     //At this point our map is available for all basics manipulations including drawing
 
     return 0;
