@@ -34,12 +34,17 @@ Map::getTileOpacity(const Vector3 coord);
 ```
 This will return the raw opacity of the tile at a specific world coordinates.
 
-Getting the map group opacity:
+Getting the map opacity:
 ```C++
 Map::getMapOpacity() const;
 ```
-This will return the map general start opacity that has eventually been setted.
+This will return the map opacity.
 
 Note: if the shadows system is on, the shadows of your map will be modified automatically by the opacity of the tiles.
+
+Get the opacity of a tile type:
+```C++
+Map::getOpacityOfType(tileNumber);
+```
 
 **Well down, you know how to handle the tiles opacity!**
