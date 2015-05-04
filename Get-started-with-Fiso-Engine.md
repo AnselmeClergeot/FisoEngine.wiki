@@ -36,13 +36,13 @@ So open your favourite image-editing software and create your own tileset. The t
 If your tileset is composed as the same way, we can go on!
 
 ##### 4) Let's start to code!
-First, before instanciating our map, we have to set an **RunEnvironment** instance. This class warp all data about the environment on which the map is drawing.
+First, before instanciating our map, we have to set an **ScreenInfos** instance. This class warp all data about the screen on which the map is drawing.
 ```C++
 #include "Map.h"
 
 int main()
 {
-    RunEnvironment myEnvironment;
+    ScreenInfos screen;
 
     return 0;
 }
@@ -53,8 +53,8 @@ For now, the only thing you have to do on your RunEnvironment instance is settin
 
 int main()
 {
-    RunEnvironment myEnvironment;
-    myEnvironment.setWindowResolution(800, 600) //Example value
+    ScreenInfos screen;
+    screen.setWindowResolution(800, 600); //Example value
 
     return 0;
 }
@@ -68,7 +68,10 @@ Then include the Map header to your project. Instanciate your Map object by info
 
 int main()
 {
-    Map myMap(myEnvironment);
+    ScreenInfos screen;
+    screen.setWindowResolution(800, 600);
+
+    Map myMap(screen);
 
     return 0;
 }
@@ -79,7 +82,11 @@ Then you have to add your layer file by doing:
 
 int main()
 {
-    Map myMap(myEnvironment);
+    ScreenInfos screen;
+    screen.setWindowResolution(800, 600);
+
+    Map myMap(screen);
+
     myMap.addLayerFile("yourLayer.yourExtension");
 
     return 0;
@@ -91,7 +98,11 @@ We also have to set our tileset:
 
 int main()
 {
-    Map myMap(myEnvironment);
+    ScreenInfos screen;
+    screen.setWindowResolution(800, 600);
+
+    Map myMap(screen);
+
     myMap.addLayerFile("yourLayer.yourExtension");
     myMap.setTileset("yourTileset.png/jpg/etc");
 
@@ -104,7 +115,11 @@ Then let's set the tile parameters:
 
 int main()
 {
-    Map myMap(myEnvironment);
+    ScreenInfos screen;
+    screen.setWindowResolution(800, 600);
+
+    Map myMap(screen);
+
     myMap.addLayerFile("yourLayer.yourExtension");
     myMap.setTileset("yourTileset.png/jpg/etc");
     myMap.setTileSize(40, 40)//Set your real tile dimensions
@@ -117,7 +132,11 @@ The last thing to do before drawing our map is creating it:
 ```c++
 int main()
 {
-    Map myMap(myEnvironment);
+    ScreenInfos screen;
+    screen.setWindowResolution(800, 600);
+
+    Map myMap(screen);
+
     myMap.addLayerFile("yourLayer.yourExtension");
     myMap.setTileset("yourTileset.png/jpg/etc");
     myMap.setTileSize(40, 40)//Set your real tile dimensions
