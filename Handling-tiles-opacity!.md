@@ -4,7 +4,7 @@
 
 To set the map tiles same opacity, you have to call:
 ```C++
-map.setGroupOpacity(200)//The opacity parameter must be either than -1 and lower than 256.
+map.setMapOpacity(200)//The opacity parameter must be either than -1 and lower than 256.
 ```
 And that's all.
 
@@ -12,7 +12,7 @@ And that's all.
 
 To set for example an half opacity for all the tile-type of 1, you have to call:
 ```C++
-map.setTypeOpacity(1, 128)//The opacity parameter must be either than -1 and lower than 256.
+map.setOpacityOfType(1, 128)//The opacity parameter must be either than -1 and lower than 256.
 ```
 
 ### 3) Setting a particular tile opacity
@@ -36,7 +36,7 @@ This will return the raw opacity of the tile at a specific world coordinates.
 
 Getting the map group opacity:
 ```C++
-Map::getGroupOpacity() const;
+Map::getMapOpacity() const;
 ```
 This will return the map general start opacity that has eventually been setted.
 
