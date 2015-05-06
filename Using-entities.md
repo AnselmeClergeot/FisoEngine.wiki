@@ -91,4 +91,15 @@ In very particular case, you could want to directely call the tile coord updatin
 ```C++
 myMap.entities().entityAt(yourEntity).calculateTilePosition();
 ```
+
+#### Removing entities
+Obviously, you can remove entities from the world. To remove a specific entity, you have to call:
+```C++
+myMap.entities().removeEntity(entityNumber);
+```
+To clear the map from all its current entities, do:
+```C++
+myMap.entities().removeAll();
+```
+
 **Well done! You now master the entities system of FisoEngine!**
