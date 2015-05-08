@@ -20,4 +20,12 @@ cam.setViewDimensions(yourDimensions);
 You can change the view dimensions of your camera at any moments.
 
 #### 4) Setting the view center of your camera
-If you want the camera to look at specific coordinates, like your character of anything else, you have to call:
+If you want the camera to look at specific coordinates of the world, like your character of anything else, you have to call:
+```C++
+cam.setViewCenter(yourWorldCoordinates);
+```
+
+As the same way, you also can move the view center of the camera by doing:
+```C++
+cam.moveCenter(yourMoveRate);
+```
