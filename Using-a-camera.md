@@ -33,12 +33,12 @@ cam.moveCenter(yourMoveRate);
 #### 5) Accessors
 You can access different informations of your camera. 
 
-####### Get the view dimensions
+###### Get the view dimensions
 ```C++
 cam.getViewDimensions();
 ```
 
-####### Get the view center
+###### Get the view center
 ```C++
 cam.getViewCenter();
 ```
