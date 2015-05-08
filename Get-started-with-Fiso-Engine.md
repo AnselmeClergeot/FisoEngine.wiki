@@ -60,7 +60,7 @@ int main()
     return 0;
 }
 ```
-**When you will handle the basics, you can learn how to use your Camera instance to handle a view system on your Map.**<br/>
+**When you will handle the basics, you can learn more about the camera system <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Using-a-camera">here</a>.**<br/>
 And here we are ready to instanciate our map itself.<br/>
 Then include the Map header to your project. Instanciate your Map object by informing the Camera instance.
 ```C++
