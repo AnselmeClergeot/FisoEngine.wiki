@@ -3,5 +3,6 @@
 
 #### 1) What is a camera?
 A camera is a class that represents a view on an etablished world (here our isometric map). Here, the Camera class is a simplified version of a camera system that contains two informations:
-* The view width and height (The dimensions of the view part)
-* The view center (On which coordinates of the world the camera is looking at)
+* The view width and height (the dimensions of the view part).
+* The view center (on which coordinates of the world the camera is looking at).
+Using a camera may be useful if you want to focus on specific elements of the map at different moments or if you want the camera to follow the main player, etc.
