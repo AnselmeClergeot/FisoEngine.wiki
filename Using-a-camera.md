@@ -29,3 +29,16 @@ As the same way, you also can move the view center of the camera by doing:
 ```C++
 cam.moveCenter(yourMoveRate);
 ```
+
+#### 5) Accessors
+You can access different informations of your camera. 
+
+####### Get the view dimensions
+```C++
+cam.getViewDimensions();
+```
+
+####### Get the view center
+```C++
+cam.getViewCenter();
+```
