@@ -60,10 +60,9 @@ int main()
     return 0;
 }
 ```
-And here we are ready to instanciate our map itself.
-
-Don't forget to put your layer file and your tileset image on the same folder as your project! When it's done, we can go on.<br/>
-Then include the Map header to your project. Instanciate your Map object by informing on which environment your Map is corresponding:
+**When you will handle the basics, you can learn how to use your Camera instance to handle a view system on your Map.**
+And here we are ready to instanciate our map itself.<br/>
+Then include the Map header to your project. Instanciate your Map object by informing the Camera instance.
 ```C++
 #include "Map.h"
 
