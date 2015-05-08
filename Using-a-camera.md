@@ -11,3 +11,12 @@ Using a camera may be useful if you want to focus on specific elements of the ma
 #### 2) Wait, I already have a Camera instance!
 Yes! Remember, you already set a Camera instance just before initializing your Map object. Why? Because the Map needs a reference to the Camera to initialize its members (some needs camera view dimensions to know if they are visible, etc.).<br/>
 So, you don't have to do anything more. Your Camera is ready!
+
+#### 3) Setting the view dimensions of your Camera
+Remember, you already done this operation. This is used to set the camera view dimensions:
+```C++
+cam.setViewDimensions(yourDimensions);
+```
+You can change the view dimensions of your camera at any moments.
+
+#### 4) Setting the view center of your camera
