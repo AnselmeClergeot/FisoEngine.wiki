@@ -37,25 +37,25 @@ So open your favourite image-editing software and create your own tileset. The t
 If your tileset is composed as the same way, we can go on!
 
 ##### 4) Let's start to code!
-First, before instanciating our map, we have to set an **ScreenInfos** instance. This class warp all data about the screen on which the map is drawing.
+First, before instanciating our map, we have to set a **Camera** instance. For now, the class will just have to know the screen dimensions.
 ```C++
 #include "Map.h"
 
 int main()
 {
-    ScreenInfos screen;
+    Camera cam;
 
     return 0;
 }
 ```
-For now, the only thing you have to do on your RunEnvironment instance is setting the window dimensions on which the map will be drawn. Don't forget to include the RunEnvironment header!
+Don't forget to include the Camera header!
 ```C++
 #include "Map.h"
 
 int main()
 {
-    ScreenInfos screen;
-    screen.setWindowResolution(800, 600); //Example value
+    Camera cam;
+    cam.setViewDimensions(800, 600); //Example value of view dimensions
 
     return 0;
 }
@@ -69,10 +69,10 @@ Then include the Map header to your project. Instanciate your Map object by info
 
 int main()
 {
-    ScreenInfos screen;
-    screen.setWindowResolution(800, 600);
+    Camera cam;
+    cam.setViewDimensions(800, 600);
 
-    Map myMap(screen);
+    Map myMap(cam);
 
     return 0;
 }
@@ -83,10 +83,10 @@ Then you have to add your layer file by doing:
 
 int main()
 {
-    ScreenInfos screen;
-    screen.setWindowResolution(800, 600);
+    Camera cam;
+    cam.setViewDimensions(800, 600);
 
-    Map myMap(screen);
+    Map myMap(cam);
 
     myMap.addLayerFile("yourLayer.yourExtension");
 
@@ -99,10 +99,10 @@ We also have to set our tileset:
 
 int main()
 {
-    ScreenInfos screen;
-    screen.setWindowResolution(800, 600);
+    Camera cam;
+    cam.setViewDimensions(800, 600);
 
-    Map myMap(screen);
+    Map myMap(cam);
 
     myMap.addLayerFile("yourLayer.yourExtension");
     myMap.setTileset("yourTileset.png/jpg/etc");
@@ -116,10 +116,10 @@ Then let's set the tile parameters:
 
 int main()
 {
-    ScreenInfos screen;
-    screen.setWindowResolution(800, 600);
+    Camera cam;
+    cam.setViewDimensions(800, 600);
 
-    Map myMap(screen);
+    Map myMap(cam);
 
     myMap.addLayerFile("yourLayer.yourExtension");
     myMap.setTileset("yourTileset.png/jpg/etc");
@@ -133,10 +133,10 @@ The last thing to do before drawing our map is creating it:
 ```c++
 int main()
 {
-    ScreenInfos screen;
-    screen.setWindowResolution(800, 600);
+    Camera cam;
+    cam.setViewDimensions(800, 600);
 
-    Map myMap(screen);
+    Map myMap(cam);
 
     myMap.addLayerFile("yourLayer.yourExtension");
     myMap.setTileset("yourTileset.png/jpg/etc");
