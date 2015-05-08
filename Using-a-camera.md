@@ -9,4 +9,5 @@ A camera is a class that represents a view on an etablished world (here our isom
 Using a camera may be useful if you want to focus on specific elements of the map at different moments or if you want the camera to follow the main player, etc.
 
 #### 2) Wait, I already have a Camera instance!
-Yes! Remember, you already set a Camera instance just before initializing your Map object. Why? Because the Map needs a reference to the Camera to initialize its members (some needs camera view dimensions to know if they are visible, etc.).
+Yes! Remember, you already set a Camera instance just before initializing your Map object. Why? Because the Map needs a reference to the Camera to initialize its members (some needs camera view dimensions to know if they are visible, etc.).<br/>
+So, you don't have to do anything more. Your Camera is ready!
