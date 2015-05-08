@@ -27,7 +27,7 @@ cam.setViewCenter(yourWorldCoordinates);
 
 As the same way, you also can move the view center of the camera by doing:
 ```C++
-cam.moveCenter(yourMoveRate);
+cam.moveViewCenter(yourMoveRate);
 ```
 
 #### 5) Accessors
