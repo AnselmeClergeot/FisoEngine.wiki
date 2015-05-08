@@ -60,12 +60,12 @@ myMap.entities().entityAt(0).setLayer(yourLayer);
 ```
 When it's done, you can go on.
 
-###### 2)e Setting the pixel position of your entity
+###### 2)e Setting the position of your entity
 Of course, you would like to set the position of your entity. This is very simple:
 ```C++
-myMap.entities().entityAt(0).setPixelPosition(Vector2(x, y));
+myMap.entities().entityAt(0).setPosition(Vector2(x, y));
 //Or
-myMap.entities().entityAt(0).setPixelPosition(x, y);
+myMap.entities().entityAt(0).setPosition(x, y);
 ```
 Note that you can also move your entity like that:
 ```C++
