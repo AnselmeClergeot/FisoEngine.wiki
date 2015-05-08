@@ -42,3 +42,5 @@ cam.getViewDimensions();
 ```C++
 cam.getViewCenter();
 ```
+
+#### Well done ! You master the FisoEngine camera system !
