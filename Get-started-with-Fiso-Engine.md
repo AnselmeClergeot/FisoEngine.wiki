@@ -37,6 +37,7 @@ So open your favourite image-editing software and create your own tileset. The t
 If your tileset is composed as the same way, we can go on!
 
 ##### 4) Let's start to code!
+**Before beggining, you have to know that the FisoEngine corresponding namespace is "fe". So when declaring/using FisoEngine elements like classes, functions and enums you have to put fe:: before the class/function/enum name.**
 First, before instanciating our map, we have to set a **Camera** instance. For now, the class will just have to know the screen dimensions.
 ```C++
 #include "Map.h"
