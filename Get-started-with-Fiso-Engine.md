@@ -2,7 +2,7 @@
 This tutorial is made for learning the basics.
 
 ##### 1) Including Fiso Engine to your project
-To use Fiso Engine, it's very simple: link your project with the library by adding "FisoEngine.a" in your IDE linker settings and then put all the .h files of the engine next to your project. Don't forget to compile your project with the -std=c++11 flag ! 
+To use Fiso Engine, it's very simple: link your project with the library by adding "FisoEngine.a" in your IDE linker settings and then put all the .hpp files of the engine next to your project. Don't forget to compile your project with the -std=c++11 flag ! 
 **Note that you have to compile with in order : your graphic library and then FisoEngine, or you will get some compiling errors.**
 
 ##### 2) Editing our map!
@@ -40,7 +40,7 @@ If your tileset is composed as the same way, we can go on!
 **Before beggining, you have to know that the FisoEngine corresponding namespace is "fe". So when declaring/using FisoEngine elements like classes, functions and enums you have to put fe:: before the class/function/enum name, or put "using namespace fe" instead. In the following tutorials, fe:: will be ommited.**<br/>
 Before instanciating our map, we have to set a **Camera** instance. For now, the class will just have to know the screen dimensions.
 ```C++
-#include "Map.h"
+#include "Map.hpp"
 
 int main()
 {
@@ -51,7 +51,7 @@ int main()
 ```
 Don't forget to include the Camera header!
 ```C++
-#include "Map.h"
+#include "Map.hpp"
 
 int main()
 {
@@ -65,7 +65,7 @@ int main()
 And here we are ready to instanciate our map itself.<br/>
 Then include the Map header to your project. Instanciate your Map object by informing the Camera instance.
 ```C++
-#include "Map.h"
+#include "Map.hpp"
 
 int main()
 {
@@ -79,7 +79,7 @@ int main()
 ```
 Then you have to add your layer file by doing:
 ```C++
-#include "Map.h"
+#include "Map.hpp"
 
 int main()
 {
@@ -95,7 +95,7 @@ int main()
 ```
 We also have to set our tileset:
 ```C++
-#include "Map.h"
+#include "Map.hpp"
 
 int main()
 {
@@ -112,7 +112,7 @@ int main()
 ```
 Then let's set the tile parameters:
 ```C++
-#include "Map.h"
+#include "Map.hpp"
 
 int main()
 {
