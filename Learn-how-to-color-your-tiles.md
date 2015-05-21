@@ -41,3 +41,22 @@ To set the opacity of a single tile, use:
 myMap.setTileOpacity(your3DCoordinates, opacityValue);
 ```
 Note that you can do this operation directely by coloring the tile, but it is faster to do that.
+
+##### Accessors: 1) Getting the color of a tile
+To get the color of a single tile of the map, call:
+```C++
+myMap.getTileColor(yourTileCoordinates);
+```
+
+##### Accessors: 2) Getting the color of a tile type
+To get the color of a tile type (if set), call:
+```C++
+myMap.getColorOfType(tileType);
+```
+
+##### Accessors: 3) Getting the color of the map
+**This function may be used only when Map::setMapOpacity() has been called. Otherwise, the return of this function will not be true for all the tiles.**
+To get the color of all the tiles of the map, call:
+```C++
+myMap.getMapColor();
+```
