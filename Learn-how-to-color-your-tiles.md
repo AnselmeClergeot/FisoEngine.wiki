@@ -8,6 +8,7 @@ It is extremely simple: it contains 4 integers:
 * g which represents the green color value (value from 0 to 255)
 * b which represents the blue color value (value from 0 to 255)
 * a which represents the opacity value (value from 0 to 255)
+
 Some examples showing how to use a Color:
 ```C++
 fe::Color(255, 0, 255, 255);
