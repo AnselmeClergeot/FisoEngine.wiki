@@ -16,3 +16,28 @@ someFunction(fe::Color(23, 158, 128));
 //etc.
 ```
 For the precise Color documentation, see the <a href="https://github.com/AnselmeClergeot/FisoEngine/tree/master/Documentation/html">doc</a>.
+
+##### 2) Coloring a simple tile
+To set the color of a single tile, use:
+```C++
+myMap.setTileColor(your3DCoordinates, yourColor);
+```
+
+##### 3) Coloring all tiles of same type
+To set the color of all the map tiles of the same type, use:
+```C++
+myMap.setColorOfType(yourTileType, yourColor);
+```
+
+##### 4) Setting the color of all the map tiles
+To set the color of the entire map, use:
+```C++
+myMap.setMapColor(yourColor);
+```
+
+##### 5) Setting the opacity of a single tile
+To set the opacity of a single tile, use:
+```C++
+myMap.setTileOpacity(your3DCoordinates, opacityValue);
+```
+Note that you can do this operation directely by coloring the tile, but it is faster to do that.
