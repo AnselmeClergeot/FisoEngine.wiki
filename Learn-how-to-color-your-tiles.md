@@ -14,4 +14,4 @@ fe::Color(255, 0, 255, 255);
 someFunction(fe::Color(23, 158, 128));
 //etc.
 ```
-For precise Color documentation, see the <a href="https://github.com/AnselmeClergeot/FisoEngine/tree/master/Documentation/html">doc</a>.
+For the precise Color documentation, see the <a href="https://github.com/AnselmeClergeot/FisoEngine/tree/master/Documentation/html">doc</a>.
