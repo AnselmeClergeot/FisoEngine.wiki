@@ -60,3 +60,5 @@ To get the color of all the tiles of the map, call:
 ```C++
 myMap.getMapColor();
 ```
+
+### Well done, you now handles FisoEngine coloring feature !
