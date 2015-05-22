@@ -15,6 +15,8 @@ fe::Color(255, 0, 255, 255);
 someFunction(fe::Color(23, 158, 128));
 //etc.
 ```
+You can also use already-prepared colors by doing fe::Color::Blue, fe::Color::Yellow, etc.
+
 For the precise Color documentation, see the <a href="https://github.com/AnselmeClergeot/FisoEngine/tree/master/Documentation/html">doc</a>.
 
 ##### 2) Coloring a simple tile
