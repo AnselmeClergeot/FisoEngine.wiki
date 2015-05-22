@@ -78,10 +78,8 @@ The last thing to do is setting your entity drawing status to on.
 You have to use the fe::DrawStatus enumeration. It warps two values:
 * Draw, meaning that the Entity will be drawn;
 * NotDraw, meaning that the Entity will not be drawn;
- 
-If the drawing state is on, the entity will be drawn, and conversely. Very simple:
 ```C++
-myMap.entities().entityAt(0).setDrawState(true/*Or*/false);
+myMap.entities().entityAt(0).setDrawStatus(fe::DrawStatus::Draw/*Or*/fe::DrawStatus::NotDraw);
 ``` 
 **Now your entity should be drawn and interposed on the map layer you choosed!**
 
