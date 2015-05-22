@@ -73,8 +73,13 @@ myMap.entities().entityAt(0).move(Vector2(x, y));
 //Or
 myMap.entities().entityAt(0).move(x, y);
 ```
-###### 2)f Set your entity to be drawn
-The last thing to do is setting your entity drawing state to on. If the drawing state is on, the entity will be drawn, and conversely. Very simple:
+###### 2) Set your entity to be drawn
+The last thing to do is setting your entity drawing status to on. 
+You have to use the fe::DrawStatus enumeration. It warps two values:
+* Draw, meaning that the Entity will be drawn;
+* NotDraw, meaning that the Entity will not be drawn;
+ 
+If the drawing state is on, the entity will be drawn, and conversely. Very simple:
 ```C++
 myMap.entities().entityAt(0).setDrawState(true/*Or*/false);
 ``` 
