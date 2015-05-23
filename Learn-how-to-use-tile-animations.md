@@ -92,7 +92,7 @@ myMap.animator().getFrameAt(tileCoordinates);
 ```
 
 ###### 2) Get the status of an animation
-The status of an animation is playing/not playing. To get the status of the animation of a tile:
+The status of an animation is playing/not playing so On/Off in the fe::Status enum. To get the status of the animation of a tile:
 ```C++
 myMap.animator().getStatusAt(tileCoordinates);
 ```
