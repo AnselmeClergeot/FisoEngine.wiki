@@ -75,11 +75,9 @@ myMap.entities().entityAt(0).move(x, y);
 ```
 ###### 2) Set your entity to be drawn
 The last thing to do is setting your entity drawing status to on. 
-You have to use the fe::DrawStatus enumeration. It warps two values:
-* Draw, meaning that the Entity will be drawn;
-* NotDraw, meaning that the Entity will not be drawn;
+You have to use the fe::Status enumeration.
 ```C++
-myMap.entities().entityAt(0).setDrawStatus(fe::DrawStatus::Draw/*Or*/fe::DrawStatus::NotDraw);
+myMap.entities().entityAt(0).setDrawStatus(fe::Status::On/*Or*/fe::Status::Off);
 ``` 
 **Now your entity should be drawn and interposed on the map layer you choosed!**
 
