@@ -9,4 +9,5 @@ ___
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Learn-how-to-use-tile-animations">Learn how to use tile animations to animate your level!</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Using-a-camera">Learn how to use the simple camera system!</a>
 * <a href="https://github.com/AnselmeClergeot/FisoEngine/wiki/Animating-your-sprites-and-entities">Learn how to animate any sprite or entities</a>
+
 ___
