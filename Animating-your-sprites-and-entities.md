@@ -20,5 +20,15 @@ anim.setSpriteSheet(yourReadySprite);
 We have informed which spritesheet will be used to animate the sprite.
 
 #### 2) Setting up FrameSet(s)
+**From now, we will use the above spritesheet in the examples.**
+
 To animate your sprite, you will need a FrameSet instance : a FrameSet is a class that represents a group of frame that will be played in loop. 
 If you want to animate something that is supposed to have multiple animation states (like a character), you will have to set multiple FrameSet : one per animation state. 
+
+Roughly, a FrameSet is a coordinates container : the class will contain the list of the frames coordinates in the spritesheet. Just before that, we will set the dimension of a frame and the speed of this FrameSet.
+```C++
+FrameSet walkUp; //Initializing our FrameSet
+
+walkUp.setSpeed(50); //Setting the speed of the FrameSet
+walkUp.setFrameSize(69, 95); //Setting the dimensions of one frame
+```
