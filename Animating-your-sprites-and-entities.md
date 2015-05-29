@@ -17,4 +17,6 @@ sf::Sprite yourReadySprite;
 Animation anim;
 anim.setSpriteSheet(yourReadySprite);
 ```
-For now its ok.
+We have informed which spritesheet will be used to animate the sprite.
+
+#### 2) Setting up FrameSet(s)
