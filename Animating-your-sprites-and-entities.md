@@ -20,3 +20,5 @@ anim.setSpriteSheet(yourReadySprite);
 We have informed which spritesheet will be used to animate the sprite.
 
 #### 2) Setting up FrameSet(s)
+To animate your sprite, you will need a FrameSet instance : a FrameSet is a class that represents a group of frame that will be played in loop. 
+If you want to animate something that is supposed to have multiple animation states (like a character), you will have to set multiple FrameSet : one per animation state. 
