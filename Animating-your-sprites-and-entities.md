@@ -32,4 +32,10 @@ FrameSet walkUp; //Initializing our FrameSet
 walkUp.setSpeed(50); //Setting the speed of the FrameSet
 walkUp.setFrameSize(31, 48); //Setting the dimensions of one frame (in pixels)
 ```
-The last thing to do is informing the coordinates of the 3 "walking-up" frames.
+let's inform the coordinates of the 4 "walking-up" frames : 
+```C++
+walkUp.addFrameCoord(30, 34);
+walkUp.addFrameCoord(30, 34);
+walkUp.addFrameCoord(30, 34);
+walkUp.addFrameCoord(30, 34);
+```
