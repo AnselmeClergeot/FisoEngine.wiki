@@ -30,6 +30,13 @@ As the same way, you also can move the view center of the camera by doing:
 cam.moveViewCenter(yourMoveRate);
 ```
 
+#### 5) Changing the map-active camera
+To change the camera of your Map, you have to call :
+```C++
+myMap.setCamera(yourCamera);
+```
+Now, the active camera of your Map is "yourCamera".
+
 #### 5) Accessors
 You can access different informations of your camera. 
 
