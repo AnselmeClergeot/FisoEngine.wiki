@@ -37,7 +37,7 @@ myMap.setCamera(yourCamera);
 ```
 Now, the active camera of your Map is "yourCamera".
 
-#### 5) Accessors
+#### 6) Accessors
 You can access different informations of your camera. 
 
 ###### Get the view dimensions
