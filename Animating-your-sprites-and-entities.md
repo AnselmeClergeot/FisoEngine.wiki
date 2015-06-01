@@ -42,6 +42,12 @@ walkRight.addFrame(132, 131, 24, 47);
 ``` 
 And the animation state corresponding to "walking to the right" is ready.
 
+**Note that you can reset the frames of your FrameSet by doing : **
+```C++
+walkRight.resetFrames();
+```
+Now your FrameSet does not contain frames anymore.
+
 The last thing you would want to do is setting the speed of this FrameSet. Do : 
 ```C++
 walkRight.setSpeed(66); //For example
