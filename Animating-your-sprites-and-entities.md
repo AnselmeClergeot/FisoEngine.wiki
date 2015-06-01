@@ -30,3 +30,10 @@ Using FrameSet means using "frames". A frame is a part of an animation state. So
 * The y coordinate of the frame in the spritesheet,
 * The width of this frame,
 * The height of this frame
+
+You will have to add different frames to your FrameSet in the order they should play. Let's beggin by declaring our "walkingRight" FrameSet : 
+```C++
+FrameSet walkRight;
+
+
+``` 
