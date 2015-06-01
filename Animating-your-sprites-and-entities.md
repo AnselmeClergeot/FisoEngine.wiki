@@ -47,4 +47,10 @@ The last thing you would want to do is setting the speed of this FrameSet. Do :
 walkRight.setSpeed(66); //For example
 ```
 
-#### 3)
+Declare as many FrameSet as you need. 
+
+#### 3) Setting or changing the current Animation's FrameSet
+To set the current animation state of your animation (so the FrameSet), do : 
+```C++
+walkRight.setCurrentFrameSet(walkingRight); //Or walkingLeft, anything
+```
