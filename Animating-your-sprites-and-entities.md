@@ -52,5 +52,14 @@ Declare as many FrameSet as you need.
 #### 3) Setting or changing the current Animation's FrameSet
 To set the current animation state of your animation (so the FrameSet), do : 
 ```C++
-walkRight.setCurrentFrameSet(walkingRight); //Or walkingLeft, anything
+anim.setCurrentFrameSet(walkingRight); //Or walkingLeft, anything
 ```
+Now your Animation will play the wanted FrameSet.
+
+#### Setting the status of your Animation
+The last thing to do is setting the status of your Animation, On or Off : 
+```C++
+anim.setStatus(fe::Status::On);
+```
+
+#### Well done ! 
