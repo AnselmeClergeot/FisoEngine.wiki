@@ -11,10 +11,14 @@ To animate a tile, you will need a spritesheet. A spritesheet is a frame board t
 I advise you to keep this spritesheet layout : one animation frame per line (walk left/walk right/etc.). It will be more convenient. When you have find a simple spritesheet (or the one above) you can go on.
 
 #### 1) Declaring our animation
-To use an animation, you have to use the Animation class. We will use our spritesheet as "spritesheet.png". Let's start by declaring our animation : 
+We will use our spritesheet as "spritesheet.png". Let's start by declaring our Animation : 
 ```C++
 Animation anim("spritesheet.png");
 //Or
 Animation anim;
 anim.setSpriteSheet("spritesheet.png");
 ```
+Our animation is "ready". Let's go on.
+
+#### 2) Declaring one or multiple FrameSet
+If you want to use an animation, you will also have to use the FrameSet class. First, what is a FrameSet ? A FrameSet is the class that represents one animation state : this last may be "walking", "walking-left", and other things like that.
