@@ -21,4 +21,6 @@ anim.setSpriteSheet("spritesheet.png");
 Our animation is "ready". Let's go on.
 
 #### 2) Declaring one or multiple FrameSet
-If you want to use an animation, you will also have to use the FrameSet class. First, what is a FrameSet ? A FrameSet is the class that represents one animation state : this last may be "walking", "walking-left", and other things like that.
+If you want to use an animation, you will also have to use the FrameSet class. 
+
+First, what is a FrameSet ? A FrameSet is the class that represents one animation state : this last may be "walking", "walking-left", and other things like that. So one FrameSet per animation state. It is called "FrameSet" because it represents a group of frames in the spritesheet.
