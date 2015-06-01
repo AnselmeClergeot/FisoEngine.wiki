@@ -25,7 +25,7 @@ If you want to use an animation, you will also have to use the FrameSet class.
 
 First, what is a FrameSet ? A FrameSet is the class that represents one animation state : this last may be "walking", "walking-left", and other things like that. So one FrameSet per animation state. It is called "FrameSet" because it represents a group of frames in the spritesheet that will be played during animation.
 
-Using FrameSet means using "frames". A frame is a part of an animation state. So a frame has 4 informations : 
+Using FrameSet means using "frames". A frame is a part of an animation state. So a frame has 4 informations, in order : 
 * The x coordinate of the frame in the spritesheet,
 * The y coordinate of the frame in the spritesheet,
 * The width of this frame,
@@ -35,5 +35,16 @@ You will have to add different frames to your FrameSet in the order they should 
 ```C++
 FrameSet walkRight;
 
-
+walkRight.addFrame(35, 130, 24, 48);
+walkRight.addFrame(68, 131, 24, 47);
+walkRight.addFrame(99, 130, 24, 48);
+walkRight.addFrame(132, 131, 24, 47);
 ``` 
+And the animation state corresponding to "walking to the right" is ready.
+
+The last thing you would want to do is setting the speed of this FrameSet. Do : 
+```C++
+walkRight.setSpeed(66); //For example
+```
+
+#### 3)
