@@ -23,4 +23,10 @@ Our animation is "ready". Let's go on.
 #### 2) Declaring one or multiple FrameSet
 If you want to use an animation, you will also have to use the FrameSet class. 
 
-First, what is a FrameSet ? A FrameSet is the class that represents one animation state : this last may be "walking", "walking-left", and other things like that. So one FrameSet per animation state. It is called "FrameSet" because it represents a group of frames in the spritesheet.
+First, what is a FrameSet ? A FrameSet is the class that represents one animation state : this last may be "walking", "walking-left", and other things like that. So one FrameSet per animation state. It is called "FrameSet" because it represents a group of frames in the spritesheet that will be played during animation.
+
+Using FrameSet means using "frames". A frame is a part of an animation state. So a frame has 4 informations : 
+* The x coordinate of the frame in the spritesheet,
+* The y coordinate of the frame in the spritesheet,
+* The width of this frame,
+* The height of this frame
