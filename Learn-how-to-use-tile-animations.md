@@ -45,6 +45,13 @@ You can do the same operation for setting a tile type to "Global" kind like that
 myMap.animator().setGlobalAnimKind(7);
 ```
 And this operation works as the same way as the one above.
+
+#### 4) Animating the world
+Without doing this part, nothing will be animated in your map. In your frame loop, call : 
+```C++
+myMap.animator().next();
+```
+And now everything should animate.
 ##### 4) Launching animations
 When the time is come to anim one of your tile:
 ```C++
