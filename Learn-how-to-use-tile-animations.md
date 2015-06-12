@@ -15,7 +15,7 @@ First, you have to know that you need to access the animations interface by doin
 myMap.animator()//.coolStuff();
 ```
 
-Then before beggining to set tile animations up, you have to set the speed of the animations in delay between each frame:
+Then before beggining to set tile animations up, you have to set the speed of the animations in delay between each frame in milliseconds:
 ```C++
 myMap.animator().setSpeed(100); //For example
 ```
